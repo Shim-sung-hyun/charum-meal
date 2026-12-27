@@ -3689,38 +3689,6 @@
    ]
   },
   {
-   "n": 915,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-65.txt",
-   "pieces": [
-    {
-     "id": "broccoli-cheese-gui",
-     "name": "브로콜리치즈구이",
-     "kind": "side",
-     "rule": "^브로콜리치즈구이$"
-    },
-    {
-     "id": "gaji-bap",
-     "name": "가지밥",
-     "kind": "rice",
-     "rule": "^가지밥$"
-    },
-    {
-     "id": "bugeopo-twigim",
-     "name": "북어포튀김",
-     "kind": "side",
-     "rule": "^(북어포튀김|북어튀김)$"
-    },
-    {
-     "id": "miyeok-twigim",
-     "name": "미역튀김",
-     "kind": "side",
-     "rule": "^미역튀김$"
-    }
-   ]
-  },
-  {
    "n": 916,
    "cells": "2x2",
    "kind": "side",
@@ -3943,6 +3911,230 @@
      "rule": "^만두샐러드$"
     }
    ]
+  },
+  {
+   "n": 923,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-66.txt",
+   "pieces": [
+    {
+     "id": "broccoli-cheese-gui",
+     "name": "브로콜리치즈구이",
+     "kind": "side",
+     "rule": "^브로콜리치즈구이$"
+    },
+    {
+     "id": "gaji-bap",
+     "name": "가지밥",
+     "kind": "rice",
+     "rule": "^가지밥$"
+    },
+    {
+     "id": "bugeopo-twigim",
+     "name": "북어포튀김",
+     "kind": "side",
+     "rule": "^(북어포튀김|북어튀김)$"
+    },
+    {
+     "id": "miyeok-twigim",
+     "name": "미역튀김",
+     "kind": "side",
+     "rule": "^미역튀김$"
+    }
+   ]
+  },
+  {
+   "n": 924,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-66.txt",
+   "pieces": [
+    {
+     "id": "ink-chicken",
+     "name": "깜슐렝치킨",
+     "kind": "side",
+     "rule": "^(깜슐렝치킨|깜슐랭치킨|청귤크림깜슐랭치킨)$"
+    },
+    {
+     "id": "chili-hotdog",
+     "name": "미트칠리덕",
+     "kind": "snack",
+     "rule": "^(미트칠리덕|미트칠리핫도그|칠리핫도그)$"
+    },
+    {
+     "id": "mc-night",
+     "name": "허니버터맥나잇",
+     "kind": "snack",
+     "rule": "^(허니버터맥나잇|허니버터맥나이트)$"
+    },
+    {
+     "id": "oi-kombu",
+     "name": "오이시오콘부",
+     "kind": "side",
+     "rule": "^(오이시오콘부|오이시오콘부무침)$"
+    }
+   ]
+  },
+  {
+   "n": 925,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-66.txt",
+   "pieces": [
+    {
+     "id": "mero-ball",
+     "name": "메로로볼카츠마늘간장강정",
+     "kind": "side",
+     "rule": "^(메로로볼카츠마늘간장강정|메로로볼카츠)$"
+    },
+    {
+     "id": "layer-choco-tteok",
+     "name": "겹겹이초코찹쌀떡",
+     "kind": "snack",
+     "rule": "^겹겹이초코찹쌀떡$"
+    },
+    {
+     "id": "saltbread-ice",
+     "name": "소금빵티코",
+     "kind": "snack",
+     "rule": "^(소금빵티코|소금빵아이스크림)$"
+    },
+    {
+     "id": "mozza-bungeo",
+     "name": "모짜렐라인더붕어",
+     "kind": "snack",
+     "rule": "^(모짜렐라인더붕어|치즈붕어빵|피자붕어빵)$"
+    }
+   ]
+  },
+  {
+   "n": 926,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-66.txt",
+   "pieces": [
+    {
+     "id": "fish-snack",
+     "name": "고래밥",
+     "kind": "snack",
+     "rule": "^고래밥$"
+    },
+    {
+     "id": "puffed-wheat",
+     "name": "죠리퐁",
+     "kind": "snack",
+     "rule": "^죠리퐁$"
+    },
+    {
+     "id": "ramen-snack",
+     "name": "뿌셔뿌셔",
+     "kind": "snack",
+     "rule": "^(뿌셔뿌셔|라면땅)$"
+    },
+    {
+     "id": "yogurt-choco-ring",
+     "name": "비요뜨초코링",
+     "kind": "snack",
+     "rule": "^(비요뜨초코링|비요뜨)$"
+    }
+   ]
+  },
+  {
+   "n": 927,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-66.txt",
+   "pieces": [
+    {
+     "id": "white-forest",
+     "name": "화이트포레스트",
+     "kind": "snack",
+     "rule": "^(화이트포레스트|화이트포레스트케이크)$"
+    },
+    {
+     "id": "choco-tteok-ppaero",
+     "name": "초코떡빼로",
+     "kind": "snack",
+     "rule": "^(초코떡빼로|떡빼로)$"
+    },
+    {
+     "id": "ttalgi-cone",
+     "name": "사르르딸기콘",
+     "kind": "snack",
+     "rule": "^(사르르딸기콘|딸기아이스크림콘)$"
+    },
+    {
+     "id": "mango-ice",
+     "name": "망고아이스크림",
+     "kind": "snack",
+     "rule": "^망고아이스크림$"
+    }
+   ]
+  },
+  {
+   "n": 928,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-66.txt",
+   "pieces": [
+    {
+     "id": "cookie-ice",
+     "name": "쿠키앤크림",
+     "kind": "snack",
+     "rule": "^(쿠키앤크림|베스킨큐키앤크림|베스킨 큐키앤크림|쿠키앤크림아이스크림)$"
+    },
+    {
+     "id": "cotton-ice",
+     "name": "베스킨라빈스바람과함께사라지다",
+     "kind": "snack",
+     "rule": "^(베스킨라빈스바람과함께사라지다|바람과함께사라지다)$"
+    },
+    {
+     "id": "choco-financier",
+     "name": "우리쌀초코빼낭시에",
+     "kind": "snack",
+     "rule": "^(우리쌀초코빼낭시에|우리쌀 초코빼낭시에|초코휘낭시에)$"
+    },
+    {
+     "id": "choco-choux",
+     "name": "초코랑 생크림이 만났슈",
+     "kind": "snack",
+     "rule": "^(초코랑 생크림이 만났슈|초코생크림슈|초코슈크림)$"
+    }
+   ]
+  },
+  {
+   "n": 929,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-66.txt",
+   "pieces": [
+    {
+     "id": "bite-pretzel",
+     "name": "바이트프레즐",
+     "kind": "snack",
+     "rule": "^(바이트프레즐|한입프레즐)$"
+    },
+    {
+     "id": "cranberry-drink",
+     "name": "크랜베리에너지주스",
+     "kind": "drink",
+     "rule": "^(크랜베리에너지주스|크랜베리에너지업|크랜베리 에너지업|크랜베리주스)$"
+    },
+    {
+     "id": "veggie-juice",
+     "name": "썬업",
+     "kind": "drink",
+     "rule": "^(썬업|파스퇴르 야채농장|야채농장|하루야채키즈|야채주스|과일야채주스)$"
+    },
+    {
+     "id": "corn-chip",
+     "name": "미니콘칩",
+     "kind": "snack",
+     "rule": "^(미니콘칩|콘칩)$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -3975,5 +4167,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 922
+ "last": 929
 }
