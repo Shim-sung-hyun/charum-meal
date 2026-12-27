@@ -32,3 +32,5 @@ by=T+ch+g; bh=H-T-by; sw=bh; rw=iw-sw-g   # 국 자리는 완전한 원(2026-12-
 C+=[['rice',L+rw/2,by+bh/2,rw,bh,56],['soup',L+rw+g+sw/2,by+bh/2,sw,bh,bh/2]]
 draw('tray.png',W,H,(W/2,H/2,W-2*P,H-2*P,58),C)
 json.dump({'size':[W,H],'comps':[[k]+[round(v,1) for v in c] for k,*c in C]},open('tray.json','w'))
+# 네 칸 식판(2026-12-27): 양 끝 둥근 칸, 가운데 타원 칸 둘, 밥 칸도 둥글게. 국 자리는 위와 같음. 앱의 SLOT4와 같은 값
+draw('tray4.png',W,H,(W/2,H/2,W-2*P,H-2*P,58),[['side',163,163,226,226,113],['side',370.5,163,168,226,84],['side',549.5,163,168,226,84],['side',757,163,226,226,113],['rice',240,464,352,352,176],['soup',694,464,352,352,176]])

@@ -223,13 +223,18 @@ const Meal = (() => {
     let side = by2.filter(d => !aside.includes(d)).concat(by('side'));                /* 밥이 따로 있는 날의 스파게티는 반찬 칸에 먼저 */
     const inn = []; if (!P.rice) { P.rice = side.concat(by('snack')).find(d => PLATE.test(bare(d.name))) || (x => x.find(d => BROTH.has(d.pic) || d.kind === '-면') || x[0])(soup.filter(d => d !== real && !MUL.test(d.name))) || null; if (P.rice) { inn.push(P.rice); side = side.filter(d => d !== P.rice); } }      /* 밥이 없는 날은 햄버거·샌드위치 같은 것이, 없으면 두 번째 국(국수)이 밥 칸에 */
     const kim = KIM.map(k => side.find(d => d.kind === k)).find(Boolean) || side.find(kimchi);
+    /* 반찬이 넷이 넘으면 네 칸 식판(2026-12-27 선생님): 왼쪽 끝·오른쪽 끝은 둥근 칸, 가운데 둘은 타원 칸, 김치는 늘 오른쪽 타원. 국이 없는 날 넷은 국 칸까지 써서 세 칸 식판에 다 담김. 간식은 세지 않음 */
+    P.four = side.length - (P.soup ? 0 : 1) >= 4; if (P.four) P.side.push(null);
     if (kim) { P.side[2] = kim; side = side.filter(d => d !== kim); }
-    const room = kim ? 2 : 3, one1 = d => d.name.split('&')[0], bit = d => LIGHT.has(d.kind) || BIT.test(endOf(one1(d))), L = side.filter(d => !bit(d) && !kimchi(d)), main = L.filter(d => d.slot === 'side' && !TRIM.test(one1(d))), T1 = main.filter(d => TOP.test(one1(d))), meat = T1[0] || main.find(d => MID.test(d.name)), veg = L.find(d => d !== meat && d.slot === 'side' && !T1.includes(d) && /^(?:나물|무침|생채|겉절이|냉채|조림|볶음|콩자반|묵|잡채|채소|채류|두부|달걀|찜)$/.test(endOf(one1(d))));
+    const room = (kim ? 2 : 3) + (P.four ? 1 : 0), one1 = d => d.name.split('&')[0], bit = d => LIGHT.has(d.kind) || BIT.test(endOf(one1(d))), L = side.filter(d => !bit(d) && !kimchi(d)), main = L.filter(d => d.slot === 'side' && !TRIM.test(one1(d))), T1 = main.filter(d => TOP.test(one1(d))), meat = T1[0] || main.find(d => MID.test(d.name)), veg = L.find(d => d !== meat && d.slot === 'side' && !T1.includes(d) && /^(?:나물|무침|생채|겉절이|냉채|조림|볶음|콩자반|묵|잡채|채소|채류|두부|달걀|찜)$/.test(endOf(one1(d))));
     const keep = [...new Set([meat, veg, ...T1, ...L, ...side.filter(kimchi), ...side])].filter(Boolean).slice(0, room), apart = side.filter(d => !keep.includes(d)); side = side.filter(d => keep.includes(d));
-    side.forEach((d, i) => { P.side[i] = d; });
+    if (P.four) {                                                             /* 고기·생선·튀김·면처럼 큰 것 둘이 둥근 칸, 나머지는 타원 칸 */
+      const big = d => d === meat || T1.includes(d) ? 4 : d.slot === 'rice' || main.includes(d) && MID.test(d.name) ? 3 : bit(d) || kimchi(d) ? 0 : /^(?:나물|무침|생채|겉절이|냉채|조림|볶음|콩자반|묵|채소|채류)$/.test(endOf(one1(d))) ? 1 : 2;
+      const two = side.slice().sort((a, b) => big(b) - big(a)).slice(0, 2), at = [0, 3], ov = [1, 2]; side.forEach(d => { P.side[(two.includes(d) ? at : ov).shift()] = d; });
+    } else side.forEach((d, i) => { P.side[i] = d; });
     /* 빈 반찬 칸은 간식으로 채움(2026-12-24 선생님) → 떠먹는 요거트 → 옆에 둘 밥 → 자율 반찬 → 남은 국·죽·동치미(작은 그릇). 우유·주스는 늘 식판 밖 */
     const spoon = d => /^(?:yogurt-cup|squeeze-yogurt|yogurt-pudding|gold-kiwi-pudding|biyott)$/.test(d.pic), fill = by('snack').filter(d => FIRST.test(d.name)).concat(by('snack').filter(d => !FIRST.test(d.name)), by('drink').filter(spoon), aside, free.filter(d => d.slot === 'side' || d.slot === 'snack'), soup.filter(d => d !== real)).filter(d => !inn.includes(d));
-    for (let i = 0; i < 3 && fill.length; i++) if (!P.side[i]) inn.push(P.side[i] = fill.shift());
+    for (let i = 0; i < P.side.length && fill.length; i++) if (!P.side[i]) inn.push(P.side[i] = fill.shift());
     /* 국이 없는 날은 밖에 남은 반찬이나 간식 하나를 빈 국 칸에 */
     if (!P.soup) { const d = apart[0] || fill.filter(x => x.slot !== 'rice' && x.slot !== 'soup' && !spoon(x)).find(x => !x.opt); if (d) inn.push(P.soup = d); }
     P.aside = aside; P.free = free.filter(d => !inn.includes(d)); P.sub = sub;

@@ -48,6 +48,7 @@ button{background:none;border:0;cursor:pointer;text-align:left;touch-action:mani
 
 #day{flex:1;display:grid;grid-template-columns:var(--tw) calc(var(--tw)*.272) minmax(0,1fr);column-gap:clamp(12px,1.5vw,28px);align-content:center;align-items:center;padding:20px 0 10px}
 .tray{position:relative;width:var(--tw);aspect-ratio:920/690;background:url(https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/tray.webp) center/100% 100% no-repeat;filter:drop-shadow(0 3px 2px rgba(30,45,40,.26)) drop-shadow(0 16px 18px rgba(30,45,40,.2))}
+.tray.four{background-image:url(https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/tray4.webp)}
 .fd{display:block;position:relative;line-height:0;border-radius:18px}
 .fd img{display:block;width:100%;height:auto;pointer-events:none;-webkit-user-drag:none;user-select:none}
 .tray>.fd{position:absolute;transform:translate(-50%,-50%)}
@@ -67,6 +68,13 @@ button{background:none;border:0;cursor:pointer;text-align:left;touch-action:mani
 .beside .fd .over{position:absolute;left:50%;top:49%;width:66%;transform:translate(-50%,-50%)}
 .fd .sn{position:absolute;left:50%;top:50%;width:74%;height:76%;object-fit:contain;transform:translate(-50%,-50%) scale(var(--k,1));filter:drop-shadow(0 1px 1px rgba(25,28,32,.45)) drop-shadow(0 4px 5px rgba(25,28,32,.32))}
 .fd.r .sn{width:66%;height:80%}.fd .sn.cup{width:88%;height:96%;filter:drop-shadow(0 2px 2px rgba(25,28,32,.4)) drop-shadow(0 5px 7px rgba(25,28,32,.24))}.fd.r .sn.cup{width:100%;height:99%}
+/* 네 칸 식판(.four): 칸이 둥글어 음식 그림을 칸에 맞는 크기로 얹음(.p4) */
+.four>.fd{border-radius:999px}
+.fd .p4{position:absolute;left:50%;top:50%;width:var(--pw);transform:translate(-50%,-50%);filter:drop-shadow(0 1px 1px rgba(25,28,32,.45)) drop-shadow(0 4px 5px rgba(25,28,32,.32))}
+.fd .p4.up{transform:translate(-50%,-50%) rotate(90deg);filter:drop-shadow(1px 0 1px rgba(25,28,32,.45)) drop-shadow(4px 0 5px rgba(25,28,32,.32))}
+.four .fd .dab{--dx:72%;--dy:72%;--dw:36%}.four .fd.ov .dab{--dx:66%;--dy:76%;--dw:46%}.four .fd.r .dab{--dx:76%;--dy:74%;--dw:25%}
+.four .fd .sn.cup{width:96%;height:96%}
+.step .four>.fd::after{border-radius:999px!important}
 .beside.n0{display:none}.beside.n0+.menu{grid-column:2/-1;padding-left:clamp(24px,3.4vw,70px)}
 .menu{align-self:center;padding-left:clamp(4px,1vw,20px);min-width:0}
 .kinds{display:flex;gap:4px;margin-bottom:.35em;font-size:clamp(19px,1.7vw,27px);line-height:1.2;color:#1d5146}
@@ -483,7 +491,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   #paper .cd img{flex:1 1 0;min-height:0;max-width:100%;object-fit:contain}
   #paper .cd b{font-size:5.4mm;line-height:7mm;white-space:nowrap}
   #paper .on{position:absolute;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1mm}
-  #paper .on.o img{border-radius:50%}
+  #paper .on.o img{border-radius:50%}#paper .on{mix-blend-mode:multiply}
   #paper .on img{flex:0 1 auto;min-height:0;max-width:100%;object-fit:contain}#paper .on b{flex:none;font-weight:700;line-height:1.15;white-space:nowrap}
   #paper .col{display:grid;gap:6mm;height:176mm;margin-top:3mm}
   #paper .fo{min-width:0;min-height:0;display:flex;flex-direction:column;align-items:center}
@@ -1238,13 +1246,18 @@ const Meal = (() => {
     let side = by2.filter(d => !aside.includes(d)).concat(by('side'));                /* 밥이 따로 있는 날의 스파게티는 반찬 칸에 먼저 */
     const inn = []; if (!P.rice) { P.rice = side.concat(by('snack')).find(d => PLATE.test(bare(d.name))) || (x => x.find(d => BROTH.has(d.pic) || d.kind === '-면') || x[0])(soup.filter(d => d !== real && !MUL.test(d.name))) || null; if (P.rice) { inn.push(P.rice); side = side.filter(d => d !== P.rice); } }      /* 밥이 없는 날은 햄버거·샌드위치 같은 것이, 없으면 두 번째 국(국수)이 밥 칸에 */
     const kim = KIM.map(k => side.find(d => d.kind === k)).find(Boolean) || side.find(kimchi);
+    /* 반찬이 넷이 넘으면 네 칸 식판(2026-12-27 선생님): 왼쪽 끝·오른쪽 끝은 둥근 칸, 가운데 둘은 타원 칸, 김치는 늘 오른쪽 타원. 국이 없는 날 넷은 국 칸까지 써서 세 칸 식판에 다 담김. 간식은 세지 않음 */
+    P.four = side.length - (P.soup ? 0 : 1) >= 4; if (P.four) P.side.push(null);
     if (kim) { P.side[2] = kim; side = side.filter(d => d !== kim); }
-    const room = kim ? 2 : 3, one1 = d => d.name.split('&')[0], bit = d => LIGHT.has(d.kind) || BIT.test(endOf(one1(d))), L = side.filter(d => !bit(d) && !kimchi(d)), main = L.filter(d => d.slot === 'side' && !TRIM.test(one1(d))), T1 = main.filter(d => TOP.test(one1(d))), meat = T1[0] || main.find(d => MID.test(d.name)), veg = L.find(d => d !== meat && d.slot === 'side' && !T1.includes(d) && /^(?:나물|무침|생채|겉절이|냉채|조림|볶음|콩자반|묵|잡채|채소|채류|두부|달걀|찜)$/.test(endOf(one1(d))));
+    const room = (kim ? 2 : 3) + (P.four ? 1 : 0), one1 = d => d.name.split('&')[0], bit = d => LIGHT.has(d.kind) || BIT.test(endOf(one1(d))), L = side.filter(d => !bit(d) && !kimchi(d)), main = L.filter(d => d.slot === 'side' && !TRIM.test(one1(d))), T1 = main.filter(d => TOP.test(one1(d))), meat = T1[0] || main.find(d => MID.test(d.name)), veg = L.find(d => d !== meat && d.slot === 'side' && !T1.includes(d) && /^(?:나물|무침|생채|겉절이|냉채|조림|볶음|콩자반|묵|잡채|채소|채류|두부|달걀|찜)$/.test(endOf(one1(d))));
     const keep = [...new Set([meat, veg, ...T1, ...L, ...side.filter(kimchi), ...side])].filter(Boolean).slice(0, room), apart = side.filter(d => !keep.includes(d)); side = side.filter(d => keep.includes(d));
-    side.forEach((d, i) => { P.side[i] = d; });
+    if (P.four) {                                                             /* 고기·생선·튀김·면처럼 큰 것 둘이 둥근 칸, 나머지는 타원 칸 */
+      const big = d => d === meat || T1.includes(d) ? 4 : d.slot === 'rice' || main.includes(d) && MID.test(d.name) ? 3 : bit(d) || kimchi(d) ? 0 : /^(?:나물|무침|생채|겉절이|냉채|조림|볶음|콩자반|묵|채소|채류)$/.test(endOf(one1(d))) ? 1 : 2;
+      const two = side.slice().sort((a, b) => big(b) - big(a)).slice(0, 2), at = [0, 3], ov = [1, 2]; side.forEach(d => { P.side[(two.includes(d) ? at : ov).shift()] = d; });
+    } else side.forEach((d, i) => { P.side[i] = d; });
     /* 빈 반찬 칸은 간식으로 채움(2026-12-24 선생님) → 떠먹는 요거트 → 옆에 둘 밥 → 자율 반찬 → 남은 국·죽·동치미(작은 그릇). 우유·주스는 늘 식판 밖 */
     const spoon = d => /^(?:yogurt-cup|squeeze-yogurt|yogurt-pudding|gold-kiwi-pudding|biyott)$/.test(d.pic), fill = by('snack').filter(d => FIRST.test(d.name)).concat(by('snack').filter(d => !FIRST.test(d.name)), by('drink').filter(spoon), aside, free.filter(d => d.slot === 'side' || d.slot === 'snack'), soup.filter(d => d !== real)).filter(d => !inn.includes(d));
-    for (let i = 0; i < 3 && fill.length; i++) if (!P.side[i]) inn.push(P.side[i] = fill.shift());
+    for (let i = 0; i < P.side.length && fill.length; i++) if (!P.side[i]) inn.push(P.side[i] = fill.shift());
     /* 국이 없는 날은 밖에 남은 반찬이나 간식 하나를 빈 국 칸에 */
     if (!P.soup) { const d = apart[0] || fill.filter(x => x.slot !== 'rice' && x.slot !== 'soup' && !spoon(x)).find(x => !x.opt); if (d) inn.push(P.soup = d); }
     P.aside = aside; P.free = free.filter(d => !inn.includes(d)); P.sub = sub;
@@ -1268,6 +1281,14 @@ const Meal = (() => {
   const REG = [['', '지역 모두'], ['B10', '서울'], ['C10', '부산'], ['D10', '대구'], ['E10', '인천'], ['F10', '광주'], ['G10', '대전'], ['H10', '울산'], ['I10', '세종'], ['J10', '경기'], ['K10', '강원'], ['M10', '충북'], ['N10', '충남'], ['P10', '전북'], ['Q10', '전남'], ['R10', '경북'], ['S10', '경남'], ['T10', '제주']];
   /* 칸 자리(920×690 기준): 가운데 x·y, 너비 — media/meal의 그림이 이 크기의 두 배 */
   const SLOT = { side: [[180, 159, 260], [460, 159, 260], [740, 159, 260]], rice: [274, 464, 448], soup: [694, 464, 352] };
+  /* 네 칸 식판(tray4.webp): 가운데 x·y, 너비, 높이. 국 자리는 세 칸 식판과 같음 */
+  const SLOT4 = { side: [[163, 163, 226, 226], [370.5, 163, 168, 226], [549.5, 163, 168, 226], [757, 163, 226, 226]], rice: [240, 464, 352, 352], soup: [694, 464, 352, 352] };
+  /* 둥근 칸·타원 칸에 맞는 음식 크기(그림은 두 배 크기). 타원 칸에서 옆으로 긴 음식은 세워 담음 */
+  function fit4([, , W, H], p, rice) {
+    const [w, h] = (p.size || [400, 360]).map(x => x / 2); if (rice) return { w: w * Math.min(1.3, 322 / Math.max(w, h)) / W, up: false };
+    if (W === H) return { w: w * Math.min(1, (W - 4) / Math.max(w, h)) / W, up: false };
+    const z = (a, b) => Math.min(1, (W - 7) / a, (H - 6) / b), up = w / h >= 1.3 && z(h, w) > z(w, h); return { w: w * (up ? z(h, w) : z(w, h)) / W, up };
+  }
   let PICS = {}, SAY = {}, school = null, mon = '', day = '', kind = 2, view = 'day', weeks = {}, lastToday = '', note = '';
 
   /* ── 날짜 ── */
@@ -1353,9 +1374,9 @@ const Meal = (() => {
   const DABS = [['ssamjang', /쌈장/], ['cho-gochujang', /초고추장|초장/], ['yangnyeom-ganjang', /간장|양념장/], ['ketchup', /케[첩찹]/], ['mustard', /머스[터타]드/], ['tartar', /타르(타르)?소스/]];
   const NODAB = 'donkatsu chamchi-bibimbap yeolmu-bibimbap hotdog sotteok bibimbap salmon ondubu dotorimuk muk-salad tangsuyuk jeyuk dubujorim tteokbokki dakgangjeong dakbokkeum chop-steak ojingeo eomukbokkeum'.split(' ');
   const dab = d => { const s = !NODAB.includes(d.pic) && (d.dip || []).map(x => DABS.find(y => y[1].test(x.name))).find(Boolean); return s ? 'sauce/' + s[0] + '.webp' : ''; };
-  function food(d, where, i) {                                                /* where: side rice soup beside */
+  function food(d, where, i, four) {                                                /* where: side rice soup beside */
     const b = el('button', 'fd'), p = d.pic && PICS[d.pic]; b.type = 'button'; b.setAttribute('aria-label', d.name); b.dataset.i = i; let w = 250;
-    const text = () => { const t = el('span', 'no', d.head); if (d.head.length < 5 && d.pre && d.name.length < 9) t.prepend(d.pre, el('wbr')); const n = Math.max(...t.textContent === d.head ? d.head.split(/[\s&]/).map(x => x.length) : [d.pre.length, d.head.length]), m = where === 'beside' ? 4.7 : where === 'side' ? 7 : where === 'rice' ? 8 : 9; if (n > m) t.style.setProperty('--z', m / n); b.append(t); };   /* 참치마요 · 덮밥처럼 뜻이 나뉘는 데서 줄을 바꿈 */
+    const text = () => { const t = el('span', 'no', d.head); if (d.head.length < 5 && d.pre && d.name.length < 9) t.prepend(d.pre, el('wbr')); const n = Math.max(...t.textContent === d.head ? d.head.split(/[\s&]/).map(x => x.length) : [d.pre.length, d.head.length]), m = where === 'beside' ? 4.7 : where === 'side' ? four ? i.at % 3 ? 4.4 : 6 : 7 : where === 'rice' ? 8 : 9; if (n > m) t.style.setProperty('--z', m / n); b.append(t); };   /* 참치마요 · 덮밥처럼 뜻이 나뉘는 데서 줄을 바꿈 */
     if (where === 'beside') {
       if (d.slot === 'soup') { w = 212; b.append(img(p ? p.on : 'tray/bowl.webp')); if (!p) text(); }
       else if (!p) { b.append(img(d.slot === 'side' ? 'tray/dish.webp' : 'tray/plate.webp')); text(); }
@@ -1365,11 +1386,12 @@ const Meal = (() => {
       else { b.append(img('tray/plate.webp')); const o = img(p.file); o.className = 'over'; b.append(o); }
       b.style.setProperty('--w', w);
     } else {
-      const s = SLOT[where], [x, y, sw] = where === 'side' ? s[i.at] : s; if (where === 'rice') b.classList.add('r');
+      const s = (four ? SLOT4 : SLOT)[where], c4 = where === 'side' ? s[i.at] : s, [x, y, sw] = c4; if (four && where === 'side' && i.at % 3) b.classList.add('ov'); if (where === 'rice') b.classList.add('r');
       b.style.cssText = `left:${x / 9.2}%;top:${y / 6.9}%;width:${sw / 9.2}%`;
-      const cup = d.slot === 'soup' && where !== 'soup', box = () => { b.style.aspectRatio = where === 'rice' ? '448/352' : where === 'soup' ? '1' : '260/218'; };      /* cup: 밥 칸이나 반찬 칸에 놓인 국그릇(국수·팥죽·동치미) */
+      const cup = d.slot === 'soup' && where !== 'soup', box = () => { b.style.aspectRatio = four ? c4[2] + '/' + c4[3] : where === 'rice' ? '448/352' : where === 'soup' ? '1' : '260/218'; };      /* cup: 밥 칸이나 반찬 칸에 놓인 국그릇(국수·팥죽·동치미) */
       if (cup) { const o = img(p ? p.on : 'tray/bowl.webp'); o.className = 'sn cup'; box(); b.append(o); if (!p) text(); }
       else if (where === 'soup' && d.slot !== 'soup' && (p ? p.dish && !p.keep : d.slot === 'side')) { const o = img(p ? p.dish : 'tray/dish.webp'); o.className = 'sn cup'; box(); b.append(o); if (!p) text(); }      /* 국이 없는 날 국 칸에 놓인 반찬: 둥근 접시째 */
+      else if (four && p && where !== 'soup' && (p.slot === 'side' || p.slot === 'rice')) { const o = img(p.file), f = fit4(c4, p, where === 'rice' && p.slot === 'rice'); o.className = 'p4' + (f.up ? ' up' : ''); o.style.setProperty('--pw', f.w * 100 + '%'); box(); b.append(o); }
       else if (p && (where === 'side' ? /snack|drink|rice/ : where === 'rice' ? /snack|drink|side/ : /snack|drink|side|rice/).test(p.slot)) { const o = img(p.file); o.className = 'sn'; if (p.z) o.style.setProperty('--k', p.z); box(); b.append(o); }          /* 제자리가 아닌 칸에 놓인 간식·햄버거. z: 딸기 한 알처럼 작은 것 */
       else if (p) b.append(img(p.on)); else { if (where === 'soup' && d.slot === 'soup') b.append(img('tray/bowl.webp')); else box(); text(); }
       if (where === 'side') b.dataset.i = i.i;
@@ -1379,9 +1401,9 @@ const Meal = (() => {
   }
   const seats = ds => { const P = Meal.plan(ds); P.extra = P.extra.concat(P.free.filter(d => d.take)); P.free = P.free.filter(d => !d.take); return P; };          /* take: 학습에서 더 담은 '먹고 싶은 사람만' 음식 */
   function tray(ds) {
-    const P = seats(ds), t = el('div', 'tray'), id = d => ds.indexOf(d);
-    P.side.forEach((d, at) => d && t.append(food(d, 'side', { at, i: id(d) })));
-    if (P.rice) t.append(food(P.rice, 'rice', id(P.rice))); if (P.soup) t.append(food(P.soup, 'soup', id(P.soup)));
+    const P = seats(ds), t = el('div', 'tray' + (P.four ? ' four' : '')), id = d => ds.indexOf(d);
+    P.side.forEach((d, at) => d && t.append(food(d, 'side', { at, i: id(d) }, P.four)));
+    if (P.rice) t.append(food(P.rice, 'rice', id(P.rice), P.four)); if (P.soup) t.append(food(P.soup, 'soup', id(P.soup), P.four));
     return { t, extra: P.extra, id, rep: P.rep, free: P.free, sub: P.sub };
   }
   function pick(i) {                                                          /* 음식과 이름을 서로 짚어 줌 */
@@ -1825,7 +1847,7 @@ const Meal = (() => {
   const inner = c => c.querySelector('img,b');
   function land(g, d) {                                                       /* 뜬 것 → 제자리. 그릇 안에서 음식이 차지하는 만큼 줄여서 */
     const e = d.at, p = d.pic && PICS[d.pic]; box().querySelectorAll('.fd.on').forEach(x => x.classList.remove('on'));
-    send(g, (e.querySelector('.sn') || e).getBoundingClientRect(), !e.closest('.beside') ? 1 : d.slot === 'soup' ? 1 : p && p.slot === 'drink' ? .77 : p && p.slot === 'snack' ? .56 : .64);
+    send(g, (e.querySelector('.sn,.p4') || e).getBoundingClientRect(), !e.closest('.beside') ? 1 : d.slot === 'soup' ? 1 : p && p.slot === 'drink' ? .77 : p && p.slot === 'snack' ? .56 : .64);
     soon(() => { e.classList.remove('wait'); e.classList.add('on'); g.style.opacity = 0; soon(() => g.remove(), 260); }, 620); soon(() => e.classList.remove('on'), 2300);
   }
   const wideNow = () => matchMedia('(min-width:641px) and (min-aspect-ratio:1/1)').matches, lowNow = () => wideNow() && innerHeight <= 500;
@@ -2133,16 +2155,16 @@ const Meal = (() => {
     const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
     const both = d => { const w = d.set.map(word); return new Set(w).size < w.length ? d.set.map(x => x.name) : w; }, long = t => Math.max(...t.split('\n').map(x => x.length));          /* 둘 중 고르기: '총각김치 / 또는 깍두기' */
     const n = X.length, cols = n > 3 ? 2 : 1, rows = Math.ceil(n / cols), ew = cols === 2 ? 34 : 56, eh = Math.min(47, 150 / Math.max(rows, 1) - 4), ex = i => 206 + ew / 2 + (i % cols) * (ew + 3), ey = i => 75 + ((i / cols | 0) - (rows - 1) / 2) * (eh + 4);
-    const spots = [[P.rice, 274 * K, 464 * K, 448 * K, 352 * K, 'r'], [P.soup, 694 * K, 464 * K, 352 * K, 352 * K, 'c'], ...[180, 460, 740].map((x, i) => [P.side[i], x * K, 159 * K, 260 * K, 218 * K, 'r']), ...X.map((d, i) => [d, ex(i), ey(i), ew, eh, P.free.includes(d) ? 'd' : 'r'])];
+    const c4 = (d, [x, y, w, h], k) => [d, x * K, y * K, w * K, h * K, k], spots = [...(P.four ? [c4(P.rice, SLOT4.rice, 'c'), c4(P.soup, SLOT4.soup, 'c'), ...SLOT4.side.map((s, i) => c4(P.side[i], s, 'o'))] : [[P.rice, 274 * K, 464 * K, 448 * K, 352 * K, 'r'], [P.soup, 694 * K, 464 * K, 352 * K, 352 * K, 'c'], ...[180, 460, 740].map((x, i) => [P.side[i], x * K, 159 * K, 260 * K, 218 * K, 'r'])]), ...X.map((d, i) => [d, ex(i), ey(i), ew, eh, P.free.includes(d) ? 'd' : 'r'])];
     /* 식판 한 장: 칸마다 흐린 이름, 색칠하기면 도안 + 이름 */
     const tray = color => {
       const a = el('div', 'pg'); a.append(head('이름'));
       let v = `<svg width="277mm" height="152mm" viewBox="0 0 277 152" fill="none" stroke="#9aa5a0" stroke-width=".5"><rect x=".4" y=".4" width="199.2" height="149.2" rx="12"/>`;
-      spots.forEach(([, x, y, w, h, k]) => v += k === 'c' ? `<circle cx="${x}" cy="${y}" r="${w / 2}"/>` : `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="5"${k === 'd' ? ' stroke-dasharray="2.4 1.8"' : ''}/>`); a.insertAdjacentHTML('beforeend', v + '</svg>');
+      spots.forEach(([, x, y, w, h, k]) => v += k === 'c' ? `<circle cx="${x}" cy="${y}" r="${w / 2}"/>` : `<rect x="${x - w / 2}" y="${y - h / 2}" width="${w}" height="${h}" rx="${k === 'o' ? w / 2 : 5}"${k === 'd' ? ' stroke-dasharray="2.4 1.8"' : ''}/>`); a.insertAdjacentHTML('beforeend', v + '</svg>');
       spots.forEach(([d, x, y, w, h, k]) => {
         if (!d) return; const s = color && lineOf(d), t = d.set && !s ? both(d).join('\n또는 ') : word(d);
         if (!s) { const c = el('div', 'cell', t); c.style.cssText = `left:${x}mm;top:${y + 14}mm;width:${w - 4}mm;font-size:${Math.min(11, (w - 6) / long(t))}mm`; a.append(c); return; }
-        const c = el('div', 'on' + (k === 'c' ? ' o' : '')), cw = k === 'c' ? w * .86 : w - 5, ch = k === 'c' ? h - 5 : h - 4, b = el('b', '', t), f = Math.min(5.4, (k === 'c' ? w * .56 : w - 4) / t.length); b.style.fontSize = f + 'mm';
+        const c = el('div', 'on' + (d.slot === 'soup' ? ' o' : '')), cw = k === 'c' ? w * .86 : k === 'o' ? w * (w === h ? .8 : .88) : w - 5, ch = k === 'c' ? h - 5 : h - 4, b = el('b', '', t), f = Math.min(5.4, (k === 'c' ? w * .56 : w - 4) / t.length); b.style.fontSize = f + 'mm';
         const i = pic(s); i.style.maxHeight = ch - f * 1.15 - 1 + 'mm'; c.style.cssText = `left:${x}mm;top:${y + 14}mm;width:${cw}mm;height:${ch}mm`; c.append(i, b); a.append(c);
       }); return a;
     };
@@ -2172,6 +2194,7 @@ const Meal = (() => {
     const load = async f => { try { const j = await getJ(MEAL + f, 12000); store.set('webapp.meal.' + f, j); return j; } catch (e) { return store.get('webapp.meal.' + f); } };
     const [ix, ru] = await Promise.all([load('index.json'), load('match.json')]); load('say.json').then(j => { SAY = j || {}; }); PICS = ix || {}; Object.values(PICS).forEach(p => { if (p.part) p.file = p.part; });      /* part: 한 사람 몫만 덜어 담은 그림 */
     Meal.set(ru || { rules: [] }, PICS);
+    img('tray/tray4.webp');                                                  /* 넷째 반찬이 있는 날 식판이 늦게 뜨지 않게 미리 받음 */
     if (school) start();
   })();
 })();
