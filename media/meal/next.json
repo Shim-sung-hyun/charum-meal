@@ -3457,6 +3457,774 @@
      "rule": "^물떡꼬[지치]탕$"
     }
    ]
+  },
+  {
+   "n": 779,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "herb-chaeso-dak",
+     "name": "허브치킨채소볶음",
+     "kind": "side",
+     "rule": "^허브치킨채소볶음$"
+    },
+    {
+     "id": "cheese-stick-ppang",
+     "name": "치즈방앗간빵",
+     "kind": "snack",
+     "rule": "^치즈방앗간빵$"
+    },
+    {
+     "id": "corn-manju",
+     "name": "콘크림만쥬",
+     "kind": "snack",
+     "rule": "^콘크림만쥬$"
+    },
+    {
+     "id": "yuksaek-steak",
+     "name": "육즙촉촉납짝스테이크",
+     "kind": "side",
+     "rule": "^육즙촉촉납짝스테이크$"
+    }
+   ]
+  },
+  {
+   "n": 780,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "sigol-cake",
+     "name": "고구마생일케이크",
+     "kind": "snack",
+     "rule": "^고구마생일케이크$"
+    },
+    {
+     "id": "jjunak",
+     "name": "쭈.낙볶음",
+     "kind": "side",
+     "rule": "^(쭈.낙볶음|쭈낙볶음)$"
+    },
+    {
+     "id": "sangchu-oi",
+     "name": "상추오이쌈",
+     "kind": "side",
+     "rule": "^상추오이쌈$"
+    },
+    {
+     "id": "gukbap-pork",
+     "name": "육더미국밥",
+     "kind": "soup",
+     "rule": "^육더미국밥$"
+    }
+   ]
+  },
+  {
+   "n": 781,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "nurungji-kkae",
+     "name": "참깨크룽지",
+     "kind": "snack",
+     "rule": "^참깨크룽지$"
+    },
+    {
+     "id": "mandu-gimmari-sundae",
+     "name": "만두김말이순대",
+     "kind": "side",
+     "rule": "^만두김말이순대$"
+    },
+    {
+     "id": "dubu-stick",
+     "name": "현미두부스틱",
+     "kind": "side",
+     "rule": "^현미두부스틱$"
+    },
+    {
+     "id": "baechu-saengchae",
+     "name": "단배추생채",
+     "kind": "side",
+     "rule": "^(단배추생채|배추생채)$"
+    }
+   ]
+  },
+  {
+   "n": 782,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "spicy-dakdari",
+     "name": "볼케이노치킨닭다리구이",
+     "kind": "side",
+     "rule": "^볼케이노치킨닭다리구이$"
+    },
+    {
+     "id": "eomuk-bar-ojingeo",
+     "name": "매콤오징어어묵바",
+     "kind": "side",
+     "rule": "^(매콤오징어어묵바|오징어어묵바)$"
+    },
+    {
+     "id": "eotang",
+     "name": "남도어탕",
+     "kind": "soup",
+     "rule": "^(남도어탕|어탕)$"
+    },
+    {
+     "id": "sagwa-oi-yuja",
+     "name": "사과오이유자청무침",
+     "kind": "side",
+     "rule": "^사과오이유자청무침$"
+    }
+   ]
+  },
+  {
+   "n": 783,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "yangbaechu-oi-ssam",
+     "name": "양배추오이쌈",
+     "kind": "side",
+     "rule": "^양배추오이쌈$"
+    },
+    {
+     "id": "kkodeul-mu",
+     "name": "꼬들간장무채무침",
+     "kind": "side",
+     "rule": "^꼬들간장무채무침$"
+    },
+    {
+     "id": "ojingeo-chaeso",
+     "name": "오징어채소무침",
+     "kind": "side",
+     "rule": "^오징어채소무침$"
+    },
+    {
+     "id": "galbi-bossam",
+     "name": "숯불닭갈비보쌈",
+     "kind": "side",
+     "rule": "^숯불닭갈비보쌈$"
+    }
+   ]
+  },
+  {
+   "n": 784,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "soboro-pork-bap",
+     "name": "곡성흑돼지소보로덮밥",
+     "kind": "rice",
+     "rule": "^(곡성흑돼지소보로덮밥|돼지소보로덮밥)$"
+    },
+    {
+     "id": "ongsimi-tteokbokkeum",
+     "name": "옹심이떡볶음",
+     "kind": "side",
+     "rule": "^옹심이떡볶음$"
+    },
+    {
+     "id": "caramel-pretzel",
+     "name": "캬라멜프레첼&팝콘",
+     "kind": "snack",
+     "rule": "^캬라멜프레첼&?팝콘$"
+    },
+    {
+     "id": "gyeongjang",
+     "name": "경장육사&포두부",
+     "kind": "side",
+     "rule": "^(경장육사&?포두부|경장육사)$"
+    }
+   ]
+  },
+  {
+   "n": 785,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "aehobak-buchim",
+     "name": "애호박부침",
+     "kind": "side",
+     "rule": "^애호박부침$"
+    },
+    {
+     "id": "ssam-bulgogi",
+     "name": "바싹돼지불고기&꽃상추",
+     "kind": "side",
+     "rule": "^바싹돼지불고기&?꽃상추$"
+    },
+    {
+     "id": "garaetteok-cheese",
+     "name": "모짜렐라치즈가래떡&연유",
+     "kind": "snack",
+     "rule": "^(모짜렐라치즈가래떡&?연유|치즈가래떡)$"
+    },
+    {
+     "id": "mini-icecone",
+     "name": "미니아이스콘",
+     "kind": "snack",
+     "rule": "^(미니아이스콘|미니콘)$"
+    }
+   ]
+  },
+  {
+   "n": 786,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "bbq-bar",
+     "name": "숯불바베큐바",
+     "kind": "side",
+     "rule": "^숯불바베큐바$"
+    },
+    {
+     "id": "gul-baechu-jjim",
+     "name": "알배추굴찜",
+     "kind": "side",
+     "rule": "^알배추굴찜$"
+    },
+    {
+     "id": "jjolmyeon-jajang",
+     "name": "쫄자장무침",
+     "kind": "side",
+     "rule": "^쫄자장무침$"
+    },
+    {
+     "id": "ori-ssam-muchim",
+     "name": "오리쌈야채무침",
+     "kind": "side",
+     "rule": "^오리쌈야채무침$"
+    }
+   ]
+  },
+  {
+   "n": 787,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "bomdong-saengchae",
+     "name": "봄동생채",
+     "kind": "side",
+     "rule": "^봄동생채$"
+    },
+    {
+     "id": "gap-kkochi",
+     "name": "갑오징어다리꼬치구이",
+     "kind": "side",
+     "rule": "^(갑오징어다리꼬치구이|갑오징어다리꼬치)$"
+    },
+    {
+     "id": "muneo-ball",
+     "name": "문어볼구이",
+     "kind": "side",
+     "rule": "^문어볼구이$"
+    },
+    {
+     "id": "parae-kkae",
+     "name": "건파래통깨볶음",
+     "kind": "side",
+     "rule": "^건파래통깨볶음$"
+    }
+   ]
+  },
+  {
+   "n": 788,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "ojingeo-solbang",
+     "name": "오징어솔방울",
+     "kind": "side",
+     "rule": "^오징어솔방울$"
+    },
+    {
+     "id": "smoke-ham-jeon",
+     "name": "스모그햄전",
+     "kind": "side",
+     "rule": "^(스모그햄전|스모크햄전)$"
+    },
+    {
+     "id": "moksal-steak-bap",
+     "name": "목살돈테키덮밥",
+     "kind": "rice",
+     "rule": "^(목살돈테키덮밥|돈테키덮밥)$"
+    },
+    {
+     "id": "curry-chicken-gui",
+     "name": "순살치킨카레구이",
+     "kind": "side",
+     "rule": "^순살치킨카레구이$"
+    }
+   ]
+  },
+  {
+   "n": 789,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "tongmaneul-gui",
+     "name": "통마늘야채구이",
+     "kind": "side",
+     "rule": "^통마늘야채구이$"
+    },
+    {
+     "id": "honghap-saeu-tang",
+     "name": "홍합민물새우탕",
+     "kind": "soup",
+     "rule": "^홍합민물새우탕$"
+    },
+    {
+     "id": "jeonji-fan-gui",
+     "name": "전지팬구이",
+     "kind": "side",
+     "rule": "^전지팬구이$"
+    },
+    {
+     "id": "dak-yak-jorim",
+     "name": "닭약간장조림",
+     "kind": "side",
+     "rule": "^닭약간장조림$"
+    }
+   ]
+  },
+  {
+   "n": 790,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "gogi-twigim",
+     "name": "고기튀김",
+     "kind": "side",
+     "rule": "^고기튀김$"
+    },
+    {
+     "id": "cheese-tomato-dubu",
+     "name": "치즈토마토두부튀김",
+     "kind": "side",
+     "rule": "^치즈토마토두부튀김$"
+    },
+    {
+     "id": "gochu-yangpa",
+     "name": "고추&양파",
+     "kind": "side",
+     "rule": "^(고추&?양파|고추양파생채)$"
+    },
+    {
+     "id": "pig-ppang",
+     "name": "황금돼지빵",
+     "kind": "snack",
+     "rule": "^(황금돼지빵|돼지빵)$"
+    }
+   ]
+  },
+  {
+   "n": 791,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "yet-dosirak",
+     "name": "옛날도시락밥",
+     "kind": "rice",
+     "rule": "^(옛날도시락밥|옛날도시락덮밥)$"
+    },
+    {
+     "id": "double-cheese-steak",
+     "name": "더블치즈스테이크",
+     "kind": "side",
+     "rule": "^더블치즈스테이크$"
+    },
+    {
+     "id": "kimchi-katsu-nabe",
+     "name": "김치돈카츠나베",
+     "kind": "soup",
+     "rule": "^김치돈카츠나베$"
+    },
+    {
+     "id": "custard-cake",
+     "name": "카스타드",
+     "kind": "snack",
+     "rule": "^카스타드$"
+    }
+   ]
+  },
+  {
+   "n": 792,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "yet-tongdak",
+     "name": "옛날치킨",
+     "kind": "side",
+     "rule": "^옛날치킨$"
+    },
+    {
+     "id": "crouton-salad",
+     "name": "양상추샐러드와크루통",
+     "kind": "side",
+     "rule": "^(양상추샐러드와크루통|크루통샐러드)$"
+    },
+    {
+     "id": "apple-yogurt-salad",
+     "name": "애플요거트샐러드",
+     "kind": "side",
+     "rule": "^애플요거트샐러드$"
+    },
+    {
+     "id": "rice-beoseot-ssal",
+     "name": "버섯쌀밥",
+     "kind": "rice",
+     "rule": "^(버섯쌀밥|느타리버섯밥)$"
+    }
+   ]
+  },
+  {
+   "n": 793,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "pineapple-paot",
+     "name": "파인애플카오팟",
+     "kind": "rice",
+     "rule": "^파인애플카오팟$"
+    },
+    {
+     "id": "coconut-shrimp",
+     "name": "코코넛플레이크새우",
+     "kind": "side",
+     "rule": "^코코넛플레이크새우$"
+    },
+    {
+     "id": "corncheese-bun",
+     "name": "콘치즈번",
+     "kind": "snack",
+     "rule": "^콘치즈번$"
+    },
+    {
+     "id": "honey-wing",
+     "name": "허니콤보윙",
+     "kind": "side",
+     "rule": "^(허니콤보윙|허니콤보)$"
+    }
+   ]
+  },
+  {
+   "n": 794,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "eotteok-ham",
+     "name": "어떡햄",
+     "kind": "side",
+     "rule": "^어떡햄$"
+    },
+    {
+     "id": "myeongran-guk",
+     "name": "명란젓국",
+     "kind": "soup",
+     "rule": "^명란젓국$"
+    },
+    {
+     "id": "mumal-jinmi",
+     "name": "무말랭이진미무침",
+     "kind": "side",
+     "rule": "^무말랭이진미무침$"
+    },
+    {
+     "id": "rice-gimgaru",
+     "name": "김가루미니밥",
+     "kind": "rice",
+     "rule": "^(김가루미니밥|김자반미니밥)$"
+    }
+   ]
+  },
+  {
+   "n": 795,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "cranberry-danhobak",
+     "name": "크랜베리단호박무스",
+     "kind": "side",
+     "rule": "^(크랜베리단호박무스|단호박무스)$"
+    },
+    {
+     "id": "japchae-pasta",
+     "name": "잡채파스타",
+     "kind": "side",
+     "rule": "^잡채파스타$"
+    },
+    {
+     "id": "bulgogi-noodle",
+     "name": "한우불고기누들",
+     "kind": "side",
+     "rule": "^(한우불고기누들|불고기누들)$"
+    },
+    {
+     "id": "gamasot-chicken",
+     "name": "가마솥치킨",
+     "kind": "side",
+     "rule": "^가마솥치킨$"
+    }
+   ]
+  },
+  {
+   "n": 796,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "curry-dak-jorim",
+     "name": "카레닭다리살야채조림",
+     "kind": "side",
+     "rule": "^카레닭다리살야채조림$"
+    },
+    {
+     "id": "mucheong-jorim",
+     "name": "무청조림",
+     "kind": "side",
+     "rule": "^(무청조림|무청된장조림)$"
+    },
+    {
+     "id": "spam-dubu-mayo",
+     "name": "스팸두부마요덮밥",
+     "kind": "rice",
+     "rule": "^스팸두부마요덮밥$"
+    },
+    {
+     "id": "almond-cream-pretzel",
+     "name": "앤티앤스아몬드크림치즈",
+     "kind": "snack",
+     "rule": "^(앤티앤스아몬드크림치즈|아몬드프레첼스틱)$"
+    }
+   ]
+  },
+  {
+   "n": 797,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "paengi-miso",
+     "name": "팽이미소시루",
+     "kind": "soup",
+     "rule": "^팽이미소시루$"
+    },
+    {
+     "id": "yuja-sagwa-chicory",
+     "name": "유자청사과치커리겉절이",
+     "kind": "side",
+     "rule": "^유자청사과치커리겉절이$"
+    },
+    {
+     "id": "mara-junghwamyeon",
+     "name": "마라중화면",
+     "kind": "side",
+     "rule": "^마라중화면$"
+    },
+    {
+     "id": "hodu-sundubu",
+     "name": "호두순두부들깨탕",
+     "kind": "soup",
+     "rule": "^호두순두부들깨탕$"
+    }
+   ]
+  },
+  {
+   "n": 798,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "mandarin-chicory",
+     "name": "만다린치커리무침",
+     "kind": "side",
+     "rule": "^만다린치커리무침$"
+    },
+    {
+     "id": "seoritae-gonyak",
+     "name": "서리태곤약조림",
+     "kind": "side",
+     "rule": "^서리태곤약조림$"
+    },
+    {
+     "id": "japchae-gunmandu",
+     "name": "호떡잡채군만두",
+     "kind": "side",
+     "rule": "^호떡잡채군만두$"
+    },
+    {
+     "id": "nugget-gui",
+     "name": "통살치킨너겟구이",
+     "kind": "side",
+     "rule": "^통살치킨너겟구이$"
+    }
+   ]
+  },
+  {
+   "n": 799,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "corn-half-chicken",
+     "name": "콘크럼하프치킨",
+     "kind": "side",
+     "rule": "^(콘크럼하프치킨|콘크럼치킨)$"
+    },
+    {
+     "id": "kkaiyang",
+     "name": "까이양",
+     "kind": "side",
+     "rule": "^까이양$"
+    },
+    {
+     "id": "nut-jorim",
+     "name": "견과류조림",
+     "kind": "side",
+     "rule": "^(견과류조림|견과조림)$"
+    },
+    {
+     "id": "choco-stick-pie",
+     "name": "초코스틱파이",
+     "kind": "snack",
+     "rule": "^초코스틱파이$"
+    }
+   ]
+  },
+  {
+   "n": 800,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "yangsongi-cho",
+     "name": "양송이초무침",
+     "kind": "side",
+     "rule": "^(양송이초무침|양송이무침)$"
+    },
+    {
+     "id": "yangnyeom-rice",
+     "name": "양념치밥",
+     "kind": "rice",
+     "rule": "^양념치밥$"
+    },
+    {
+     "id": "oi-tomato-jeorim",
+     "name": "오이토마토절임",
+     "kind": "side",
+     "rule": "^오이토마토절임$"
+    },
+    {
+     "id": "goguma-cheese-katsu",
+     "name": "고구마치즈돈카스",
+     "kind": "side",
+     "rule": "^고구마치즈돈카스$"
+    }
+   ]
+  },
+  {
+   "n": 801,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "yachae-hoppang",
+     "name": "야채호빵",
+     "kind": "snack",
+     "rule": "^야채호빵$"
+    },
+    {
+     "id": "sutbul-dak-jorim",
+     "name": "숯불양념닭조림",
+     "kind": "side",
+     "rule": "^숯불양념닭조림$"
+    },
+    {
+     "id": "jjamppong-yeondubu",
+     "name": "짬뽕연두부탕",
+     "kind": "soup",
+     "rule": "^(짬뽕연두부탕|짬뽕연두부)$"
+    },
+    {
+     "id": "fusilli-bokkeum",
+     "name": "푸실리볶음",
+     "kind": "side",
+     "rule": "^푸실리볶음$"
+    }
+   ]
+  },
+  {
+   "n": 802,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-57.txt",
+   "pieces": [
+    {
+     "id": "ojingeo-broccoli",
+     "name": "오징어브로콜리무침",
+     "kind": "side",
+     "rule": "^오징어브로콜리무침$"
+    },
+    {
+     "id": "sigeumchi-bacon-bokkeum",
+     "name": "시금치베이컨볶음",
+     "kind": "side",
+     "rule": "^시금치베이컨볶음$"
+    },
+    {
+     "id": "eggjeon-neobiani",
+     "name": "너비아니계란전",
+     "kind": "side",
+     "rule": "^너비아니계란전$"
+    },
+    {
+     "id": "dakansim-gangjeong",
+     "name": "닭안심떡강정",
+     "kind": "side",
+     "rule": "^닭안심떡강정$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -3489,5 +4257,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 778
+ "last": 802
 }
