@@ -288,6 +288,102 @@
      "rule": "^돼지고기솔잎자반$"
     }
    ]
+  },
+  {
+   "n": 939,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-69.txt",
+   "pieces": [
+    {
+     "id": "don-pie5",
+     "name": "5겹돈파이",
+     "kind": "side",
+     "rule": "^(5겹돈파이|별이내린5겹돈파이)$"
+    },
+    {
+     "id": "twinkle-chicken",
+     "name": "트윙클치킨",
+     "kind": "side",
+     "rule": "^트윙클치킨$"
+    },
+    {
+     "id": "dwaekoba",
+     "name": "숯불돼코바",
+     "kind": "side",
+     "rule": "^(숯불돼코바|돼코바)$"
+    },
+    {
+     "id": "jjukku-makchang",
+     "name": "이쭈꾸막",
+     "kind": "side",
+     "rule": "^이쭈꾸막$"
+    }
+   ]
+  },
+  {
+   "n": 940,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-69.txt",
+   "pieces": [
+    {
+     "id": "tomato-bap",
+     "name": "토마토쌀밥",
+     "kind": "rice",
+     "rule": "^토마토쌀밥$"
+    },
+    {
+     "id": "oi-raita",
+     "name": "오이라이타",
+     "kind": "side",
+     "rule": "^(오이라이타|오이요거트샐러드)$"
+    },
+    {
+     "id": "bidal-tteok",
+     "name": "보름달크림떡",
+     "kind": "snack",
+     "rule": "^(보름달크림떡|딸기품은보름달크림떡)$"
+    },
+    {
+     "id": "pizza-chicken-set",
+     "name": "피치세트",
+     "kind": "side",
+     "rule": "^(피치세트|피자치킨세트)$"
+    }
+   ]
+  },
+  {
+   "n": 941,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-69.txt",
+   "pieces": [
+    {
+     "id": "lingtea-zero",
+     "name": "링티제로",
+     "kind": "drink",
+     "rule": "^(링티제로|링티)$"
+    },
+    {
+     "id": "confidence",
+     "name": "컨피던스",
+     "kind": "drink",
+     "rule": "^컨피던스$"
+    },
+    {
+     "id": "zanmang-vita",
+     "name": "잔망비타",
+     "kind": "drink",
+     "rule": "^잔망비타$"
+    },
+    {
+     "id": "prune-stick",
+     "name": "자두푸룬스틱",
+     "kind": "drink",
+     "rule": "^(자두푸룬스틱|푸룬스틱|푸룬애플스틱)$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -320,5 +416,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 938
+ "last": 941
 }
