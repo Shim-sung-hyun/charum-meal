@@ -256,6 +256,38 @@
      "rule": "^(쇠고기꽈리고추장조림|소고기꽈리고추장조림)$"
     }
    ]
+  },
+  {
+   "n": 938,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-68.txt",
+   "pieces": [
+    {
+     "id": "fish-friends",
+     "name": "피쉬프랜즈",
+     "kind": "side",
+     "rule": "^(피쉬프랜즈|피쉬프렌즈)$"
+    },
+    {
+     "id": "dal-tteok",
+     "name": "달떡",
+     "kind": "snack",
+     "rule": "^달떡$"
+    },
+    {
+     "id": "chicken-tortilla",
+     "name": "치킨또띠야",
+     "kind": "side",
+     "rule": "^(치킨또띠야|치킨토르티야)$"
+    },
+    {
+     "id": "solip-jaban",
+     "name": "돼지고기솔잎자반",
+     "kind": "side",
+     "rule": "^돼지고기솔잎자반$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -288,5 +320,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 937
+ "last": 938
 }
