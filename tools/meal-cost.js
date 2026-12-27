@@ -812,6 +812,103 @@ cheongsagwa-ade: 주스90
 siru-tteok: 떡55 팥8
 hobakip: 삶은나물40 된장5
 muneo-salad: 낙지25 상추30 방울토마토10 드레싱8
+mandu-gratin: 만두60 치즈15 토마토소스20
+kimchi-risotto: 쌀75 완제품김치30 치즈15 우유30
+pineapple-ade: 주스100 파인애플15
+beoseot-gamjaguk: 감자30 느타리버섯20 대파5 고춧가루1
+donyuk-danhobak: 돼지앞다리45 단호박35 소스5
+kkwari-jwichae: 쥐포15 꽈리고추20 양념3
+bangeo-jorim: 흰살생선60 무20 양념6
+shrimp-bread: 빵60 새우15 옥수수캔10 치즈10
+bread-soup: 빵70 크림소스50 우유40 양송이버섯8
+oi-buchu: 오이45 부추12 고춧가루2
+vienna-tteok: 소시지35 떡볶이떡25 소스8
+kkaennipsun-bap: 쌀75 깻잎15 들깨1
+ueong-yubu: 우엉30 유부12 양념4
+bulgogi-baguette: 빵60 소고기25 치즈10 양파10
+vanilla-crown: 빵55
+haesintang: 닭고기80 전복15 낙지20 대파4
+tomato-chicory: 방울토마토35 상추20 드레싱6
+lemon-dak: 닭고기75 밀가루10 식용유8 소스12
+sagwa-dubu: 두부60 사과20 소스15 식용유6
+creme-brulee: 푸딩80
+milk-soda: 주스150 우유20
+hanip-sogeumgui: 돼지목살80
+saeu-dubujorim: 두부60 새우20 고춧가루2 양념4
+eomukchae-dangmyeon: 어묵20 당면12 당근6 부추5 양념3
+tortilla-chip: 빵25 견과8
+makchang-gui: 곱창70 부추5
+broccoli-jukkumi: 주꾸미35 브로콜리30 고추장4
+danhobak-bap: 쌀75 단호박20 삶은나물10
+beoseot-stew: 표고버섯20 양송이버섯15 감자25 당근10 소스20
+daeha-jangguk: 새우35 무30 된장6 대파4
+miyeok-guksu: 우동면150 마른미역2 대파4
+broccoli-saesongi: 브로콜리35 새송이버섯25 고추장4
+chocochip-pie: 빵50 초콜릿8
+ttaengcho-gogi: 소고기40 풋고추8 견과3 양념4
+gwanja-kkochi: 조개살25 새우30 소스5
+ttalgi-yeonyu: 딸기70 우유8
+cream-cornet: 빵45 생크림15
+pouch-ice: 아이스크림100
+mini-choco-ice: 아이스크림30 초콜릿5
+taco-chicken: 닭고기80 밀가루12 토마토10 식용유8 소스6
+maesil-mojito: 주스150
+gyeran-bandal: 달걀55 당근5 부추4 식용유3
+broccoli-gim: 브로콜리50 조미김3 깨1
+sogogi-deulkkae: 소고기20 무40 들깨8 대파4
+dak-deulkkae: 닭고기40 들깨8 대파5
+almond-milk: 두유190
+modum-saengchae: 무25 당근10 오이15 양배추10 고춧가루1
+dasima-saeu: 다시마30 새우25 양념3
+sundubu-jjim: 두부110 고춧가루2 쪽파3 양념4
+dak-tteokbokkeum: 닭고기65 떡볶이떡25 양배추15 고추장5
+goguma-saengchae: 고구마50 드레싱4
+deulkkae-dakgalbi: 닭고기75 양배추25 떡볶이떡15 들깨5
+kiwi-salad: 참다래30 상추20 방울토마토15 드레싱8
+jinmi-yangbaechu: 진미채12 양배추30 고추장4
+jjajang-ori: 오리고기45 떡볶이떡30 양파15 짜장가루6
+heart-seolgi: 떡70
+munchkin: 빵45
+samgyeop-chaeso: 돼지삼겹살60 양송이버섯15 파프리카15
+bunmoja-bokkeum: 당면25 소고기25 양파10 소스6
+galtteok: 돼지앞다리35 떡볶이떡25 소스10
+bibim-kalguksu: 국수120 돼지앞다리15 오이15 양념6
+maple-pastry: 빵60 견과5
+eolgari-jijim: 얼갈이배추60 된장5 들깨2
+pork-bun: 빵50 돼지앞다리40 소스10
+sausage-kongnamul: 소시지30 콩나물45 고추장4
+ojingeo-steak: 오징어75 소스8
+pistachio-pie: 빵60 견과5
+mechuri-curry: 메추리알45 카레가루4 양파10 당근8
+heugimja-juk: 쌀40 깨12
+apple-tart: 빵50 사과25
+agwi-twigim: 흰살생선65 밀가루10 식용유8
+pimaja: 삶은나물50 들깨2 양념3
+ssukgat-namul: 산나물55 깨1 양념2
+yeongeun-broccoli: 연근40 브로콜리20 깨2 드레싱5
+ori-muguk: 오리고기35 무40 대파4
+dolnamul-podubu: 산나물35 두부20 드레싱4
+myeolchi-yachae: 잔멸치10 오이25 양파10 고춧가루1
+muneo-carpaccio: 낙지40 토마토15 상추10 드레싱6
+oi-gochu: 오이40 오이고추25 된장6
+gyeran-buchu: 달걀55 부추12 식용유3
+gogumachae-bokkeum: 고구마60 식용유4
+donyuk-yeongeun: 돼지앞다리45 연근30 풋고추5 소스5
+oi-paprika: 오이45 파프리카20 양념3
+mul-tteok: 떡볶이떡70
+jjamjja: 국수130 짜장가루10 돼지앞다리20 오징어15 양파25
+coconut-drink: 주스180
+siryeal-salad: 상추30 사과12 과자6 드레싱10
+danhobak-muk: 묵70 오이10 당근5 조미김1 양념4
+bruschetta: 빵35 토마토20 치즈10
+caesar-salad: 상추45 빵8 치즈5 드레싱12
+chili-dog: 빵50 소시지45 토마토소스12 치즈8
+jangtteok: 부침가루30 부추20 고추장5 식용유6
+roll-dog: 소시지45 빵35 소스5
+morning-sandwich: 빵45 달걀25 햄12 상추5
+doldol-gogi: 돼지목살65 밀가루8 식용유7
+nakji-horong: 낙지65 소스7
+bulgogi-salad: 소고기30 상추35 드레싱10
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
