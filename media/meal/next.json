@@ -2,64 +2,6 @@
  "설명": "받을 급식 그림(프롬프트 media/prompts/PROMPTS-016-food-8.txt의 장 차례). rule은 match.json에 이미 들어 있음(그림이 올 때까지 비슷한 그림이나 글씨(-)로 이어 둠) — 받으면 tools/meal-food.py로 넣고, match.json에서 rule이 같은 줄의 이름만 새 id로 바꾸고 say.json에 한 줄, 그 장을 여기서 지움.",
  "sheets": [
   {
-   "n": 777,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-56.txt",
-   "pieces": [
-    {
-     "id": "kong-ttaengcho",
-     "name": "찹쌀콩땡초볶음",
-     "kind": "side",
-     "rule": "^찹쌀콩땡초볶음$"
-    },
-    {
-     "id": "namhaecho",
-     "name": "남해초나물무침",
-     "kind": "side",
-     "rule": "^남해초나물무침$"
-    },
-    {
-     "id": "gamjachae-eomuk",
-     "name": "감자채어묵볶음",
-     "kind": "side",
-     "rule": "^(감자채어묵볶음|어묵감자채볶음)$"
-    },
-    {
-     "id": "ori-maneul",
-     "name": "오리고기마늘버섯구이",
-     "kind": "side",
-     "rule": "^(오리고기마늘버섯구이|오리마늘구이)$"
-    }
-   ]
-  },
-  {
-   "n": 778,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-56.txt",
-   "pieces": [
-    {
-     "id": "broccoli-deulkkae",
-     "name": "들깨브로콜리무침",
-     "kind": "side",
-     "rule": "^들깨브로콜리무침$"
-    },
-    {
-     "id": "bomdong-oriental",
-     "name": "봄동오리엔탈무침",
-     "kind": "side",
-     "rule": "^봄동오리엔탈무침$"
-    },
-    {
-     "id": "muldog-tang",
-     "name": "물떡꼬지탕",
-     "kind": "soup",
-     "rule": "^물떡꼬[지치]탕$"
-    }
-   ]
-  },
-  {
    "n": 779,
    "cells": "2x2",
    "kind": "side",

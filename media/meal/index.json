@@ -27230,5 +27230,100 @@
   "nat": 1,
   "on": "on/yangsongi-gamja.webp",
   "dish": "dish/yangsongi-gamja.webp"
+ },
+ "kong-ttaengcho": {
+  "file": "food/kong-ttaengcho.webp",
+  "name": "찹쌀콩땡초볶음",
+  "slot": "side",
+  "size": [
+   402,
+   329
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kong-ttaengcho.webp",
+  "dish": "dish/kong-ttaengcho.webp"
+ },
+ "namhaecho": {
+  "file": "food/namhaecho.webp",
+  "name": "남해초나물무침",
+  "slot": "side",
+  "size": [
+   424,
+   309
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/namhaecho.webp",
+  "dish": "dish/namhaecho.webp"
+ },
+ "gamjachae-eomuk": {
+  "file": "food/gamjachae-eomuk.webp",
+  "name": "감자채어묵볶음",
+  "slot": "side",
+  "size": [
+   422,
+   316
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gamjachae-eomuk.webp",
+  "dish": "dish/gamjachae-eomuk.webp"
+ },
+ "ori-maneul": {
+  "file": "food/ori-maneul.webp",
+  "name": "오리고기마늘버섯구이",
+  "slot": "side",
+  "size": [
+   411,
+   302
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/ori-maneul.webp",
+  "dish": "dish/ori-maneul.webp"
+ },
+ "broccoli-deulkkae": {
+  "file": "food/broccoli-deulkkae.webp",
+  "name": "들깨브로콜리무침",
+  "slot": "side",
+  "size": [
+   410,
+   310
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/broccoli-deulkkae.webp",
+  "dish": "dish/broccoli-deulkkae.webp"
+ },
+ "bomdong-oriental": {
+  "file": "food/bomdong-oriental.webp",
+  "name": "봄동오리엔탈무침",
+  "slot": "side",
+  "size": [
+   409,
+   334
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/bomdong-oriental.webp",
+  "dish": "dish/bomdong-oriental.webp"
+ },
+ "muldog-tang": {
+  "file": "food/muldog-tang.webp",
+  "name": "물떡꼬지탕",
+  "slot": "soup",
+  "size": [
+   309,
+   309
+  ],
+  "names": [],
+  "on": "on/muldog-tang.webp"
  }
 }

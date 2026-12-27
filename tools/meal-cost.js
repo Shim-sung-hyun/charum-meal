@@ -1671,6 +1671,13 @@ kkaessun-deulkkae: 깻잎35 들깨4
 kongnamul-matsal-cho: 콩나물35 어묵10 오이8 양념4
 bacon-aehobak: 애호박45 베이컨10 식용유2
 yangsongi-gamja: 양송이버섯30 감자40 식용유3
+kong-ttaengcho: 콩25 풋고추5 식용유4 양념3
+namhaecho: 시금치55 양념2
+gamjachae-eomuk: 감자45 어묵20 당근5 식용유3
+ori-maneul: 오리고기75 마늘10 새송이버섯12
+broccoli-deulkkae: 브로콜리50 들깨4
+bomdong-oriental: 알배추45 양파6 드레싱6
+muldog-tang: 떡볶이떡35 어묵30 무20
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
