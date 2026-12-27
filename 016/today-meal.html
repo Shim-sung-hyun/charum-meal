@@ -45,15 +45,6 @@ button{background:none;border:0;cursor:pointer;text-align:left;touch-action:mani
 .mode button{padding:9px 9px 8px;color:var(--faint);border-bottom:3px solid transparent}
 .mode button[aria-pressed=true]{color:var(--ink);font-weight:700;border-color:var(--deep)}
 .who button:hover{color:var(--ink);border-color:var(--ink)}
-/* 우리 학교 식판: 학교 이름 아래 작은 그림 둘 */
-.top,.who{position:relative}
-#trays{position:absolute;left:-6px;top:calc(100% - 2px);display:flex;gap:2px}#trays[hidden]{display:none}
-@media (min-width:641px) and (min-aspect-ratio:1/1){.menu{padding-top:44px}}
-@media (max-height:500px) and (min-width:641px){#trays{display:none}.menu{padding-top:0}}
-#trays button{padding:6px 6px 5px;border-bottom:3px solid transparent;line-height:0}
-#trays img{width:52px;opacity:.5}
-#trays button:hover img{opacity:.75}
-#trays [aria-pressed=true]{border-color:var(--deep)}#trays [aria-pressed=true] img{opacity:1}
 
 #day{flex:1;display:grid;grid-template-columns:var(--tw) calc(var(--tw)*.272) minmax(0,1fr);column-gap:clamp(12px,1.5vw,28px);align-content:center;align-items:center;padding:20px 0 10px}
 .tray{position:relative;width:var(--tw);aspect-ratio:920/690;background:url(https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/tray.webp) center/100% 100% no-repeat;filter:drop-shadow(0 3px 2px rgba(30,45,40,.26)) drop-shadow(0 16px 18px rgba(30,45,40,.2))}
@@ -170,7 +161,10 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 #hits button:hover{background:#eef3ef}
 #hits b{display:block;font-size:21px;font-weight:700;line-height:1.35}
 #hits span{display:block;font-size:15px;color:var(--sub);line-height:1.4}
-#find.busy .pro{display:none}
+#mine{margin-top:26px}#mine p{font-size:17px;color:var(--sub);margin-bottom:9px}#mine b{color:var(--ink);font-weight:700;margin-left:.2em}
+#mine .mt{margin-top:20px;color:var(--ink);font-weight:700}#mine .mt span{display:block;font-weight:400;color:var(--sub);font-size:16px}
+#trayPick .opt{flex-direction:row;align-items:center;gap:14px}#trayPick img{width:76px;flex:none}#find.has{padding-bottom:84px}@media (max-width:640px){#trayPick .opt{flex-direction:column;align-items:flex-start;gap:8px}}
+#find.busy #mine,#find.busy .pro{display:none}
 #find .pro{margin-top:30px;font-size:16px;line-height:1.5;color:var(--sub);word-break:keep-all}#find .pro a{display:block;width:max-content;font-size:20px;font-weight:700;color:var(--deep);text-decoration:none;border-bottom:2px solid var(--deep);margin-bottom:5px}
 #back{margin-top:22px;font-size:17px;color:var(--sub);border-bottom:1px solid #93a69c;padding:8px 0}
 
@@ -402,7 +396,6 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   .top{flex-direction:column-reverse;align-items:stretch;gap:6px}
   .who{padding:0 4px 4px;font-size:16px;gap:12px}
   .who #school{min-width:0;margin-right:auto}
-  .who{position:static}.top:has(#trays:not([hidden])){margin-bottom:46px}#trays{left:auto;right:4px;top:calc(100% + 2px)}#trays img{width:44px}
   #learn{font-size:19px;padding:10px 15px 11px}
   .week{justify-content:space-between;gap:4px}.week button{flex:1 1 0;min-width:0;padding:0 2px 6px}
   .week button[aria-current=true]{flex:1.9 1 0;padding:0 4px 5px}
@@ -426,7 +419,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   #find .bg{right:auto;left:50%;top:auto;bottom:70px;width:min(118vw,calc((var(--vh) - 370px)*1.3333));transform:translateX(-50%);opacity:.9}
   #set{padding-bottom:86px}
   #find .by{right:20px;bottom:13px;max-width:calc(100vw - 92px);font-size:14px;line-height:1.5;text-align:right}
-  #find.busy .bg{display:none}
+  #find.busy .bg,#find.has .bg{display:none}
   .goWrap{padding-left:46px}
   .week .wt{flex:1;text-align:center;padding:18px 0 9px}
 
@@ -529,7 +522,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
 <main id="main" hidden>
   <div class="top">
     <nav class="week" id="week" aria-label="요일"></nav>
-    <div class="who"><button id="school" title="학교 바꾸기"></button><span class="mode" id="mode" role="group" aria-label="보기"><button data-v="day">하루</button><button data-v="week">한 주</button></span><button id="wkPrt" hidden>출력</button><button id="learn">학습</button><div id="trays" role="group" aria-label="우리 학교 식판"></div></div>
+    <div class="who"><button id="school" title="학교·식판 바꾸기"></button><span class="mode" id="mode" role="group" aria-label="보기"><button data-v="day">하루</button><button data-v="week">한 주</button></span><button id="wkPrt" hidden>출력</button><button id="learn">학습</button></div>
   </div>
   <div id="day"></div>
   <div id="wk" hidden></div>
@@ -545,6 +538,8 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <div class="row"><input id="q" type="text" autocomplete="off" enterkeyhint="search" placeholder="예) 한빛초"><select id="rg" aria-label="지역"></select></div>
     <p id="msg" role="status"></p>
     <ul id="hits"></ul>
+    <div id="mine" hidden><p>지금 학교 <b></b></p>
+      <p class="mt">우리 학교 식판 <span id="trayTip"></span></p><div class="opts" id="trayPick" role="group" aria-label="식판"></div></div>
     <button id="back" hidden>돌아가기</button>
     <p class="pro"><a id="toPlan" href="https://shim-sung-hyun.github.io/charum-meal/016/meal-plan.html">영양사용</a>한 주 식단을 짜면서 열량·영양소·알레르기를 봅니다.</p>
   </div>
@@ -1375,7 +1370,7 @@ const Meal = (() => {
   }
   const on = (d, c) => (weeks[wkey(monOf(d))] || []).find(x => x.d === d && (!c || x.c === c));
   const kinds = d => [1, 2, 3].filter(c => on(d, c));
-  /* 식판은 학교마다 하나(2026-12-27 선생님: 한 학교는 늘 같은 식판). 학교를 처음 고르면 지난 다섯 주 점심을 보고 반찬이 넷 넘는 날이 반 이상이면 네 칸으로 정해 학교와 함께 저장. 선생님이 학교 이름 아래 식판 그림을 눌러 바꿈 */
+  /* 식판은 학교마다 하나(2026-12-27 선생님: 한 학교는 늘 같은 식판). 학교를 처음 고르면 지난 다섯 주 점심을 보고 반찬이 넷 넘는 날이 반 이상이면 네 칸으로 정해 학교와 함께 저장. 선생님이 학교 이름을 누르면 나오는 화면의 '우리 학교 식판'에서 바꿈 */
   const TRAY = () => school && school.tray || '', useTray = () => Meal.seat4(TRAY() === '4');
   async function setTray() {
     if (!school || school.tray) return useTray(); const my = school, m = monOf(today()), got = [];
@@ -1534,7 +1529,7 @@ const Meal = (() => {
     if (view === 'day') days().forEach(d => { const b = el('button'), cur = d === day; b.append(el('i', '', cur ? when(d) : d === today() ? '오늘' : ''), wd(d) + (cur ? '요일' : ''), el('small', '', cur ? md(d) : dd(d))); b.setAttribute('aria-label', md(d) + ' ' + wd(d) + '요일'); if (cur) b.setAttribute('aria-current', 'true'); b.onclick = () => go(d); n.append(b); });
     else { const L = days(), a = L[0], z = L[L.length - 1], k = Math.round((D(mon) - D(monOf(t))) / 6048e5), w = el('p', 'wt'); if (Math.abs(k) < 2) w.append(el('b', '', ['지난주', '이번 주', '다음 주'][k + 1])); w.append(md(a) + ' ~ ' + (a.slice(4, 6) === z.slice(4, 6) ? +z.slice(6) + '일' : md(z))); n.append(w); }
     n.append(mv('›', '다음 주', 7));
-    { const v = Meal.plan([]).four ? '4' : '3'; $('#trays').hidden = view !== 'day'; document.querySelectorAll('#trays button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); } $('#wkPrt').hidden = view !== 'week' || !(weeks[wkey(mon)] || []).length; $('#school').textContent = school.n; $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
+    $('#wkPrt').hidden = view !== 'week' || !(weeks[wkey(mon)] || []).length; $('#school').textContent = school.n; $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
   }
   function draw() {
     show('main'); drawTop(); $('#day').hidden = view !== 'day'; $('#wk').hidden = view !== 'week'; $('#foot').hidden = false;
@@ -1594,8 +1589,12 @@ const Meal = (() => {
 
   /* ── 학교 찾기 ── */
   function show(w) { ['main', 'find', 'set'].forEach(k => $('#' + k).hidden = w !== k); document.body.classList.toggle('setup', w !== 'main'); }
-  [['3', '반찬 칸이 셋인 식판', 'tray'], ['4', '반찬 칸이 넷인 식판', 'tray4']].forEach(([v, n, f]) => { const b = el('button'); b.dataset.v = v; b.title = n; b.setAttribute('aria-label', n); b.append(img('tray/' + f + '.webp')); b.onclick = () => { if (!school || TRAY() === v) return; school.tray = v; store.set('webapp.meal.school', school); useTray(); draw(); }; $('#trays').append(b); });
-  function openFind() { show('find'); $('#back').hidden = !school; $('#q').value = ''; $('#hits').textContent = ''; $('#msg').textContent = ''; $('#find').classList.remove('busy'); scrollTo(0, 0); if (matchMedia('(pointer:fine)').matches) $('#q').focus(); }
+  [['3', '반찬 칸 셋', 'tray'], ['4', '반찬 칸 넷', 'tray4']].forEach(([v, n, f]) => { const b = el('button', 'opt'); b.dataset.v = v; b.append(img('tray/' + f + '.webp'), n); b.onclick = () => { if (!school) return; school.tray = v; store.set('webapp.meal.school', school); useTray(); myTray(); }; $('#trayPick').append(b); });
+  function myTray() {
+    document.querySelectorAll('#trayPick .opt').forEach(b => { const v = TRAY() === b.dataset.v; b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); }); $('#trayTip').textContent = TRAY() ? '날마다 이 식판이 나옵니다. 실제와 다르면 바꿔 주세요.' : '실제와 같은 것을 골라 주세요.';
+    $('#mine').hidden = !school; $('#find').classList.toggle('has', !!school); $('#mine b').textContent = school ? school.n : '';
+  }
+  function openFind() { show('find'); myTray(); $('#back').hidden = !school; $('#q').value = ''; $('#hits').textContent = ''; $('#msg').textContent = ''; $('#find').classList.remove('busy'); scrollTo(0, 0); if (matchMedia('(pointer:fine)').matches) $('#q').focus(); }
   REG.forEach(([v, n]) => { const o = el('option', '', n); o.value = v; $('#rg').append(o); });
   let ft = 0, fn = 0;
   const full = q => q.replace(/여중(학교)?$/, '여자중').replace(/여고(등학교)?$/, '여자고').replace(/초교$/, '초').replace(/\s+/g, '');
