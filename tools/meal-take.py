@@ -6,7 +6,7 @@
   python3 tools/meal-take.py put 폴더/reg.txt --dir 폴더 [--stiff id,id]   앱에 넣음: 그림 합치기 → 식판에 담기(--refit new) → 규칙·끝말(match.json) → say.json · ALIKE · meal-cost.js · meal-nutri.js → next.json에서 받은 장 지움
 reg.txt 한 줄: id ¦ 설명(뒤에 '음식이에요'가 붙음. 예: 감자에 치즈를 얹어 구운) ¦ 눈으로 가르기 어려운 짝 id(ALIKE) ¦ 재료와 g(meal-cost.js에 있는 이름만) ¦ 영양이 비슷한 id[*배]
   이미 앱에 있던 그림을 바꾸는 것(next.json "again")은 reg.txt에 안 적음. put은 적기 전에 이름을 모두 살펴 틀린 것이 있으면 아무것도 바꾸지 않고 멈춤.
-넣은 뒤: node tools/meal-cost.js · node tools/meal-nutri.js · node --max-old-space-size=1200 tools/meal-missing.js --who 넣은id들(새 그림에 붙는 이름을 한 줄도 빠짐없이 읽기 — 부탁해 둔 음식은 --changed에 안 나옴) · --changed · media-index.py · check-files.py"""
+넣은 뒤: node tools/meal-cost.js · node tools/meal-nutri.js · node --max-old-space-size=1200 tools/meal-missing.js --who 넣은id들(새 그림에 붙는 이름을 한 줄도 빠짐없이 읽기 — 부탁해 둔 음식은 --changed에 안 나옴) · --changed · check-files.py"""
 import datetime, glob, hashlib, json, os, re, shutil, subprocess, sys, zipfile
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); P = lambda *a: os.path.join(R, *a); A = sys.argv[1:]
 if len(A) < 2 or '--dir' not in A: sys.exit(__doc__)

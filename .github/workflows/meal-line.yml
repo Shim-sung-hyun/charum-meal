@@ -3,6 +3,8 @@
 # 자주 부르는 까닭: GitHub 예약은 두세 시간 늦거나 아예 빠지는 차례가 많음(2026-12-25에 하루 두 번으로는 한 번도 안 돌았음, photo-cartoon은 여섯 차례 가운데 세 번쯤 돎)
 name: meal-line
 on:
+  schedule:
+    - cron: '47 3-13/2 * * *'
   workflow_dispatch:
     inputs:
       max:
