@@ -221,15 +221,19 @@ const Meal = (() => {
     let ds = all.filter(d => rep(d) === d), free = ds.filter(d => d.opt === 'free'), sub = ds.filter(d => d.opt === 'sub'); ds = ds.filter(d => !d.opt);
     if (!ds.some(d => d.slot && d.slot !== 'drink')) { ds = ds.concat(sub); sub = []; }          /* 모두 대체식을 먹는 날 */
     const lend = (has, f) => { if (ds.some(has)) return; const d = free.find(f || has); if (d) { ds.push(d); free = free.filter(x => x !== d); } };
-    lend(kimchi); lend(d => d.slot === 'rice'); lend(d => d.slot === 'soup' && !MUL.test(d.name));
+    lend(kimchi);
+    /* 국수·죽이 주식인 날은 그릇째 국 칸에 두고 밥 칸은 비움(2026-12-27 선생님). 추가밥·자율밥도 밥 칸에 올리지 않고 목록에만 */
+    const bowl = d => d.slot === 'soup' && (BROTH.has(d.pic) || d.kind === '-면' || /죽$/.test(bare(d.name))) && !/미니|팥|호박|동지/.test(d.name);
+    if (!ds.some(bowl)) lend(d => d.slot === 'rice'); lend(d => d.slot === 'soup' && !MUL.test(d.name));
     const P = { rice: null, soup: null, side: [null, null, null], extra: [], rep }, by = s => ds.filter(d => d.slot === s);
     const rice = by('rice'), one = d => ONE.has(d.pic || d.kind), dish1 = d => one(d) && !NOODLE.has(d.pic || d.kind) && !/김밥|주먹밥|초밥|유부/.test(d.name), bap = rice.find(d => dish1(d) && !d.more) || rice.find(d => !one(d) && d.pic) || rice.find(d => !one(d)) || rice[0], noo = rice.find(d => NOODLE.has(d.pic || d.kind));
     const punch = d => d.pic === 'subak-hwachae', soup = by('soup').filter(d => !punch(d)), guk = soup.find(d => !BOWL.has(d.pic) && d.kind !== '-죽' && !MUL.test(d.name)), more = bap && bap !== noo && (bap.more || rice.some(d => d.more && !NOODLE.has(d.pic || d.kind)));
     const mainNoo = noo && bap !== noo && (more || !guk && !one(bap) && !/미니|무침|샐러드/.test(noo.name) && !soup.some(d => BROTH.has(d.pic)));      /* 국수가 주식이고 밥은 더 주는 날: 국수를 밥 칸에, 밥은 옆에 */
-    const plain = mainNoo ? noo : bap, real = (more && !mainNoo && soup.find(d => BROTH.has(d.pic))) || guk || soup.find(d => !MUL.test(d.name)) || soup[0]; P.rice = plain || null; P.soup = real || null;      /* 동치미·숭늉은 다른 국이 없을 때만 국 자리에 */
+    const plain = mainNoo ? noo : bap, real = ((!bap || more && !mainNoo) && soup.find(d => BROTH.has(d.pic))) || guk || soup.find(d => !MUL.test(d.name)) || soup[0]; P.rice = plain || null; P.soup = real || null;      /* 동치미·숭늉은 다른 국이 없을 때만 국 자리에 */
     const by2 = rice.filter(d => d !== plain), aside = mainNoo || dish1(plain || {}) ? by2.filter(d => !NOODLE.has(d.pic || d.kind)) : [];
     let side = by2.filter(d => !aside.includes(d)).concat(by('side'));                /* 밥이 따로 있는 날의 스파게티는 반찬 칸에 먼저 */
-    const inn = []; if (!P.rice) { P.rice = side.concat(by('snack')).find(d => PLATE.test(bare(d.name))) || (x => x.find(d => BROTH.has(d.pic) || d.kind === '-면') || x[0])(soup.filter(d => d !== real && !MUL.test(d.name))) || null; if (P.rice) { inn.push(P.rice); side = side.filter(d => d !== P.rice); } }      /* 밥이 없는 날은 햄버거·샌드위치 같은 것이, 없으면 두 번째 국(국수)이 밥 칸에 */
+    const inn = [], hold = !P.rice && ds.some(bowl) && all.some(d => d.slot === 'rice' && d.opt);      /* 국수·죽에 밥이 딸린 날의 밥 칸은 비워 둠 */
+    if (!P.rice && !hold) { P.rice = side.concat(by('snack')).find(d => PLATE.test(bare(d.name))) || (x => x.find(d => BROTH.has(d.pic) || d.kind === '-면') || x[0])(soup.filter(d => d !== real && !MUL.test(d.name))) || null; if (P.rice) { inn.push(P.rice); side = side.filter(d => d !== P.rice); } }      /* 밥이 없는 날은 햄버거·샌드위치 같은 것이, 없으면 두 번째 국(국수)이 밥 칸에 */
     const kim = KIM.map(k => side.find(d => d.kind === k)).find(Boolean) || side.find(kimchi);
     /* 네 칸 식판(2026-12-27 선생님): 왼쪽 끝·오른쪽 끝은 둥근 칸, 가운데 둘은 타원 칸, 김치는 늘 오른쪽 타원. 어느 식판인지는 학교마다 하나로 정해 날마다 같음(seat4) */
     P.four = FOUR; P.dishes = side.length; if (FOUR) P.side.push(null);
