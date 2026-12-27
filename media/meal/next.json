@@ -473,12 +473,6 @@
    "note": "PROMPTS-016-food-48.txt",
    "pieces": [
     {
-     "id": "kolrabi-dangam",
-     "name": "콜라비단감무침",
-     "kind": "side",
-     "rule": "^콜라비단감무침$"
-    },
-    {
      "id": "salmon-salad",
      "name": "훈제연어샐러드",
      "kind": "side",
@@ -611,12 +605,6 @@
      "name": "족발덮밥",
      "kind": "rice",
      "rule": "족발(매콤)?덮밥$"
-    },
-    {
-     "id": "ham-sukju",
-     "name": "햄숙주볶음",
-     "kind": "side",
-     "rule": "^햄숙주볶음$"
     },
     {
      "id": "danhobak-muchim",
@@ -805,12 +793,6 @@
      "rule": "^돼지곱창떡볶음$"
     },
     {
-     "id": "kkokko-tendong",
-     "name": "꼬꼬텐동",
-     "kind": "rice",
-     "rule": "^꼬꼬텐동$"
-    },
-    {
      "id": "shrimp-chips",
      "name": "쉬림프앤칩스",
      "kind": "side",
@@ -899,12 +881,6 @@
      "name": "우렁살죽순무침",
      "kind": "side",
      "rule": "^우렁살죽순무침$"
-    },
-    {
-     "id": "saeu-ball-salad",
-     "name": "새우볼샐러드",
-     "kind": "side",
-     "rule": "새우볼샐러드$"
     },
     {
      "id": "garlic-rusk",
@@ -1029,12 +1005,6 @@
      "rule": "^브로콜리베이컨샐러드$"
     },
     {
-     "id": "sigeumchi-paprika",
-     "name": "시금치파프리카무침",
-     "kind": "side",
-     "rule": "^시금치파프리카무침$"
-    },
-    {
      "id": "kimchi-pizza-hambak",
      "name": "김치피자함박",
      "kind": "side",
@@ -1053,12 +1023,6 @@
      "name": "딸기누룽지롤",
      "kind": "snack",
      "rule": "딸기누룽지롤$"
-    },
-    {
-     "id": "fried-tteok",
-     "name": "튀김떡",
-     "kind": "side",
-     "rule": "^(우리쌀)?튀김떡$"
     },
     {
      "id": "dubu-spam",
@@ -1145,12 +1109,6 @@
    "note": "PROMPTS-016-food-49.txt",
    "pieces": [
     {
-     "id": "jokjjim-cheese",
-     "name": "양념족찜치즈구이",
-     "kind": "side",
-     "rule": "족(찜|발)치즈구이$"
-    },
-    {
      "id": "chicken-wrap",
      "name": "핫크런치치킨랩",
      "kind": "snack",
@@ -1215,12 +1173,6 @@
      "rule": "^콩포트$"
     },
     {
-     "id": "chamchi-yachae",
-     "name": "참치야채볶음",
-     "kind": "side",
-     "rule": "^참치(야채|채소)볶음$"
-    },
-    {
      "id": "oi-myeongran",
      "name": "오이명란마요무침",
      "kind": "side",
@@ -1245,12 +1197,6 @@
      "name": "앙버터",
      "kind": "snack",
      "rule": "^앙버터(빵)?$"
-    },
-    {
-     "id": "curry-finger",
-     "name": "돈육카레핑거튀김",
-     "kind": "side",
-     "rule": "^돈육카레핑거튀김$"
     },
     {
      "id": "ham-gamjajeon",
@@ -1433,12 +1379,6 @@
    "note": "PROMPTS-016-food-49.txt",
    "pieces": [
     {
-     "id": "toran-jorim",
-     "name": "알토란조림",
-     "kind": "side",
-     "rule": "^알토란조림$"
-    },
-    {
      "id": "sogogi-cheong",
      "name": "쇠고기청경채볶음",
      "kind": "side",
@@ -1475,12 +1415,6 @@
      "name": "치즈볼꼬치",
      "kind": "side",
      "rule": "치즈볼꼬치$"
-    },
-    {
-     "id": "jjokpa-sukhoe",
-     "name": "쪽파숙회무침",
-     "kind": "side",
-     "rule": "^쪽파숙회무침$"
     },
     {
      "id": "deulgireum-dangmyeon",
@@ -1861,12 +1795,6 @@
      "rule": "봉어묵(튀김|구이)$"
     },
     {
-     "id": "parae-saeu",
-     "name": "건파래새우볶음",
-     "kind": "side",
-     "rule": "^건파래새우볶음$"
-    },
-    {
      "id": "odi-pudding",
      "name": "오디푸딩",
      "kind": "snack",
@@ -1969,6 +1897,102 @@
      "rule": "^떡순대강정$|^순대떡강정$"
     }
    ]
+  },
+  {
+   "n": 678,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-51.txt",
+   "pieces": [
+    {
+     "id": "saeu-ball-salad",
+     "name": "새우볼샐러드",
+     "kind": "side",
+     "rule": "새우볼샐러드$"
+    },
+    {
+     "id": "fried-tteok",
+     "name": "튀김떡",
+     "kind": "side",
+     "rule": "^(우리쌀)?튀김떡$"
+    },
+    {
+     "id": "curry-finger",
+     "name": "돈육카레핑거튀김",
+     "kind": "side",
+     "rule": "^돈육카레핑거튀김$"
+    },
+    {
+     "id": "parae-saeu",
+     "name": "건파래새우볶음",
+     "kind": "side",
+     "rule": "^건파래새우볶음$"
+    }
+   ]
+  },
+  {
+   "n": 679,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-51.txt",
+   "pieces": [
+    {
+     "id": "kkokko-tendong",
+     "name": "꼬꼬텐동",
+     "kind": "rice",
+     "rule": "^꼬꼬텐동$"
+    },
+    {
+     "id": "jjokpa-sukhoe",
+     "name": "쪽파숙회무침",
+     "kind": "side",
+     "rule": "^쪽파숙회무침$"
+    },
+    {
+     "id": "jokjjim-cheese",
+     "name": "양념족찜치즈구이",
+     "kind": "side",
+     "rule": "족(찜|발)치즈구이$"
+    },
+    {
+     "id": "chamchi-yachae",
+     "name": "참치야채볶음",
+     "kind": "side",
+     "rule": "^참치(야채|채소)볶음$"
+    }
+   ]
+  },
+  {
+   "n": 680,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-51.txt",
+   "pieces": [
+    {
+     "id": "kolrabi-dangam",
+     "name": "콜라비단감무침",
+     "kind": "side",
+     "rule": "^콜라비단감무침$"
+    },
+    {
+     "id": "ham-sukju",
+     "name": "햄숙주볶음",
+     "kind": "side",
+     "rule": "^햄숙주볶음$"
+    },
+    {
+     "id": "toran-jorim",
+     "name": "알토란조림",
+     "kind": "side",
+     "rule": "^알토란조림$"
+    },
+    {
+     "id": "sigeumchi-paprika",
+     "name": "시금치파프리카무침",
+     "kind": "side",
+     "rule": "^시금치파프리카무침$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -2001,5 +2025,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 677
+ "last": 680
 }
