@@ -371,166 +371,6 @@
    ]
   },
   {
-   "n": 676,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-50.txt",
-   "pieces": [
-    {
-     "id": "bunmoja-jorim",
-     "name": "분모자돈육조림",
-     "kind": "side",
-     "rule": "^분모자(돈육|돼지고기)(조림|찜)$"
-    },
-    {
-     "id": "bajirak-muchim",
-     "name": "바지락무침",
-     "kind": "side",
-     "rule": "^바지락무침$"
-    },
-    {
-     "id": "mara-ball",
-     "name": "마라치킨볼",
-     "kind": "side",
-     "rule": "^마라치킨볼$"
-    },
-    {
-     "id": "putmaneul-ojingeo",
-     "name": "풋마늘오징어초회",
-     "kind": "side",
-     "rule": "^풋마늘(오징)?어초회$"
-    }
-   ]
-  },
-  {
-   "n": 677,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-50.txt",
-   "pieces": [
-    {
-     "id": "noodle-tteok",
-     "name": "누들떡볶음",
-     "kind": "side",
-     "rule": "^누들떡볶(음|이)"
-    },
-    {
-     "id": "ojingeo-tangsu",
-     "name": "오징어탕수",
-     "kind": "side",
-     "rule": "^오징어탕수육?$"
-    },
-    {
-     "id": "samgyeop-deopbap",
-     "name": "삼겹살덮밥",
-     "kind": "rice",
-     "rule": "^삼겹살?덮밥$"
-    },
-    {
-     "id": "tteok-sundae-gangjeong",
-     "name": "떡순대강정",
-     "kind": "side",
-     "rule": "^떡순대강정$|^순대떡강정$"
-    }
-   ]
-  },
-  {
-   "n": 678,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-51.txt",
-   "pieces": [
-    {
-     "id": "saeu-ball-salad",
-     "name": "새우볼샐러드",
-     "kind": "side",
-     "rule": "새우볼샐러드$"
-    },
-    {
-     "id": "fried-tteok",
-     "name": "튀김떡",
-     "kind": "side",
-     "rule": "^(우리쌀)?튀김떡$"
-    },
-    {
-     "id": "curry-finger",
-     "name": "돈육카레핑거튀김",
-     "kind": "side",
-     "rule": "^돈육카레핑거튀김$"
-    },
-    {
-     "id": "parae-saeu",
-     "name": "건파래새우볶음",
-     "kind": "side",
-     "rule": "^건파래새우볶음$"
-    }
-   ]
-  },
-  {
-   "n": 679,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-51.txt",
-   "pieces": [
-    {
-     "id": "kkokko-tendong",
-     "name": "꼬꼬텐동",
-     "kind": "rice",
-     "rule": "^꼬꼬텐동$"
-    },
-    {
-     "id": "jjokpa-sukhoe",
-     "name": "쪽파숙회무침",
-     "kind": "side",
-     "rule": "^쪽파숙회무침$"
-    },
-    {
-     "id": "jokjjim-cheese",
-     "name": "양념족찜치즈구이",
-     "kind": "side",
-     "rule": "족(찜|발)치즈구이$"
-    },
-    {
-     "id": "chamchi-yachae",
-     "name": "참치야채볶음",
-     "kind": "side",
-     "rule": "^참치(야채|채소)볶음$"
-    }
-   ]
-  },
-  {
-   "n": 680,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-51.txt",
-   "pieces": [
-    {
-     "id": "kolrabi-dangam",
-     "name": "콜라비단감무침",
-     "kind": "side",
-     "rule": "^콜라비단감무침$"
-    },
-    {
-     "id": "ham-sukju",
-     "name": "햄숙주볶음",
-     "kind": "side",
-     "rule": "^햄숙주볶음$"
-    },
-    {
-     "id": "toran-jorim",
-     "name": "알토란조림",
-     "kind": "side",
-     "rule": "^알토란조림$"
-    },
-    {
-     "id": "sigeumchi-paprika",
-     "name": "시금치파프리카무침",
-     "kind": "side",
-     "rule": "^시금치파프리카무침$"
-    }
-   ]
-  },
-  {
    "n": 681,
    "cells": "2x2",
    "kind": "side",
@@ -857,12 +697,6 @@
    "note": "PROMPTS-016-food-52.txt",
    "pieces": [
     {
-     "id": "danhobak-beombeok",
-     "name": "단호박범벅",
-     "kind": "side",
-     "rule": "^단호박범벅$"
-    },
-    {
      "id": "pork-steak-bokkeum",
      "name": "돈육스테이크볶음",
      "kind": "side",
@@ -1033,12 +867,6 @@
      "name": "콩국",
      "kind": "soup",
      "rule": "^콩국$"
-    },
-    {
-     "id": "muldog-tang",
-     "name": "물떡꼬지탕",
-     "kind": "soup",
-     "rule": "^물떡꼬[지치]탕$"
     }
    ]
   },
@@ -2457,28 +2285,10 @@
    "note": "PROMPTS-016-food-54.txt",
    "pieces": [
     {
-     "id": "ori-maneul",
-     "name": "오리고기마늘버섯구이",
-     "kind": "side",
-     "rule": "^(오리고기마늘버섯구이|오리마늘구이)$"
-    },
-    {
      "id": "janpa-muguk",
      "name": "잔파무국",
      "kind": "soup",
      "rule": "^(잔파무국|쪽파무국)$"
-    },
-    {
-     "id": "broccoli-deulkkae",
-     "name": "들깨브로콜리무침",
-     "kind": "side",
-     "rule": "^들깨브로콜리무침$"
-    },
-    {
-     "id": "bomdong-oriental",
-     "name": "봄동오리엔탈무침",
-     "kind": "side",
-     "rule": "^봄동오리엔탈무침$"
     }
    ]
   },
@@ -2520,12 +2330,6 @@
    "kind": "side",
    "note": "PROMPTS-016-food-54.txt",
    "pieces": [
-    {
-     "id": "gamjachae-eomuk",
-     "name": "감자채어묵볶음",
-     "kind": "side",
-     "rule": "^(감자채어묵볶음|어묵감자채볶음)$"
-    },
     {
      "id": "mu-maeun-jorim",
      "name": "매콤무조림",
@@ -2627,12 +2431,6 @@
      "name": "짬뽕두부찌개",
      "kind": "soup",
      "rule": "^짬뽕두부찌개$"
-    },
-    {
-     "id": "namhaecho",
-     "name": "남해초나물무침",
-     "kind": "side",
-     "rule": "^남해초나물무침$"
     },
     {
      "id": "matsal-jeon",
@@ -3391,12 +3189,6 @@
      "rule": "^매콤바베큐돈육구이$"
     },
     {
-     "id": "kong-ttaengcho",
-     "name": "찹쌀콩땡초볶음",
-     "kind": "side",
-     "rule": "^찹쌀콩땡초볶음$"
-    },
-    {
      "id": "buldak-sujebi",
      "name": "불닭크리미수제비범벅",
      "kind": "side",
@@ -3601,6 +3393,70 @@
      "rule": "^(돼지사태찌개|돈육갈비찌개)$"
     }
    ]
+  },
+  {
+   "n": 777,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-56.txt",
+   "pieces": [
+    {
+     "id": "kong-ttaengcho",
+     "name": "찹쌀콩땡초볶음",
+     "kind": "side",
+     "rule": "^찹쌀콩땡초볶음$"
+    },
+    {
+     "id": "namhaecho",
+     "name": "남해초나물무침",
+     "kind": "side",
+     "rule": "^남해초나물무침$"
+    },
+    {
+     "id": "gamjachae-eomuk",
+     "name": "감자채어묵볶음",
+     "kind": "side",
+     "rule": "^(감자채어묵볶음|어묵감자채볶음)$"
+    },
+    {
+     "id": "ori-maneul",
+     "name": "오리고기마늘버섯구이",
+     "kind": "side",
+     "rule": "^(오리고기마늘버섯구이|오리마늘구이)$"
+    }
+   ]
+  },
+  {
+   "n": 778,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-56.txt",
+   "pieces": [
+    {
+     "id": "broccoli-deulkkae",
+     "name": "들깨브로콜리무침",
+     "kind": "side",
+     "rule": "^들깨브로콜리무침$"
+    },
+    {
+     "id": "bomdong-oriental",
+     "name": "봄동오리엔탈무침",
+     "kind": "side",
+     "rule": "^봄동오리엔탈무침$"
+    },
+    {
+     "id": "danhobak-beombeok",
+     "name": "단호박범벅",
+     "kind": "side",
+     "rule": "^단호박범벅$"
+    },
+    {
+     "id": "muldog-tang",
+     "name": "물떡꼬지탕",
+     "kind": "soup",
+     "rule": "^물떡꼬[지치]탕$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -3633,5 +3489,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 776
+ "last": 778
 }
