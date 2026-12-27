@@ -2,6 +2,7 @@
 """받은 급식 그림 한 묶음을 앱에 넣기 (016, 2026-12-27) — 세션마다 손으로 하던 일을 네 단계로 묶음.
   python3 tools/meal-take.py open 받은.zip --dir 폴더     풀어서 01.png…로 이름 붙이고(폴더/z) 한눈에 볼 그림 v0.jpg…를 만듦 → 하나씩 봄(열두 장씩, 왼쪽부터)
   python3 tools/meal-take.py cut "1:532 2:531 …" --skip id,id --dir 폴더   그림 번호:장 번호(next.json). 뒤에서 돌릴 것(한 장에 1분, 메모리 6GB) — 둘씩 나란히. 기록 폴더/o1·o2
+     --next 파일   이상한 것을 새 장으로 먼저 옮겼으면(프롬프트부터 드리느라) 옮기기 전 next.json을 줌 — 안 주면 빠진 칸만큼 자리가 밀려 이름이 엇갈림. 옮긴 id는 --skip에
   python3 tools/meal-take.py look --dir 폴더             오린 것을 모아 봄(c0.jpg…). 잘린 것·그릇에 담긴 것·다른 음식이 있으면 그 id를 폴더/drop.txt에 적음
   python3 tools/meal-take.py put 폴더/reg.txt --dir 폴더 [--stiff id,id]   앱에 넣음: 그림 합치기 → 식판에 담기(--refit new) → 규칙·끝말(match.json) → say.json · ALIKE · meal-cost.js · meal-nutri.js → next.json에서 받은 장 지움
 reg.txt 한 줄: id ¦ 설명(뒤에 '음식이에요'가 붙음. 예: 감자에 치즈를 얹어 구운) ¦ 눈으로 가르기 어려운 짝 id(ALIKE) ¦ 재료와 g(meal-cost.js에 있는 이름만) ¦ 영양이 비슷한 id[*배]
@@ -13,7 +14,7 @@ if len(A) < 2 or '--dir' not in A: sys.exit(__doc__)
 def opt(k):
     if k not in A: return ''
     i = A.index(k); v = A[i + 1]; del A[i:i + 2]; return v
-D = os.path.abspath(opt('--dir')); skip = {x for x in opt('--skip').split(',') if x}; stiff = [x for x in opt('--stiff').split(',') if x]; cmd = A[0]; os.makedirs(D, exist_ok=True)
+D = os.path.abspath(opt('--dir')); skip = {x for x in opt('--skip').split(',') if x}; stiff = [x for x in opt('--stiff').split(',') if x]; nx = opt('--next'); cmd = A[0]; os.makedirs(D, exist_ok=True)
 J = lambda p: json.load(open(p, encoding='utf-8')); M = lambda *a: P('media/meal', *a)
 def save(p, o):   # 들여쓰기와 끝줄을 원래대로
     r = open(p, encoding='utf-8').read(); n = re.match(r'[\[{]\n( *)', r); open(p, 'w', encoding='utf-8').write(json.dumps(o, ensure_ascii=False, indent=len(n[1]) if n else None) + ('\n' if r.endswith('\n') else ''))
@@ -33,8 +34,8 @@ if cmd == 'open':
         n += 1; open(f'{D}/z/{n:02d}.png', 'wb').write(z.read(i))
     print(n, '장'); board([(os.path.basename(f)[:2], f) for f in sorted(glob.glob(D + '/z/*.png'))], 436, 436, 4, 3, 'v')
 elif cmd == 'cut':
-    T = {s['n']: s['pieces'] for s in J(M('next.json'))['sheets']}; mp = {int(a): int(b) for a, b in (x.split(':') for x in A[1].split())}; assert len(set(mp.values())) == len(mp), '같은 장이 두 번'; bad = [n for n in mp.values() if n not in T]; assert not bad, ('부탁한 장이 아님', bad)
-    json.dump({'map': mp, 'skip': sorted(skip)}, open(D + '/map.json', 'w')); shutil.copy(M('next.json'), D + '/next-old.json'); L = {'1': [], '2': []}
+    T = {s['n']: s['pieces'] for s in J(nx or M('next.json'))['sheets']}; mp = {int(a): int(b) for a, b in (x.split(':') for x in A[1].split())}; assert len(set(mp.values())) == len(mp), '같은 장이 두 번'; bad = [n for n in mp.values() if n not in T]; assert not bad, ('부탁한 장이 아님', bad)
+    json.dump({'map': mp, 'skip': sorted(skip)}, open(D + '/map.json', 'w')); shutil.copy(nx or M('next.json'), D + '/next-old.json'); L = {'1': [], '2': []}
     for i, (f, n) in enumerate(mp.items()): L['12'[i % 2]].append((f, ','.join('-' if p['id'] in skip else p['id'] + '=' + p['name'] + ('::' + p['kind'] if p['kind'] != 'side' else '') for p in T[n])))
     pr = []
     for l in '12':
