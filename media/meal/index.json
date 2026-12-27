@@ -33846,5 +33846,623 @@
   "nat": 1,
   "on": "on/mandu-salad.webp",
   "dish": "dish/mandu-salad.webp"
+ },
+ "topping-darkchoco": {
+  "file": "food/topping-darkchoco.webp",
+  "name": "토핑다크초코",
+  "slot": "snack",
+  "size": [
+   274,
+   237
+  ],
+  "names": [],
+  "on": "on/topping-darkchoco.webp"
+ },
+ "baengeopo-almond": {
+  "file": "food/baengeopo-almond.webp",
+  "name": "아몬드뱅어포양념구이",
+  "slot": "side",
+  "size": [
+   394,
+   302
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/baengeopo-almond.webp",
+  "dish": "dish/baengeopo-almond.webp"
+ },
+ "curry-jjimdak": {
+  "file": "food/curry-jjimdak.webp",
+  "name": "매콤카레찜닭",
+  "slot": "side",
+  "size": [
+   396,
+   324
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/curry-jjimdak.webp",
+  "dish": "dish/curry-jjimdak.webp"
+ },
+ "hunje-chicken": {
+  "file": "food/hunje-chicken.webp",
+  "name": "훈제치킨",
+  "slot": "side",
+  "size": [
+   368,
+   305
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/hunje-chicken.webp",
+  "dish": "dish/hunje-chicken.webp"
+ },
+ "creamcheese": {
+  "file": "food/creamcheese.webp",
+  "name": "크림치즈",
+  "slot": "snack",
+  "size": [
+   262,
+   253
+  ],
+  "names": [],
+  "on": "on/creamcheese.webp"
+ },
+ "alien-chocoball": {
+  "file": "food/alien-chocoball.webp",
+  "name": "엄마는외계인초코볼",
+  "slot": "snack",
+  "size": [
+   294,
+   274
+  ],
+  "names": [],
+  "on": "on/alien-chocoball.webp"
+ },
+ "waffle-hash": {
+  "file": "food/waffle-hash.webp",
+  "name": "미니와플해쉬브라운",
+  "slot": "side",
+  "size": [
+   315,
+   323
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/waffle-hash.webp",
+  "dish": "dish/waffle-hash.webp"
+ },
+ "blueberry-danhobak": {
+  "file": "food/blueberry-danhobak.webp",
+  "name": "블루베리생크림단호박범벅",
+  "slot": "side",
+  "size": [
+   322,
+   293
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/blueberry-danhobak.webp",
+  "dish": "dish/blueberry-danhobak.webp"
+ },
+ "vinegar-soda": {
+  "file": "food/vinegar-soda.webp",
+  "name": "애사비소다오리지널",
+  "slot": "drink",
+  "size": [
+   242,
+   347
+  ],
+  "names": [],
+  "on": "on/vinegar-soda.webp"
+ },
+ "china-ttangkong": {
+  "file": "food/china-ttangkong.webp",
+  "name": "중국식땅콩볶음",
+  "slot": "side",
+  "size": [
+   367,
+   362
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/china-ttangkong.webp",
+  "dish": "dish/china-ttangkong.webp"
+ },
+ "kaljip-galbi-pachae": {
+  "file": "food/kaljip-galbi-pachae.webp",
+  "name": "칼집갈비맛구이&파채무침",
+  "slot": "side",
+  "size": [
+   428,
+   376
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kaljip-galbi-pachae.webp",
+  "dish": "dish/kaljip-galbi-pachae.webp"
+ },
+ "hamcho-bap": {
+  "file": "food/hamcho-bap.webp",
+  "name": "함초쌀밥",
+  "slot": "rice",
+  "size": [
+   374,
+   360
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/hamcho-bap.webp"
+ },
+ "clear-cola": {
+  "file": "food/clear-cola.webp",
+  "name": "클리어콜라",
+  "slot": "drink",
+  "size": [
+   218,
+   341
+  ],
+  "names": [],
+  "on": "on/clear-cola.webp"
+ },
+ "drink-jelly": {
+  "file": "food/drink-jelly.webp",
+  "name": "마시는청포도젤리",
+  "slot": "snack",
+  "size": [
+   208,
+   376
+  ],
+  "names": [],
+  "on": "on/drink-jelly.webp"
+ },
+ "spicy-deunggalbi": {
+  "file": "food/spicy-deunggalbi.webp",
+  "name": "매운등갈비",
+  "slot": "side",
+  "size": [
+   393,
+   385
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/spicy-deunggalbi.webp",
+  "dish": "dish/spicy-deunggalbi.webp"
+ },
+ "mini-steak": {
+  "file": "food/mini-steak.webp",
+  "name": "미니스테이크",
+  "slot": "side",
+  "size": [
+   348,
+   343
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/mini-steak.webp",
+  "dish": "dish/mini-steak.webp"
+ },
+ "tulip-stick": {
+  "file": "food/tulip-stick.webp",
+  "name": "자메이카튤립스틱",
+  "slot": "side",
+  "size": [
+   346,
+   317
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/tulip-stick.webp",
+  "dish": "dish/tulip-stick.webp"
+ },
+ "janpa-ganghoe": {
+  "file": "food/janpa-ganghoe.webp",
+  "name": "잔파애느타리강회",
+  "slot": "side",
+  "size": [
+   353,
+   327
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/janpa-ganghoe.webp",
+  "dish": "dish/janpa-ganghoe.webp"
+ },
+ "lemon-soda": {
+  "file": "food/lemon-soda.webp",
+  "name": "레몬소다",
+  "slot": "drink",
+  "size": [
+   205,
+   317
+  ],
+  "names": [],
+  "on": "on/lemon-soda.webp"
+ },
+ "ttaengcho-bong-kkochi": {
+  "file": "food/ttaengcho-bong-kkochi.webp",
+  "name": "미니땡초봉꼬치",
+  "slot": "side",
+  "size": [
+   374,
+   313
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/ttaengcho-bong-kkochi.webp",
+  "dish": "dish/ttaengcho-bong-kkochi.webp"
+ },
+ "agwipo-muchim": {
+  "file": "food/agwipo-muchim.webp",
+  "name": "아귀포무침",
+  "slot": "side",
+  "size": [
+   355,
+   326
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/agwipo-muchim.webp",
+  "dish": "dish/agwipo-muchim.webp"
+ },
+ "almond-flake": {
+  "file": "food/almond-flake.webp",
+  "name": "아몬드후레이크시리얼",
+  "slot": "snack",
+  "size": [
+   341,
+   320
+  ],
+  "names": [],
+  "on": "on/almond-flake.webp"
+ },
+ "dasima-jangguk": {
+  "file": "food/dasima-jangguk.webp",
+  "name": "다시마장국",
+  "slot": "soup",
+  "size": [
+   285,
+   285
+  ],
+  "names": [],
+  "on": "on/dasima-jangguk.webp"
+ },
+ "kaljip-don": {
+  "file": "food/kaljip-don.webp",
+  "name": "칼집돈구이",
+  "slot": "side",
+  "size": [
+   343,
+   322
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kaljip-don.webp",
+  "dish": "dish/kaljip-don.webp"
+ },
+ "double-hambak": {
+  "file": "food/double-hambak.webp",
+  "name": "더블함박범벅",
+  "slot": "side",
+  "size": [
+   348,
+   341
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/double-hambak.webp",
+  "dish": "dish/double-hambak.webp"
+ },
+ "redmayo-chicken": {
+  "file": "food/redmayo-chicken.webp",
+  "name": "멕시칸레드마요치킨",
+  "slot": "side",
+  "size": [
+   347,
+   338
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/redmayo-chicken.webp",
+  "dish": "dish/redmayo-chicken.webp"
+ },
+ "romaine-ssam": {
+  "file": "food/romaine-ssam.webp",
+  "name": "쌈추.로메인.깻잎",
+  "slot": "side",
+  "size": [
+   434,
+   313
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/romaine-ssam.webp",
+  "dish": "dish/romaine-ssam.webp"
+ },
+ "vita-jamong": {
+  "file": "food/vita-jamong.webp",
+  "name": "비타500자몽",
+  "slot": "drink",
+  "size": [
+   121,
+   350
+  ],
+  "names": [],
+  "on": "on/vita-jamong.webp"
+ },
+ "wakppu-ball": {
+  "file": "food/wakppu-ball.webp",
+  "name": "졸업축하왁뿌볼",
+  "slot": "snack",
+  "size": [
+   251,
+   252
+  ],
+  "names": [],
+  "on": "on/wakppu-ball.webp"
+ },
+ "neutari-cho": {
+  "file": "food/neutari-cho.webp",
+  "name": "느타리버섯초회",
+  "slot": "side",
+  "size": [
+   404,
+   369
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/neutari-cho.webp",
+  "dish": "dish/neutari-cho.webp"
+ },
+ "namul-bap": {
+  "file": "food/namul-bap.webp",
+  "name": "나물밥",
+  "slot": "rice",
+  "size": [
+   387,
+   379
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/namul-bap.webp"
+ },
+ "kkwari-meat": {
+  "file": "food/kkwari-meat.webp",
+  "name": "쇠고기꽈리고추장조림",
+  "slot": "side",
+  "size": [
+   387,
+   356
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kkwari-meat.webp",
+  "dish": "dish/kkwari-meat.webp"
+ },
+ "fish-friends": {
+  "file": "food/fish-friends.webp",
+  "name": "피쉬프랜즈",
+  "slot": "side",
+  "size": [
+   385,
+   315
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/fish-friends.webp",
+  "dish": "dish/fish-friends.webp"
+ },
+ "dal-tteok": {
+  "file": "food/dal-tteok.webp",
+  "name": "달떡",
+  "slot": "snack",
+  "size": [
+   286,
+   283
+  ],
+  "names": [],
+  "on": "on/dal-tteok.webp"
+ },
+ "chicken-tortilla": {
+  "file": "food/chicken-tortilla.webp",
+  "name": "치킨또띠야",
+  "slot": "side",
+  "size": [
+   365,
+   366
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chicken-tortilla.webp",
+  "dish": "dish/chicken-tortilla.webp"
+ },
+ "solip-jaban": {
+  "file": "food/solip-jaban.webp",
+  "name": "돼지고기솔잎자반",
+  "slot": "side",
+  "size": [
+   368,
+   355
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/solip-jaban.webp",
+  "dish": "dish/solip-jaban.webp"
+ },
+ "don-pie5": {
+  "file": "food/don-pie5.webp",
+  "name": "5겹돈파이",
+  "slot": "side",
+  "size": [
+   371,
+   357
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/don-pie5.webp",
+  "dish": "dish/don-pie5.webp"
+ },
+ "twinkle-chicken": {
+  "file": "food/twinkle-chicken.webp",
+  "name": "트윙클치킨",
+  "slot": "side",
+  "size": [
+   349,
+   333
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/twinkle-chicken.webp",
+  "dish": "dish/twinkle-chicken.webp"
+ },
+ "dwaekoba": {
+  "file": "food/dwaekoba.webp",
+  "name": "숯불돼코바",
+  "slot": "side",
+  "size": [
+   381,
+   373
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dwaekoba.webp",
+  "dish": "dish/dwaekoba.webp"
+ },
+ "jjukku-makchang": {
+  "file": "food/jjukku-makchang.webp",
+  "name": "이쭈꾸막",
+  "slot": "side",
+  "size": [
+   380,
+   368
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/jjukku-makchang.webp",
+  "dish": "dish/jjukku-makchang.webp"
+ },
+ "tomato-bap": {
+  "file": "food/tomato-bap.webp",
+  "name": "토마토쌀밥",
+  "slot": "rice",
+  "size": [
+   353,
+   342
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/tomato-bap.webp"
+ },
+ "oi-raita": {
+  "file": "food/oi-raita.webp",
+  "name": "오이라이타",
+  "slot": "side",
+  "size": [
+   352,
+   345
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/oi-raita.webp",
+  "dish": "dish/oi-raita.webp"
+ },
+ "bidal-tteok": {
+  "file": "food/bidal-tteok.webp",
+  "name": "보름달크림떡",
+  "slot": "snack",
+  "size": [
+   289,
+   287
+  ],
+  "names": [],
+  "on": "on/bidal-tteok.webp"
+ },
+ "pizza-chicken-set": {
+  "file": "food/pizza-chicken-set.webp",
+  "name": "피치세트",
+  "slot": "side",
+  "size": [
+   394,
+   386
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/pizza-chicken-set.webp",
+  "dish": "dish/pizza-chicken-set.webp"
+ },
+ "lingtea-zero": {
+  "file": "food/lingtea-zero.webp",
+  "name": "링티제로",
+  "slot": "drink",
+  "size": [
+   147,
+   340
+  ],
+  "names": [],
+  "on": "on/lingtea-zero.webp"
+ },
+ "confidence": {
+  "file": "food/confidence.webp",
+  "name": "컨피던스",
+  "slot": "drink",
+  "size": [
+   146,
+   341
+  ],
+  "names": [],
+  "on": "on/confidence.webp"
+ },
+ "zanmang-vita": {
+  "file": "food/zanmang-vita.webp",
+  "name": "잔망비타",
+  "slot": "drink",
+  "size": [
+   192,
+   355
+  ],
+  "names": [],
+  "on": "on/zanmang-vita.webp"
+ },
+ "prune-stick": {
+  "file": "food/prune-stick.webp",
+  "name": "자두푸룬스틱",
+  "slot": "drink",
+  "size": [
+   92,
+   345
+  ],
+  "names": [],
+  "on": "on/prune-stick.webp"
  }
 }

@@ -2178,6 +2178,54 @@ haemul-wanja: 오징어25 새우20 두부15 부침가루5
 sagwa-sangchu: 상추35 사과25 양념4
 golbaengi-gonyak: 골뱅이25 곤약25 오이15 당근5 양념8
 mandu-salad: 만두50 상추25 양배추10 방울토마토10 드레싱8
+topping-darkchoco: 떠먹는요거트85 초콜릿10
+baengeopo-almond: 쥐포15 견과6 양념8
+curry-jjimdak: 닭고기90 감자30 당근15 양파15 카레가루8
+hunje-chicken: 닭고기100 소스5
+creamcheese: 치즈20
+alien-chocoball: 초콜릿12 과자5
+waffle-hash: 감자60 식용유6
+blueberry-danhobak: 단호박60 생크림15 블루베리10
+vinegar-soda: 주스150
+china-ttangkong: 땅콩15 풋고추5 식용유3
+kaljip-galbi-pachae: 돼지갈비80 대파15 양념10
+hamcho-bap: 쌀85 해초8
+clear-cola: 주스200
+drink-jelly: 젤리100
+spicy-deunggalbi: 돼지갈비110 양념15 고추장5
+mini-steak: 돼지앞다리45 소고기20 소스8
+tulip-stick: 닭고기90 양념10
+janpa-ganghoe: 느타리버섯45 쪽파15 고추장6
+lemon-soda: 주스200
+ttaengcho-bong-kkochi: 어묵65 풋고추5
+agwipo-muchim: 북어15 양념8 깨1
+almond-flake: 과자25 견과5
+dasima-jangguk: 해초15 유부8 대파4
+kaljip-don: 돼지목살90 양념8
+double-hambak: 돼지앞다리60 소고기30 양파20 치즈8 소스15
+redmayo-chicken: 닭고기85 부침가루12 식용유8 소스12
+romaine-ssam: 상추30 깻잎5
+vita-jamong: 주스100
+wakppu-ball: 초콜릿30 과자5
+neutari-cho: 느타리버섯45 오이15 양념6
+namul-bap: 쌀85 삶은나물25 양념2
+kkwari-meat: 소고기45 꽈리고추15 양념8
+fish-friends: 어묵60 당근4 식용유5
+dal-tteok: 떡50 단호박15
+chicken-tortilla: 닭고기55 밀가루30 식용유6
+solip-jaban: 돼지앞다리55 마늘4 양념7
+don-pie5: 돈가스100 소스15 식용유10
+twinkle-chicken: 닭고기90 부침가루12 치즈5 양념8 식용유8
+dwaekoba: 돼지앞다리75 떡볶이떡20 양념15
+jjukku-makchang: 주꾸미45 곱창40 양파15 양념12
+tomato-bap: 쌀90
+oi-raita: 오이40 떠먹는요거트40
+bidal-tteok: 떡35 생크림10
+pizza-chicken-set: 피자80 닭고기60 부침가루8 식용유6
+lingtea-zero: 주스240
+confidence: 주스200
+zanmang-vita: 주스100
+prune-stick: 젤리20
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
