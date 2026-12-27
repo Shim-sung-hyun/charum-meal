@@ -1743,6 +1743,262 @@
      "rule": "^(미니콘칩|콘칩)$"
     }
    ]
+  },
+  {
+   "n": 930,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-67.txt",
+   "pieces": [
+    {
+     "id": "topping-darkchoco",
+     "name": "토핑다크초코",
+     "kind": "snack",
+     "rule": "^(토핑다크초코|빙그레토핑다크초코)$"
+    },
+    {
+     "id": "baengeopo-almond",
+     "name": "아몬드뱅어포양념구이",
+     "kind": "side",
+     "rule": "^(아몬드뱅어포양념구이|뱅어포아몬드양념구이)$"
+    },
+    {
+     "id": "curry-jjimdak",
+     "name": "매콤카레찜닭",
+     "kind": "side",
+     "rule": "^(매콤카레찜닭|카레찜닭)$"
+    },
+    {
+     "id": "hunje-chicken",
+     "name": "훈제치킨",
+     "kind": "side",
+     "rule": "^(훈제치킨|닭훈제)$"
+    }
+   ]
+  },
+  {
+   "n": 931,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-67.txt",
+   "pieces": [
+    {
+     "id": "creamcheese",
+     "name": "크림치즈",
+     "kind": "snack",
+     "rule": "^크림치즈$"
+    },
+    {
+     "id": "alien-chocoball",
+     "name": "엄마는외계인초코볼",
+     "kind": "snack",
+     "rule": "^엄마는외계인초코볼$"
+    },
+    {
+     "id": "waffle-hash",
+     "name": "미니와플해쉬브라운",
+     "kind": "side",
+     "rule": "^(미니와플해쉬브라운|와플해쉬브라운)$"
+    },
+    {
+     "id": "blueberry-danhobak",
+     "name": "블루베리생크림단호박범벅",
+     "kind": "side",
+     "rule": "^블루베리생크림단호박범벅$"
+    }
+   ]
+  },
+  {
+   "n": 932,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-67.txt",
+   "pieces": [
+    {
+     "id": "vinegar-soda",
+     "name": "애사비소다오리지널",
+     "kind": "drink",
+     "rule": "^(애사비소다오리지널|애사비제로)$"
+    },
+    {
+     "id": "china-ttangkong",
+     "name": "중국식땅콩볶음",
+     "kind": "side",
+     "rule": "^(중국식땅콩볶음|중국식 땅콩볶음)$"
+    },
+    {
+     "id": "kaljip-galbi-pachae",
+     "name": "칼집갈비맛구이&파채무침",
+     "kind": "side",
+     "rule": "^칼집갈비맛구이&?파채무침$"
+    },
+    {
+     "id": "hamcho-bap",
+     "name": "함초쌀밥",
+     "kind": "rice",
+     "rule": "^함초쌀밥$"
+    }
+   ]
+  },
+  {
+   "n": 933,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-67.txt",
+   "pieces": [
+    {
+     "id": "clear-cola",
+     "name": "클리어콜라",
+     "kind": "drink",
+     "rule": "^클리어콜라$"
+    },
+    {
+     "id": "drink-jelly",
+     "name": "마시는청포도젤리",
+     "kind": "snack",
+     "rule": "^마시는청포도젤리$"
+    },
+    {
+     "id": "spicy-deunggalbi",
+     "name": "매운등갈비",
+     "kind": "side",
+     "rule": "^(매운등갈비|매콤등갈비)$"
+    },
+    {
+     "id": "mini-steak",
+     "name": "미니스테이크",
+     "kind": "side",
+     "rule": "^미니스테이크$"
+    }
+   ]
+  },
+  {
+   "n": 934,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-67.txt",
+   "pieces": [
+    {
+     "id": "tulip-stick",
+     "name": "자메이카튤립스틱",
+     "kind": "side",
+     "rule": "^(자메이카튤립스틱|튤립스틱)$"
+    },
+    {
+     "id": "janpa-ganghoe",
+     "name": "잔파애느타리강회",
+     "kind": "side",
+     "rule": "^(잔파애느타리강회|애느타리강회|느타리강회)$"
+    },
+    {
+     "id": "lemon-soda",
+     "name": "레몬소다",
+     "kind": "drink",
+     "rule": "^레몬소다$"
+    },
+    {
+     "id": "ttaengcho-bong-kkochi",
+     "name": "미니땡초봉꼬치",
+     "kind": "side",
+     "rule": "^(미니땡초봉꼬치|땡초봉꼬치)$"
+    }
+   ]
+  },
+  {
+   "n": 935,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-67.txt",
+   "pieces": [
+    {
+     "id": "agwipo-muchim",
+     "name": "아귀포무침",
+     "kind": "side",
+     "rule": "^(아귀포무침|아귀포채무침)$"
+    },
+    {
+     "id": "almond-flake",
+     "name": "아몬드후레이크시리얼",
+     "kind": "snack",
+     "rule": "^(아몬드후레이크시리얼|아몬드후레이크)$"
+    },
+    {
+     "id": "dasima-jangguk",
+     "name": "다시마장국",
+     "kind": "soup",
+     "rule": "^다시마장국$"
+    },
+    {
+     "id": "kaljip-don",
+     "name": "칼집돈구이",
+     "kind": "side",
+     "rule": "^(칼집돈구이|칼집구이)$"
+    }
+   ]
+  },
+  {
+   "n": 936,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-67.txt",
+   "pieces": [
+    {
+     "id": "double-hambak",
+     "name": "더블함박범벅",
+     "kind": "side",
+     "rule": "^(더블함박범벅|함박범벅)$"
+    },
+    {
+     "id": "redmayo-chicken",
+     "name": "멕시칸레드마요치킨",
+     "kind": "side",
+     "rule": "^(멕시칸레드마요치킨|레드마요치킨)$"
+    },
+    {
+     "id": "romaine-ssam",
+     "name": "쌈추.로메인.깻잎",
+     "kind": "side",
+     "rule": "^(쌈추.로메인.깻잎|쌈추로메인깻잎)$"
+    },
+    {
+     "id": "vita-jamong",
+     "name": "비타500자몽",
+     "kind": "drink",
+     "rule": "^(비타500자몽|비타자몽)$"
+    }
+   ]
+  },
+  {
+   "n": 937,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-67.txt",
+   "pieces": [
+    {
+     "id": "wakppu-ball",
+     "name": "졸업축하왁뿌볼",
+     "kind": "snack",
+     "rule": "^(졸업축하왁뿌볼|왁뿌초코행운볼|왁뿌볼)$"
+    },
+    {
+     "id": "neutari-cho",
+     "name": "느타리버섯초회",
+     "kind": "side",
+     "rule": "^(느타리버섯초회|애느타리초무침|느타리초무침)$"
+    },
+    {
+     "id": "namul-bap",
+     "name": "나물밥",
+     "kind": "rice",
+     "rule": "^나물밥$"
+    },
+    {
+     "id": "kkwari-meat",
+     "name": "쇠고기꽈리고추장조림",
+     "kind": "side",
+     "rule": "^(쇠고기꽈리고추장조림|소고기꽈리고추장조림)$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -1775,5 +2031,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 929
+ "last": 937
 }
