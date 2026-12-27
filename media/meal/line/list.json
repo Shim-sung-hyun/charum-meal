@@ -11,21 +11,49 @@
 "state": "ok",
 "ink": 0.138,
 "try": 1,
-"src": "37fcab1248"
+"src": "37fcab1248",
+"next": {
+"state": "new",
+"ink": 0.119,
+"src": "55fbfe8587",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"aehobak-jeon": {
+"state": "new",
+"ink": 0.104,
+"src": "d4af90b47f",
+"date": "2026-12-27",
+"try": 1
 },
 "agujjim": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.229,
 "try": 1,
-"src": "716f607b03"
+"src": "716f607b03",
+"next": {
+"state": "new",
+"ink": 0.175,
+"src": "a6e0d257af",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "albutter": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.12,
 "try": 1,
-"src": "6c930eeb13"
+"src": "6c930eeb13",
+"next": {
+"state": "new",
+"ink": 0.076,
+"src": "d1f9b60a7a",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "altang": {
 "state": "new",
@@ -53,7 +81,14 @@
 "state": "ok",
 "ink": 0.148,
 "try": 1,
-"src": "4f991b94e9"
+"src": "4f991b94e9",
+"next": {
+"state": "new",
+"ink": 0.13,
+"src": "95624dda77",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "baechu-geotjeori": {
 "date": "2026-12-24",
@@ -63,10 +98,10 @@
 "src": "bc976b8566",
 "next": {
 "state": "new",
-"ink": 0.114,
-"src": "81a3b08c21",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.133,
+"src": "4d6245e0a3",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "baekkimchi": {
@@ -77,10 +112,10 @@
 "src": "eada8172fd",
 "next": {
 "state": "new",
-"ink": 0.103,
-"src": "601432cd24",
-"date": "2026-12-26",
-"try": 3
+"ink": 0.116,
+"src": "88dc2610b2",
+"date": "2026-12-27",
+"try": 4
 }
 },
 "baekseolgi": {
@@ -109,7 +144,14 @@
 "state": "ok",
 "ink": 0.084,
 "try": 1,
-"src": "2c9608abca"
+"src": "2c9608abca",
+"next": {
+"state": "new",
+"ink": 0.083,
+"src": "73ddafc0bc",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "bead-ice": {
 "date": "2026-12-25",
@@ -123,7 +165,14 @@
 "state": "ok",
 "ink": 0.179,
 "try": 1,
-"src": "5fa4892a01"
+"src": "5fa4892a01",
+"next": {
+"state": "new",
+"ink": 0.122,
+"src": "f4db2bceaa",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "beoseot-tang": {
 "state": "new",
@@ -196,10 +245,10 @@
 "src": "fdd9b05d9c",
 "next": {
 "state": "new",
-"ink": 0.153,
-"src": "3d529f7d6b",
-"date": "2026-12-26",
-"try": 3
+"ink": 0.117,
+"src": "34e3910c2a",
+"date": "2026-12-27",
+"try": 4
 }
 },
 "bol-eomuk": {
@@ -207,7 +256,28 @@
 "state": "ok",
 "ink": 0.133,
 "try": 1,
-"src": "8274a1cb87"
+"src": "8274a1cb87",
+"next": {
+"state": "new",
+"ink": 0.116,
+"src": "e2380b2b48",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"bollak": {
+"state": "new",
+"ink": 0.096,
+"src": "59c944822e",
+"date": "2026-12-27",
+"try": 1
+},
+"bomdong": {
+"state": "new",
+"ink": 0.141,
+"src": "24c70eb4a8",
+"date": "2026-12-27",
+"try": 1
 },
 "bread": {
 "date": "2026-12-24",
@@ -221,14 +291,28 @@
 "state": "ok",
 "ink": 0.122,
 "try": 1,
-"src": "51dad59b87"
+"src": "51dad59b87",
+"next": {
+"state": "new",
+"ink": 0.121,
+"src": "d30e948387",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "broccoli-soup": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.097,
 "try": 1,
-"src": "70ca2f6299"
+"src": "70ca2f6299",
+"next": {
+"state": "new",
+"ink": 0.097,
+"src": "aa37cd299c",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "buchimgae": {
 "date": "2026-12-25",
@@ -256,7 +340,14 @@
 "state": "ok",
 "ink": 0.195,
 "try": 1,
-"src": "765d9464ba"
+"src": "765d9464ba",
+"next": {
+"state": "new",
+"ink": 0.183,
+"src": "b1920e2653",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "bugeoguk": {
 "date": "2026-12-24",
@@ -278,6 +369,13 @@
 "date": "2026-12-26",
 "try": 2
 }
+},
+"bulgogi-deopbap": {
+"state": "new",
+"ink": 0.146,
+"src": "359e6405f1",
+"date": "2026-12-27",
+"try": 1
 },
 "bulnak": {
 "state": "new",
@@ -314,12 +412,11 @@
 "try": 1,
 "src": "ff3f44aeba",
 "next": {
-"state": "redo",
-"ink": 0.087,
+"state": "new",
+"ink": 0.046,
 "src": "98e8b27a16",
-"date": "2026-12-26",
-"try": 2,
-"fail": 0
+"date": "2026-12-27",
+"try": 3
 }
 },
 "butterfly-shrimp": {
@@ -362,7 +459,14 @@
 "state": "ok",
 "ink": 0.16,
 "try": 1,
-"src": "5d091ac009"
+"src": "5d091ac009",
+"next": {
+"state": "new",
+"ink": 0.11,
+"src": "8a820f8c18",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "caprese": {
 "date": "2026-12-25",
@@ -397,7 +501,14 @@
 "state": "ok",
 "ink": 0.156,
 "try": 1,
-"src": "8ad55adfb0"
+"src": "8ad55adfb0",
+"next": {
+"state": "new",
+"ink": 0.101,
+"src": "e59be66442",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "chamnamul": {
 "date": "2026-12-24",
@@ -439,28 +550,63 @@
 "state": "ok",
 "ink": 0.108,
 "try": 1,
-"src": "457a9229c9"
+"src": "457a9229c9",
+"next": {
+"state": "new",
+"ink": 0.09,
+"src": "cc2b7b0f5d",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "cheese-donkatsu": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.176,
 "try": 1,
-"src": "4758fbbd76"
+"src": "4758fbbd76",
+"next": {
+"state": "new",
+"ink": 0.078,
+"src": "48622632c0",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"cheese-hamburg": {
+"state": "new",
+"ink": 0.088,
+"src": "013eb5b166",
+"date": "2026-12-27",
+"try": 1
 },
 "cheese-salad": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.155,
 "try": 1,
-"src": "5b7e76766c"
+"src": "5b7e76766c",
+"next": {
+"state": "new",
+"ink": 0.105,
+"src": "57f22582d8",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "cheese-stick": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.088,
 "try": 1,
-"src": "028dcc1168"
+"src": "028dcc1168",
+"next": {
+"state": "new",
+"ink": 0.08,
+"src": "69fb73ebfc",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "cheeseball": {
 "date": "2026-12-24",
@@ -505,10 +651,10 @@
 "src": "e9f83cd507",
 "next": {
 "state": "new",
-"ink": 0.106,
-"src": "e132161c71",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.122,
+"src": "6724cac232",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "cherry": {
@@ -530,14 +676,28 @@
 "state": "ok",
 "ink": 0.086,
 "try": 1,
-"src": "b74f69ede6"
+"src": "b74f69ede6",
+"next": {
+"state": "new",
+"ink": 0.109,
+"src": "1dbb5d6c4a",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "chicken-salad": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.15,
 "try": 1,
-"src": "21d70c0329"
+"src": "21d70c0329",
+"next": {
+"state": "new",
+"ink": 0.111,
+"src": "a6a753a2ee",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "chicken-steak": {
 "date": "2026-12-25",
@@ -558,14 +718,28 @@
 "state": "ok",
 "ink": 0.068,
 "try": 1,
-"src": "b6f793b775"
+"src": "b6f793b775",
+"next": {
+"state": "new",
+"ink": 0.058,
+"src": "02fe4e1d5a",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "chicory-muchim": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.16,
 "try": 1,
-"src": "38bf37b277"
+"src": "38bf37b277",
+"next": {
+"state": "new",
+"ink": 0.132,
+"src": "da1f6918bc",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "choco-cake": {
 "date": "2026-12-25",
@@ -614,7 +788,14 @@
 "state": "ok",
 "ink": 0.149,
 "try": 1,
-"src": "4861e5a99a"
+"src": "4861e5a99a",
+"next": {
+"state": "new",
+"ink": 0.107,
+"src": "5825ef5545",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "choux": {
 "date": "2026-12-25",
@@ -679,13 +860,19 @@
 "try": 1,
 "src": "8d44a7b2dc"
 },
+"corn": {
+"state": "new",
+"ink": 0.125,
+"src": "1d955e6794",
+"date": "2026-12-27",
+"try": 1
+},
 "corn-cheese": {
-"date": "2026-12-25",
-"state": "redo",
-"ink": 0.124,
-"try": 4,
-"fail": 0,
-"src": "c191d9d221"
+"date": "2026-12-27",
+"state": "new",
+"ink": 0.115,
+"try": 5,
+"src": "c49e2e9b2c"
 },
 "corn-soup": {
 "date": "2026-12-25",
@@ -701,6 +888,13 @@
 "date": "2026-12-26",
 "try": 1
 },
+"cream-omelet": {
+"state": "new",
+"ink": 0.092,
+"src": "9155c033c3",
+"date": "2026-12-27",
+"try": 1
+},
 "cream-shrimp": {
 "date": "2026-12-25",
 "state": "ok",
@@ -713,14 +907,35 @@
 "state": "ok",
 "ink": 0.082,
 "try": 1,
-"src": "59579b2e81"
+"src": "59579b2e81",
+"next": {
+"state": "new",
+"ink": 0.109,
+"src": "87f9631555",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "cream-tteokbokki": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.099,
 "try": 1,
-"src": "65fdc6aac9"
+"src": "65fdc6aac9",
+"next": {
+"state": "new",
+"ink": 0.129,
+"src": "5bfdb7fd81",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"crispy-wing": {
+"state": "new",
+"ink": 0.101,
+"src": "59919fc781",
+"date": "2026-12-27",
+"try": 1
 },
 "croissant": {
 "state": "new",
@@ -744,10 +959,10 @@
 "src": "8ee094c2b9",
 "next": {
 "state": "new",
-"ink": 0.099,
-"src": "803e33fcb5",
-"date": "2026-12-26",
-"try": 3
+"ink": 0.101,
+"src": "0c673448e3",
+"date": "2026-12-27",
+"try": 4
 }
 },
 "dakbong": {
@@ -755,7 +970,14 @@
 "state": "ok",
 "ink": 0.134,
 "try": 1,
-"src": "6cbc7a79e6"
+"src": "6cbc7a79e6",
+"next": {
+"state": "new",
+"ink": 0.081,
+"src": "7e3e520f5d",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "dakdari": {
 "date": "2026-12-25",
@@ -786,10 +1008,10 @@
 "src": "98134d8bca",
 "next": {
 "state": "new",
-"ink": 0.122,
-"src": "ad6c1f6495",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.095,
+"src": "ccdf989489",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "dakgangjeong": {
@@ -800,10 +1022,10 @@
 "src": "f47a448cac",
 "next": {
 "state": "new",
-"ink": 0.08,
-"src": "6e50b3c276",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.079,
+"src": "1bd804b965",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "dakjuk": {
@@ -835,10 +1057,10 @@
 "src": "8353d69e33",
 "next": {
 "state": "new",
-"ink": 0.109,
-"src": "dfece6447a",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.102,
+"src": "b695239c86",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "danmuji-muchim": {
@@ -846,7 +1068,14 @@
 "state": "ok",
 "ink": 0.12,
 "try": 1,
-"src": "3bf9219706"
+"src": "3bf9219706",
+"next": {
+"state": "new",
+"ink": 0.121,
+"src": "eaf849ebf4",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "daseulgi": {
 "state": "new",
@@ -881,7 +1110,14 @@
 "state": "ok",
 "ink": 0.281,
 "try": 1,
-"src": "ee80233664"
+"src": "ee80233664",
+"next": {
+"state": "new",
+"ink": 0.198,
+"src": "15a5c14884",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "deulkkae-mu": {
 "date": "2026-12-25",
@@ -895,14 +1131,28 @@
 "state": "ok",
 "ink": 0.143,
 "try": 1,
-"src": "f416a07398"
+"src": "f416a07398",
+"next": {
+"state": "new",
+"ink": 0.146,
+"src": "e35469dbd0",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "doenjangjjigae": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.159,
 "try": 1,
-"src": "054f6247ba"
+"src": "054f6247ba",
+"next": {
+"state": "new",
+"ink": 0.167,
+"src": "f29e821a90",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "doganitang": {
 "state": "new",
@@ -926,10 +1176,10 @@
 "src": "4ccdb4f1c1",
 "next": {
 "state": "new",
-"ink": 0.068,
-"src": "082525cf8a",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.063,
+"src": "8c5778b3b9",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "dongpayuk": {
@@ -945,6 +1195,13 @@
 "date": "2026-12-26",
 "try": 2
 }
+},
+"dongtae-jeon": {
+"state": "new",
+"ink": 0.06,
+"src": "d627f6993a",
+"date": "2026-12-27",
+"try": 1
 },
 "donkatsu": {
 "date": "2026-12-24",
@@ -965,7 +1222,14 @@
 "state": "ok",
 "ink": 0.089,
 "try": 1,
-"src": "4cc1d7a53c"
+"src": "4cc1d7a53c",
+"next": {
+"state": "new",
+"ink": 0.075,
+"src": "f33e463de7",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "donut": {
 "date": "2026-12-25",
@@ -979,7 +1243,14 @@
 "state": "ok",
 "ink": 0.215,
 "try": 1,
-"src": "2deef9e8d5"
+"src": "2deef9e8d5",
+"next": {
+"state": "new",
+"ink": 0.112,
+"src": "14cd108ad9",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "dotorimuk": {
 "date": "2026-12-24",
@@ -989,10 +1260,10 @@
 "src": "",
 "next": {
 "state": "new",
-"ink": 0.112,
-"src": "1ca51fe4d8",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.105,
+"src": "9efdd609b5",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "dubu-gui": {
@@ -1000,7 +1271,21 @@
 "state": "ok",
 "ink": 0.091,
 "try": 1,
-"src": "139dc16532"
+"src": "139dc16532",
+"next": {
+"state": "new",
+"ink": 0.056,
+"src": "e73e740e4c",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"dubu-kimchi": {
+"state": "new",
+"ink": 0.127,
+"src": "ed81facf99",
+"date": "2026-12-27",
+"try": 1
 },
 "dubu-muchim": {
 "date": "2026-12-24",
@@ -1021,7 +1306,14 @@
 "state": "ok",
 "ink": 0.132,
 "try": 1,
-"src": "a0e6b213f5"
+"src": "a0e6b213f5",
+"next": {
+"state": "new",
+"ink": 0.087,
+"src": "ce270d4884",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "dujjonku": {
 "date": "2026-12-25",
@@ -1036,6 +1328,13 @@
 "date": "2026-12-26",
 "try": 2
 }
+},
+"dunggulle": {
+"state": "new",
+"ink": 0.153,
+"src": "370dce9a51",
+"date": "2026-12-27",
+"try": 1
 },
 "egg-fry": {
 "date": "2026-12-24",
@@ -1056,7 +1355,14 @@
 "state": "ok",
 "ink": 0.124,
 "try": 1,
-"src": "b16484b453"
+"src": "b16484b453",
+"next": {
+"state": "new",
+"ink": 0.068,
+"src": "6426c1d957",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "eggtart": {
 "date": "2026-12-25",
@@ -1077,7 +1383,14 @@
 "state": "ok",
 "ink": 0.074,
 "try": 1,
-"src": "3deb6a5e04"
+"src": "3deb6a5e04",
+"next": {
+"state": "new",
+"ink": 0.062,
+"src": "35545b767e",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "eomuk-maeuntang": {
 "state": "new",
@@ -1094,10 +1407,10 @@
 "src": "8596602c54",
 "next": {
 "state": "new",
-"ink": 0.097,
-"src": "19e8be1b1d",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.1,
+"src": "d04d5075a4",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "eomukguk": {
@@ -1105,7 +1418,14 @@
 "state": "ok",
 "ink": 0.115,
 "try": 1,
-"src": "8bea70869f"
+"src": "8bea70869f",
+"next": {
+"state": "new",
+"ink": 0.103,
+"src": "ee9083127c",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "eonyang": {
 "date": "2026-12-25",
@@ -1115,10 +1435,10 @@
 "src": "",
 "next": {
 "state": "new",
-"ink": 0.059,
-"src": "b798384b21",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.084,
+"src": "619d9dc6d2",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "financier": {
@@ -1161,7 +1481,12 @@
 "state": "ok",
 "ink": 0.12,
 "try": 1,
-"src": "bf53fe18fa"
+"src": "bf53fe18fa",
+"next": {
+"state": "redo",
+"src": "560eedaecd",
+"fail": 1
+}
 },
 "friedrice": {
 "date": "2026-12-24",
@@ -1224,14 +1549,28 @@
 "state": "ok",
 "ink": 0.082,
 "try": 1,
-"src": "c36a42a580"
+"src": "c36a42a580",
+"next": {
+"state": "new",
+"ink": 0.062,
+"src": "ecf3a6c919",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gajami": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.056,
 "try": 1,
-"src": "baf867dbb6"
+"src": "baf867dbb6",
+"next": {
+"state": "new",
+"ink": 0.108,
+"src": "1fedffbff8",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gaji": {
 "date": "2026-12-24",
@@ -1255,10 +1594,10 @@
 "src": "2376d2c208",
 "next": {
 "state": "new",
-"ink": 0.107,
-"src": "5c5ae2fcbf",
-"date": "2026-12-26",
-"try": 4
+"ink": 0.108,
+"src": "4a0d0595e0",
+"date": "2026-12-27",
+"try": 5
 }
 },
 "galbitang": {
@@ -1266,7 +1605,14 @@
 "state": "ok",
 "ink": 0.122,
 "try": 1,
-"src": "2b3eefcd7a"
+"src": "2b3eefcd7a",
+"next": {
+"state": "new",
+"ink": 0.139,
+"src": "6b308fb78a",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "galchi": {
 "state": "new",
@@ -1308,7 +1654,14 @@
 "state": "ok",
 "ink": 0.189,
 "try": 1,
-"src": "5005336620"
+"src": "5005336620",
+"next": {
+"state": "new",
+"ink": 0.125,
+"src": "0dfc695838",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gamjachae": {
 "date": "2026-12-24",
@@ -1332,10 +1685,10 @@
 "src": "",
 "next": {
 "state": "new",
-"ink": 0.103,
-"src": "04b3d1aa62",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.084,
+"src": "6fc0a8d9a0",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "gamjatang": {
@@ -1364,7 +1717,28 @@
 "state": "ok",
 "ink": 0.187,
 "try": 1,
-"src": "a228ca0818"
+"src": "a228ca0818",
+"next": {
+"state": "new",
+"ink": 0.18,
+"src": "fe470f759e",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"gatsuo-guk": {
+"state": "new",
+"ink": 0.122,
+"src": "031a6b39fb",
+"date": "2026-12-27",
+"try": 1
+},
+"geonppang": {
+"state": "new",
+"ink": 0.099,
+"src": "d092c95d83",
+"date": "2026-12-27",
+"try": 1
 },
 "geonsaeu": {
 "date": "2026-12-25",
@@ -1406,7 +1780,14 @@
 "state": "ok",
 "ink": 0.123,
 "try": 1,
-"src": "74055cbcf6"
+"src": "74055cbcf6",
+"next": {
+"state": "new",
+"ink": 0.115,
+"src": "a310828d08",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gimjaban": {
 "date": "2026-12-24",
@@ -1427,7 +1808,14 @@
 "state": "ok",
 "ink": 0.145,
 "try": 1,
-"src": "d24a7ff17b"
+"src": "d24a7ff17b",
+"next": {
+"state": "new",
+"ink": 0.1,
+"src": "52cf39170a",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gochu": {
 "date": "2026-12-24",
@@ -1437,10 +1825,10 @@
 "src": "c741f90352",
 "next": {
 "state": "new",
-"ink": 0.096,
-"src": "13b25c6030",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.117,
+"src": "e312518523",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "gochujang-jjigae": {
@@ -1448,7 +1836,14 @@
 "state": "ok",
 "ink": 0.143,
 "try": 1,
-"src": "1c9a51a0b0"
+"src": "1c9a51a0b0",
+"next": {
+"state": "new",
+"ink": 0.123,
+"src": "d7156dba02",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "goguma-julgi": {
 "date": "2026-12-25",
@@ -1462,7 +1857,14 @@
 "state": "ok",
 "ink": 0.172,
 "try": 1,
-"src": "2950656d23"
+"src": "2950656d23",
+"next": {
+"state": "new",
+"ink": 0.153,
+"src": "98c6ff8c93",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gold-kiwi": {
 "date": "2026-12-24",
@@ -1476,21 +1878,42 @@
 "state": "ok",
 "ink": 0.108,
 "try": 1,
-"src": "d650afa845"
+"src": "d650afa845",
+"next": {
+"state": "new",
+"ink": 0.088,
+"src": "0dbfddbc79",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gondeurebap": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.114,
 "try": 1,
-"src": "94ac2f822d"
+"src": "94ac2f822d",
+"next": {
+"state": "new",
+"ink": 0.151,
+"src": "ec4d0a518e",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gonyak": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.184,
 "try": 1,
-"src": "777f9eb625"
+"src": "777f9eb625",
+"next": {
+"state": "new",
+"ink": 0.184,
+"src": "9af0f22291",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gosari": {
 "state": "new",
@@ -1553,14 +1976,28 @@
 "state": "ok",
 "ink": 0.156,
 "try": 1,
-"src": "e52539bde5"
+"src": "e52539bde5",
+"next": {
+"state": "new",
+"ink": 0.128,
+"src": "bb3c84d5e1",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gungjung-tteok": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.139,
 "try": 1,
-"src": "02c43d0b84"
+"src": "02c43d0b84",
+"next": {
+"state": "new",
+"ink": 0.144,
+"src": "03ec58ad39",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "gwaja": {
 "date": "2026-12-25",
@@ -1612,10 +2049,10 @@
 "src": "",
 "next": {
 "state": "new",
-"ink": 0.15,
-"src": "049d528164",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.118,
+"src": "3dc4c79940",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "hallabong": {
@@ -1632,11 +2069,25 @@
 "try": 1,
 "src": "e70d4f5ee4"
 },
+"ham-egg-jeon": {
+"state": "new",
+"ink": 0.068,
+"src": "1792af025b",
+"date": "2026-12-27",
+"try": 1
+},
 "ham-gui": {
 "state": "new",
 "ink": 0.067,
 "src": "c9a51b2e94",
 "date": "2026-12-26",
+"try": 1
+},
+"ham-tapas": {
+"state": "new",
+"ink": 0.112,
+"src": "3e18028421",
+"date": "2026-12-27",
 "try": 1
 },
 "hamburg": {
@@ -1658,14 +2109,21 @@
 "state": "ok",
 "ink": 0.143,
 "try": 1,
-"src": "0313048857"
+"src": "0313048857",
+"next": {
+"state": "new",
+"ink": 0.128,
+"src": "9ebc30f082",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "hobakjuk": {
 "state": "new",
-"ink": 0.079,
-"src": "2da3e39d63",
-"date": "2026-12-26",
-"try": 1
+"ink": 0.091,
+"src": "aa503ffc84",
+"date": "2026-12-27",
+"try": 2
 },
 "hodu-gwaja": {
 "date": "2026-12-25",
@@ -1700,7 +2158,14 @@
 "state": "ok",
 "ink": 0.092,
 "try": 1,
-"src": "ef473d2c61"
+"src": "ef473d2c61",
+"next": {
+"state": "new",
+"ink": 0.075,
+"src": "19de4d602f",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "hotdog": {
 "date": "2026-12-24",
@@ -1738,10 +2203,10 @@
 "src": "308a236536",
 "next": {
 "state": "new",
-"ink": 0.086,
-"src": "ccc55894f1",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.114,
+"src": "e80ba8dd53",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "icetea": {
@@ -1770,7 +2235,14 @@
 "state": "ok",
 "ink": 0.212,
 "try": 3,
-"src": "92ffb136ab"
+"src": "92ffb136ab",
+"next": {
+"state": "new",
+"ink": 0.165,
+"src": "3c83ef20e0",
+"date": "2026-12-27",
+"try": 4
+}
 },
 "jamong-juice": {
 "date": "2026-12-25",
@@ -1801,10 +2273,10 @@
 "src": "",
 "next": {
 "state": "new",
-"ink": 0.104,
-"src": "715b7837bd",
-"date": "2026-12-26",
-"try": 3
+"ink": 0.087,
+"src": "6360d40d9f",
+"date": "2026-12-27",
+"try": 4
 }
 },
 "jangjorim-butter": {
@@ -1835,12 +2307,11 @@
 "try": 2,
 "src": "e253025fdc",
 "next": {
-"state": "redo",
-"ink": 0.181,
+"state": "new",
+"ink": 0.079,
 "src": "5d51edcc3e",
-"date": "2026-12-26",
-"try": 3,
-"fail": 0
+"date": "2026-12-27",
+"try": 4
 }
 },
 "jeolpyeon": {
@@ -1897,14 +2368,42 @@
 "state": "ok",
 "ink": 0.129,
 "try": 1,
-"src": "d8433dc5d9"
+"src": "d8433dc5d9",
+"next": {
+"state": "new",
+"ink": 0.098,
+"src": "eb6543cad3",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"jjageuri": {
+"state": "new",
+"ink": 0.132,
+"src": "7654fe0136",
+"date": "2026-12-27",
+"try": 1
 },
 "jjajang-bap": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.14,
 "try": 1,
-"src": "d38bdccac1"
+"src": "d38bdccac1",
+"next": {
+"state": "new",
+"ink": 0.113,
+"src": "2675576bc0",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"jjajang-tteokbokki": {
+"state": "new",
+"ink": 0.106,
+"src": "efc268b0ce",
+"date": "2026-12-27",
+"try": 1
 },
 "jjamppong": {
 "date": "2026-12-24",
@@ -1971,10 +2470,10 @@
 },
 "jogaetang": {
 "state": "new",
-"ink": 0.152,
-"src": "40694058ed",
-"date": "2026-12-26",
-"try": 1
+"ink": 0.144,
+"src": "ab42d00018",
+"date": "2026-12-27",
+"try": 2
 },
 "jokbal": {
 "date": "2026-12-24",
@@ -1984,10 +2483,10 @@
 "src": "94e9a2636d",
 "next": {
 "state": "new",
-"ink": 0.156,
-"src": "5cf567cbf5",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.107,
+"src": "224185634f",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "jorangi": {
@@ -1995,7 +2494,14 @@
 "state": "ok",
 "ink": 0.186,
 "try": 1,
-"src": "c596ab52c7"
+"src": "c596ab52c7",
+"next": {
+"state": "new",
+"ink": 0.141,
+"src": "d5d6f3b908",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "juice": {
 "date": "2026-12-24",
@@ -2013,9 +2519,9 @@
 "next": {
 "state": "new",
 "ink": 0.131,
-"src": "fef4c20fef",
-"date": "2026-12-26",
-"try": 2
+"src": "aa12460951",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "jukkumi-deopbap": {
@@ -2030,14 +2536,35 @@
 "state": "ok",
 "ink": 0.12,
 "try": 1,
-"src": "08a6784cd3"
+"src": "08a6784cd3",
+"next": {
+"state": "new",
+"ink": 0.074,
+"src": "c031f17f28",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"jwipo": {
+"state": "new",
+"ink": 0.205,
+"src": "b6e99f04cb",
+"date": "2026-12-27",
+"try": 1
 },
 "kadaif-shrimp": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.12,
 "try": 1,
-"src": "03903b7c00"
+"src": "03903b7c00",
+"next": {
+"state": "new",
+"ink": 0.121,
+"src": "73793794f8",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "kalguksu": {
 "date": "2026-12-24",
@@ -2054,10 +2581,10 @@
 "src": "2468abc3c0",
 "next": {
 "state": "new",
-"ink": 0.103,
-"src": "f54a2e05ab",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.117,
+"src": "b41a1ff9f9",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "kimchi-guksu": {
@@ -2075,10 +2602,10 @@
 "src": "cd7722b58e",
 "next": {
 "state": "new",
-"ink": 0.077,
-"src": "423e85de75",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.095,
+"src": "2f78da3922",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "kimchi-kongnamulguk": {
@@ -2093,7 +2620,14 @@
 "state": "ok",
 "ink": 0.183,
 "try": 1,
-"src": "70e6f35276"
+"src": "70e6f35276",
+"next": {
+"state": "new",
+"ink": 0.13,
+"src": "1667461d32",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "kimchijjim": {
 "date": "2026-12-25",
@@ -2114,7 +2648,14 @@
 "state": "ok",
 "ink": 0.134,
 "try": 1,
-"src": "e2605b46c4"
+"src": "e2605b46c4",
+"next": {
+"state": "new",
+"ink": 0.155,
+"src": "f50aac64ce",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "kiwi": {
 "date": "2026-12-25",
@@ -2159,10 +2700,10 @@
 "src": "b5a50d334d",
 "next": {
 "state": "new",
-"ink": 0.127,
-"src": "28def09a6c",
-"date": "2026-12-26",
-"try": 5
+"ink": 0.09,
+"src": "fa7cfc0a35",
+"date": "2026-12-27",
+"try": 6
 }
 },
 "kkansyo": {
@@ -2170,14 +2711,35 @@
 "state": "ok",
 "ink": 0.146,
 "try": 1,
-"src": "4c9f785773"
+"src": "4c9f785773",
+"next": {
+"state": "new",
+"ink": 0.134,
+"src": "9dda1c8737",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"kkomak": {
+"state": "new",
+"ink": 0.125,
+"src": "a79ffebd74",
+"date": "2026-12-27",
+"try": 1
 },
 "kkotgetang": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.135,
 "try": 1,
-"src": "1230649b92"
+"src": "1230649b92",
+"next": {
+"state": "new",
+"ink": 0.155,
+"src": "c597b692ee",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "kkotppang": {
 "state": "new",
@@ -2215,10 +2777,10 @@
 "src": "cfb0894a35",
 "next": {
 "state": "new",
-"ink": 0.056,
-"src": "cf0a7aad74",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.075,
+"src": "9b75a6ed48",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "kongbiji": {
@@ -2234,6 +2796,13 @@
 "ink": 0.226,
 "try": 1,
 "src": "a1c5d1cf3c"
+},
+"konggaru-guk": {
+"state": "new",
+"ink": 0.118,
+"src": "f273b47282",
+"date": "2026-12-27",
+"try": 1
 },
 "kongjaban": {
 "date": "2026-12-25",
@@ -2275,7 +2844,14 @@
 "state": "ok",
 "ink": 0.186,
 "try": 2,
-"src": "4f544b07d8"
+"src": "4f544b07d8",
+"next": {
+"state": "new",
+"ink": 0.074,
+"src": "249f64168f",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "kongnamulguk": {
 "date": "2026-12-24",
@@ -2303,7 +2879,14 @@
 "state": "ok",
 "ink": 0.132,
 "try": 1,
-"src": "07b9cf0463"
+"src": "07b9cf0463",
+"next": {
+"state": "new",
+"ink": 0.082,
+"src": "30db84c61e",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "macaron": {
 "date": "2026-12-24",
@@ -2341,10 +2924,10 @@
 "src": "b45637ed77",
 "next": {
 "state": "new",
-"ink": 0.108,
-"src": "2937afb17d",
-"date": "2026-12-26",
-"try": 3
+"ink": 0.091,
+"src": "1190482d2d",
+"date": "2026-12-27",
+"try": 4
 }
 },
 "maeuntang": {
@@ -2359,7 +2942,14 @@
 "state": "ok",
 "ink": 0.195,
 "try": 1,
-"src": "8856a08e39"
+"src": "8856a08e39",
+"next": {
+"state": "new",
+"ink": 0.128,
+"src": "e01507026b",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "malatang": {
 "date": "2026-12-24",
@@ -2429,7 +3019,14 @@
 "state": "ok",
 "ink": 0.198,
 "try": 2,
-"src": "2781e94361"
+"src": "2781e94361",
+"next": {
+"state": "new",
+"ink": 0.119,
+"src": "6004bc2391",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "mapa-deopbap": {
 "date": "2026-12-25",
@@ -2453,10 +3050,10 @@
 "src": "68099fc747",
 "next": {
 "state": "new",
-"ink": 0.099,
-"src": "2607ecab7f",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.08,
+"src": "335d62ae49",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "mayo-deopbap": {
@@ -2464,21 +3061,42 @@
 "state": "ok",
 "ink": 0.154,
 "try": 2,
-"src": "f41184db1e"
+"src": "f41184db1e",
+"next": {
+"state": "new",
+"ink": 0.103,
+"src": "4ee36a5671",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "meat-jangjorim": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.157,
 "try": 1,
-"src": "1dc2e6b463"
+"src": "1dc2e6b463",
+"next": {
+"state": "new",
+"ink": 0.131,
+"src": "ae22735aa0",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "meatball": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.092,
 "try": 2,
-"src": "55bbf6f354"
+"src": "55bbf6f354",
+"next": {
+"state": "new",
+"ink": 0.079,
+"src": "5e7f0ed22c",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "melon": {
 "date": "2026-12-24",
@@ -2492,7 +3110,14 @@
 "state": "ok",
 "ink": 0.151,
 "try": 1,
-"src": "491920cd67"
+"src": "491920cd67",
+"next": {
+"state": "new",
+"ink": 0.117,
+"src": "aab11693d5",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "menbosha": {
 "date": "2026-12-25",
@@ -2513,7 +3138,14 @@
 "state": "ok",
 "ink": 0.086,
 "try": 1,
-"src": "fc671c560e"
+"src": "fc671c560e",
+"next": {
+"state": "new",
+"ink": 0.068,
+"src": "7569cb5654",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "milk": {
 "date": "2026-12-24",
@@ -2527,14 +3159,28 @@
 "state": "ok",
 "ink": 0.165,
 "try": 1,
-"src": "0661c87f6c"
+"src": "0661c87f6c",
+"next": {
+"state": "new",
+"ink": 0.208,
+"src": "cc2903ec80",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "miso-guk": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.153,
 "try": 1,
-"src": "c59a1ba33d"
+"src": "c59a1ba33d",
+"next": {
+"state": "new",
+"ink": 0.127,
+"src": "5d6c6e8f7e",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "misutgaru": {
 "date": "2026-12-25",
@@ -2569,36 +3215,63 @@
 "state": "ok",
 "ink": 0.177,
 "try": 2,
-"src": "71a375b2ce"
+"src": "71a375b2ce",
+"next": {
+"state": "new",
+"ink": 0.14,
+"src": "c3278d33f2",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "modum-twigim": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.212,
 "try": 1,
-"src": "3cef5a02e0"
+"src": "3cef5a02e0",
+"next": {
+"state": "new",
+"ink": 0.138,
+"src": "1ebfd8a6a6",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "moksal-steak": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.111,
 "try": 1,
-"src": "7dbb2adbfa"
+"src": "7dbb2adbfa",
+"next": {
+"state": "new",
+"ink": 0.094,
+"src": "ecf8468d02",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "mu-jangajji": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.144,
 "try": 1,
-"src": "b2181f5e07"
+"src": "b2181f5e07",
+"next": {
+"state": "new",
+"ink": 0.14,
+"src": "35b3f4a805",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "mu-namul": {
-"date": "2026-12-25",
-"state": "redo",
-"ink": 0.212,
-"try": 2,
-"fail": 0,
-"src": "b79530ec56"
+"date": "2026-12-27",
+"state": "new",
+"ink": 0.17,
+"try": 3,
+"src": "f69576f2df"
 },
 "muffin": {
 "state": "new",
@@ -2612,7 +3285,14 @@
 "state": "ok",
 "ink": 0.147,
 "try": 1,
-"src": "62852da64d"
+"src": "62852da64d",
+"next": {
+"state": "new",
+"ink": 0.131,
+"src": "aed6601192",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "muk-salad": {
 "date": "2026-12-25",
@@ -2626,14 +3306,28 @@
 "state": "ok",
 "ink": 0.143,
 "try": 1,
-"src": "b1f453572f"
+"src": "b1f453572f",
+"next": {
+"state": "new",
+"ink": 0.211,
+"src": "1f147df496",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "mumallaengi": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.164,
 "try": 2,
-"src": "2b67291918"
+"src": "2b67291918",
+"next": {
+"state": "new",
+"ink": 0.149,
+"src": "b127b9a89a",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "musaengchae": {
 "date": "2026-12-25",
@@ -2654,7 +3348,14 @@
 "state": "ok",
 "ink": 0.112,
 "try": 1,
-"src": "f450028700"
+"src": "f450028700",
+"next": {
+"state": "new",
+"ink": 0.107,
+"src": "eb5ce0cbfb",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "myeolchi": {
 "date": "2026-12-24",
@@ -2675,7 +3376,14 @@
 "state": "ok",
 "ink": 0.171,
 "try": 1,
-"src": "72750e25e7"
+"src": "72750e25e7",
+"next": {
+"state": "new",
+"ink": 0.203,
+"src": "de65f7995b",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "naan": {
 "date": "2026-12-25",
@@ -2698,6 +3406,13 @@
 "try": 1,
 "src": "857fc64f4b"
 },
+"nacho": {
+"state": "new",
+"ink": 0.102,
+"src": "865ddea1fb",
+"date": "2026-12-27",
+"try": 1
+},
 "naengguk": {
 "state": "new",
 "ink": 0.14,
@@ -2710,7 +3425,14 @@
 "state": "ok",
 "ink": 0.168,
 "try": 1,
-"src": "bd5161a886"
+"src": "bd5161a886",
+"next": {
+"state": "new",
+"ink": 0.195,
+"src": "f529cf61c4",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "napjak-mandu": {
 "state": "new",
@@ -2731,7 +3453,14 @@
 "state": "ok",
 "ink": 0.151,
 "try": 1,
-"src": "55a33f7a96"
+"src": "55a33f7a96",
+"next": {
+"state": "new",
+"ink": 0.104,
+"src": "72b9c3bb79",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "oimuchim": {
 "date": "2026-12-24",
@@ -2755,10 +3484,10 @@
 "src": "84027c6dc1",
 "next": {
 "state": "new",
-"ink": 0.091,
-"src": "afebac22a7",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.108,
+"src": "c6d373bcd6",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "ojingeo": {
@@ -2766,15 +3495,21 @@
 "state": "ok",
 "ink": 0.182,
 "try": 1,
-"src": "19de72a26d"
+"src": "19de72a26d",
+"next": {
+"state": "new",
+"ink": 0.168,
+"src": "483bb5549c",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "ojingeo-cho": {
-"date": "2026-12-25",
-"state": "redo",
-"ink": 0.196,
-"try": 4,
-"fail": 0,
-"src": "9b2c80a3bb"
+"date": "2026-12-27",
+"state": "new",
+"ink": 0.173,
+"try": 5,
+"src": "c4bcdc49a6"
 },
 "ojingeo-eomuk": {
 "date": "2026-12-25",
@@ -2802,14 +3537,28 @@
 "state": "ok",
 "ink": 0.131,
 "try": 1,
-"src": "4d1dc3a83e"
+"src": "4d1dc3a83e",
+"next": {
+"state": "new",
+"ink": 0.13,
+"src": "0e62d36e20",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "ojingeo-twigim": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.139,
 "try": 1,
-"src": "1b3eb5378e"
+"src": "1b3eb5378e",
+"next": {
+"state": "new",
+"ink": 0.108,
+"src": "1ecbb5eff6",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "okonomiyaki": {
 "date": "2026-12-25",
@@ -2851,7 +3600,21 @@
 "state": "ok",
 "ink": 0.127,
 "try": 1,
-"src": "4215ec99ff"
+"src": "4215ec99ff",
+"next": {
+"state": "new",
+"ink": 0.17,
+"src": "447adf896d",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"on-memil": {
+"state": "new",
+"ink": 0.212,
+"src": "a9d67bae80",
+"date": "2026-12-27",
+"try": 1
 },
 "ondubu": {
 "date": "2026-12-24",
@@ -2872,7 +3635,14 @@
 "state": "ok",
 "ink": 0.154,
 "try": 1,
-"src": "d053f409ab"
+"src": "d053f409ab",
+"next": {
+"state": "new",
+"ink": 0.146,
+"src": "a680e7ca3e",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "onion-ring": {
 "state": "new",
@@ -2902,9 +3672,11 @@
 "try": 1,
 "src": "4e77acc385",
 "next": {
-"state": "redo",
-"src": "7ebe2d8cbc",
-"fail": 1
+"state": "new",
+"src": "006b928a9f",
+"ink": 0.107,
+"date": "2026-12-27",
+"try": 2
 }
 },
 "ori-bokkeum": {
@@ -2912,7 +3684,14 @@
 "state": "ok",
 "ink": 0.157,
 "try": 1,
-"src": "011d6ee7c0"
+"src": "011d6ee7c0",
+"next": {
+"state": "new",
+"ink": 0.133,
+"src": "a4c3012d64",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "ori-bulgogi": {
 "date": "2026-12-24",
@@ -2940,7 +3719,14 @@
 "state": "ok",
 "ink": 0.15,
 "try": 1,
-"src": "a34bbb4470"
+"src": "a34bbb4470",
+"next": {
+"state": "new",
+"ink": 0.136,
+"src": "433c1b60e2",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "pachae": {
 "date": "2026-12-25",
@@ -2982,14 +3768,35 @@
 "state": "ok",
 "ink": 0.187,
 "try": 1,
-"src": "44bff6b50b"
+"src": "44bff6b50b",
+"next": {
+"state": "new",
+"ink": 0.189,
+"src": "61df70bb49",
+"date": "2026-12-27",
+"try": 2
+}
+},
+"pasta-oil": {
+"state": "new",
+"ink": 0.189,
+"src": "fce30c78de",
+"date": "2026-12-27",
+"try": 1
 },
 "pasta-salad": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.194,
 "try": 1,
-"src": "3e66435a2d"
+"src": "3e66435a2d",
+"next": {
+"state": "new",
+"ink": 0.171,
+"src": "dac4833c58",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "patjuk": {
 "date": "2026-12-25",
@@ -3048,10 +3855,10 @@
 "src": "a7a149f2fd",
 "next": {
 "state": "new",
-"ink": 0.103,
-"src": "fe44e172e7",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.107,
+"src": "40a4a291f7",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "pie": {
@@ -3080,7 +3887,14 @@
 "state": "ok",
 "ink": 0.132,
 "try": 1,
-"src": "e5e85cd522"
+"src": "e5e85cd522",
+"next": {
+"state": "new",
+"ink": 0.096,
+"src": "ec3a62cdec",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "plum": {
 "state": "new",
@@ -3104,10 +3918,10 @@
 "src": "8f951c775a",
 "next": {
 "state": "new",
-"ink": 0.092,
-"src": "5f535502fc",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.067,
+"src": "3a7bd7e423",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "popcorn": {
@@ -3136,7 +3950,14 @@
 "state": "ok",
 "ink": 0.082,
 "try": 1,
-"src": "14bfada5ba"
+"src": "14bfada5ba",
+"next": {
+"state": "new",
+"ink": 0.073,
+"src": "1974e268a2",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "pudding": {
 "date": "2026-12-24",
@@ -3150,7 +3971,14 @@
 "state": "ok",
 "ink": 0.083,
 "try": 1,
-"src": "51c28c5190"
+"src": "51c28c5190",
+"next": {
+"state": "new",
+"ink": 0.108,
+"src": "6a77b05851",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "puree": {
 "state": "new",
@@ -3199,7 +4027,14 @@
 "state": "ok",
 "ink": 0.17,
 "try": 1,
-"src": "3d924f5bdc"
+"src": "3d924f5bdc",
+"next": {
+"state": "new",
+"ink": 0.087,
+"src": "03c11ad632",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "rice-black": {
 "date": "2026-12-24",
@@ -3222,12 +4057,11 @@
 "try": 1,
 "src": "2e5c75908c",
 "next": {
-"state": "redo",
-"ink": 0.146,
+"state": "new",
+"ink": 0.138,
 "src": "e683778422",
-"date": "2026-12-26",
-"try": 2,
-"fail": 0
+"date": "2026-12-27",
+"try": 3
 }
 },
 "rice-corn": {
@@ -3235,7 +4069,14 @@
 "state": "ok",
 "ink": 0.119,
 "try": 1,
-"src": "9d8f5287b6"
+"src": "9d8f5287b6",
+"next": {
+"state": "new",
+"ink": 0.088,
+"src": "bdf35b7332",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "rice-green": {
 "date": "2026-12-24",
@@ -3298,7 +4139,14 @@
 "state": "ok",
 "ink": 0.092,
 "try": 1,
-"src": "038faa3afc"
+"src": "038faa3afc",
+"next": {
+"state": "new",
+"ink": 0.158,
+"src": "9d9fe7d509",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "rice-sorghum": {
 "date": "2026-12-24",
@@ -3313,6 +4161,13 @@
 "date": "2026-12-26",
 "try": 2
 }
+},
+"rice-sticky": {
+"state": "new",
+"ink": 0.151,
+"src": "0700f61cc7",
+"date": "2026-12-27",
+"try": 1
 },
 "rice-white": {
 "date": "2026-12-24",
@@ -3347,36 +4202,63 @@
 "state": "ok",
 "ink": 0.134,
 "try": 1,
-"src": "c28d2b52e8"
+"src": "c28d2b52e8",
+"next": {
+"state": "new",
+"ink": 0.072,
+"src": "806e551081",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "roll-cake": {
-"state": "redo",
-"ink": 0.184,
+"state": "new",
+"ink": 0.064,
 "src": "5537ec764f",
-"date": "2026-12-26",
-"try": 1,
-"fail": 0
+"date": "2026-12-27",
+"try": 2
 },
 "rose-jjimdak": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.158,
 "try": 2,
-"src": "4befe06913"
+"src": "4befe06913",
+"next": {
+"state": "new",
+"ink": 0.099,
+"src": "b305a9a3ed",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "rose-pasta": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.221,
 "try": 1,
-"src": "e564e4f7d7"
+"src": "e564e4f7d7",
+"next": {
+"state": "new",
+"ink": 0.17,
+"src": "c21b834dcc",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "rose-tteokbokki": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.166,
 "try": 2,
-"src": "aadbcce2f0"
+"src": "aadbcce2f0",
+"next": {
+"state": "new",
+"ink": 0.104,
+"src": "3f82f83d43",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "saengseon-gangjeong": {
 "date": "2026-12-25",
@@ -3404,21 +4286,42 @@
 "state": "ok",
 "ink": 0.14,
 "try": 1,
-"src": "cc424b9d8c"
+"src": "cc424b9d8c",
+"next": {
+"state": "new",
+"ink": 0.113,
+"src": "a6aba054aa",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "saeu-kkaseu": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.097,
 "try": 1,
-"src": "618a4951d9"
+"src": "618a4951d9",
+"next": {
+"state": "new",
+"ink": 0.074,
+"src": "f03bd46dc9",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "saeu-twigim": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.097,
 "try": 1,
-"src": "a25fc69b85"
+"src": "a25fc69b85",
+"next": {
+"state": "new",
+"ink": 0.079,
+"src": "aa195de7d4",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "salad": {
 "date": "2026-12-24",
@@ -3456,10 +4359,10 @@
 "src": "ba87fd17a9",
 "next": {
 "state": "new",
-"ink": 0.091,
-"src": "94e846960f",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.095,
+"src": "f061039f36",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "samgyetang": {
@@ -3523,7 +4426,14 @@
 "state": "ok",
 "ink": 0.116,
 "try": 1,
-"src": "6eafa41c62"
+"src": "6eafa41c62",
+"next": {
+"state": "new",
+"ink": 0.093,
+"src": "7864522d63",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "sausage": {
 "date": "2026-12-24",
@@ -3533,10 +4443,10 @@
 "src": "fcd156fe90",
 "next": {
 "state": "new",
-"ink": 0.116,
-"src": "6bc3834784",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.11,
+"src": "7cb2fbdc1d",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "sausage-gui": {
@@ -3546,19 +4456,40 @@
 "try": 1,
 "src": "4705d36f22"
 },
+"sausage-jeon": {
+"state": "new",
+"ink": 0.083,
+"src": "2889bf9ded",
+"date": "2026-12-27",
+"try": 1
+},
 "scramble": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.134,
 "try": 1,
-"src": "23d61ac695"
+"src": "23d61ac695",
+"next": {
+"state": "new",
+"ink": 0.089,
+"src": "0946bbea16",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "sebal": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.265,
 "try": 1,
-"src": "f89f107586"
+"src": "f89f107586",
+"next": {
+"state": "new",
+"ink": 0.236,
+"src": "d5c2d5f5cc",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "shrimp-skewer": {
 "date": "2026-12-25",
@@ -3581,6 +4512,13 @@
 "try": 1,
 "src": "8446e21846"
 },
+"sipwonppang": {
+"state": "new",
+"ink": 0.121,
+"src": "0f336fc343",
+"date": "2026-12-27",
+"try": 1
+},
 "slush": {
 "state": "new",
 "ink": 0.095,
@@ -3597,9 +4535,16 @@
 },
 "soba": {
 "state": "new",
-"ink": 0.213,
-"src": "7f4a7de1b3",
-"date": "2026-12-26",
+"ink": 0.198,
+"src": "fcd768797a",
+"date": "2026-12-27",
+"try": 2
+},
+"somyeon": {
+"state": "new",
+"ink": 0.222,
+"src": "fd58f52a42",
+"date": "2026-12-27",
 "try": 1
 },
 "sotteok": {
@@ -3719,7 +4664,14 @@
 "state": "ok",
 "ink": 0.211,
 "try": 1,
-"src": "6bf5c7eb08"
+"src": "6bf5c7eb08",
+"next": {
+"state": "new",
+"ink": 0.156,
+"src": "46d6629989",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "sundae": {
 "date": "2026-12-25",
@@ -3733,21 +4685,42 @@
 "state": "ok",
 "ink": 0.124,
 "try": 1,
-"src": "fb1dffc724"
+"src": "fb1dffc724",
+"next": {
+"state": "new",
+"ink": 0.114,
+"src": "964169f9b7",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "sundubu": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.132,
 "try": 1,
-"src": "bca40c632b"
+"src": "bca40c632b",
+"next": {
+"state": "new",
+"ink": 0.115,
+"src": "3a5027e762",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "sundubu-white": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.13,
 "try": 1,
-"src": "eea4765b1b"
+"src": "eea4765b1b",
+"next": {
+"state": "new",
+"ink": 0.124,
+"src": "06cf5cfc51",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "susu-bukkumi": {
 "state": "new",
@@ -3761,7 +4734,14 @@
 "state": "ok",
 "ink": 0.127,
 "try": 1,
-"src": "e911c8f540"
+"src": "e911c8f540",
+"next": {
+"state": "new",
+"ink": 0.094,
+"src": "a96402aa33",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "sweetpumpkin-salad": {
 "date": "2026-12-25",
@@ -3775,7 +4755,14 @@
 "state": "ok",
 "ink": 0.157,
 "try": 1,
-"src": "b180f89f4e"
+"src": "b180f89f4e",
+"next": {
+"state": "new",
+"ink": 0.086,
+"src": "7eccccfc0f",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "takoyaki": {
 "date": "2026-12-25",
@@ -3791,12 +4778,11 @@
 "try": 1,
 "src": "cfa32839f9",
 "next": {
-"state": "redo",
-"ink": 0.097,
+"state": "new",
+"ink": 0.055,
 "src": "5c488551a9",
-"date": "2026-12-26",
-"try": 2,
-"fail": 0
+"date": "2026-12-27",
+"try": 3
 }
 },
 "tangsuyuk": {
@@ -3807,10 +4793,10 @@
 "src": "40841fee53",
 "next": {
 "state": "new",
-"ink": 0.079,
-"src": "f1f1893d1f",
-"date": "2026-12-26",
-"try": 2
+"ink": 0.08,
+"src": "f5c272e67f",
+"date": "2026-12-27",
+"try": 3
 }
 },
 "teriyaki-fish": {
@@ -3888,7 +4874,14 @@
 "state": "ok",
 "ink": 0.121,
 "try": 1,
-"src": "21a041f942"
+"src": "21a041f942",
+"next": {
+"state": "new",
+"ink": 0.192,
+"src": "8b46847359",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "tteokbokki": {
 "date": "2026-12-24",
@@ -3911,12 +4904,11 @@
 "try": 1,
 "src": "54f551e871",
 "next": {
-"state": "redo",
-"ink": 0.049,
+"state": "new",
+"ink": 0.059,
 "src": "5cf6019c89",
-"date": "2026-12-26",
-"try": 2,
-"fail": 0
+"date": "2026-12-27",
+"try": 3
 }
 },
 "tteokguk": {
@@ -3938,7 +4930,14 @@
 "state": "ok",
 "ink": 0.159,
 "try": 1,
-"src": "3eef3c0b92"
+"src": "3eef3c0b92",
+"next": {
+"state": "new",
+"ink": 0.183,
+"src": "5928133de2",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "udong": {
 "date": "2026-12-24",
@@ -3952,7 +4951,14 @@
 "state": "ok",
 "ink": 0.178,
 "try": 2,
-"src": "9cb59fc23d"
+"src": "9cb59fc23d",
+"next": {
+"state": "new",
+"ink": 0.182,
+"src": "f4e6507e3e",
+"date": "2026-12-27",
+"try": 3
+}
 },
 "ugeojiguk": {
 "date": "2026-12-24",
@@ -3966,14 +4972,28 @@
 "state": "ok",
 "ink": 0.207,
 "try": 1,
-"src": "d06c328976"
+"src": "d06c328976",
+"next": {
+"state": "new",
+"ink": 0.129,
+"src": "10d9719480",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "waffle": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.191,
 "try": 1,
-"src": "e17d82ca78"
+"src": "e17d82ca78",
+"next": {
+"state": "new",
+"ink": 0.126,
+"src": "38a826593d",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "watermelon": {
 "date": "2026-12-25",
@@ -3982,12 +5002,11 @@
 "try": 2,
 "src": "3890ec35af",
 "next": {
-"state": "redo",
-"ink": 0.045,
+"state": "new",
+"ink": 0.07,
 "src": "9dcbda4a5b",
-"date": "2026-12-26",
-"try": 3,
-"fail": 0
+"date": "2026-12-27",
+"try": 4
 }
 },
 "wedge": {
@@ -3995,7 +5014,14 @@
 "state": "ok",
 "ink": 0.094,
 "try": 1,
-"src": "940c709006"
+"src": "940c709006",
+"next": {
+"state": "new",
+"ink": 0.121,
+"src": "239dd7fb3a",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "yachaejuk": {
 "date": "2026-12-25",
@@ -4009,7 +5035,14 @@
 "state": "ok",
 "ink": 0.142,
 "try": 1,
-"src": "b638313ec8"
+"src": "b638313ec8",
+"next": {
+"state": "new",
+"ink": 0.079,
+"src": "3abe343456",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "yangpa-jangajji": {
 "date": "2026-12-25",
@@ -4030,14 +5063,28 @@
 "state": "ok",
 "ink": 0.172,
 "try": 1,
-"src": "2b4ee0af4f"
+"src": "2b4ee0af4f",
+"next": {
+"state": "new",
+"ink": 0.136,
+"src": "c1fed75d70",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "yeongeun": {
 "date": "2026-12-25",
 "state": "ok",
 "ink": 0.185,
 "try": 1,
-"src": "b8275ed9d6"
+"src": "b8275ed9d6",
+"next": {
+"state": "new",
+"ink": 0.136,
+"src": "57abe14e33",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "yeonpotang": {
 "date": "2026-12-25",
@@ -4086,14 +5133,28 @@
 "state": "ok",
 "ink": 0.146,
 "try": 1,
-"src": "083de685cd"
+"src": "083de685cd",
+"next": {
+"state": "new",
+"ink": 0.097,
+"src": "4a18bcc3d0",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "yubu-guk": {
 "date": "2026-12-24",
 "state": "ok",
 "ink": 0.166,
 "try": 1,
-"src": "0438caf8cc"
+"src": "0438caf8cc",
+"next": {
+"state": "new",
+"ink": 0.111,
+"src": "8e1e8f93e2",
+"date": "2026-12-27",
+"try": 2
+}
 },
 "yuchae": {
 "date": "2026-12-25",
@@ -4115,6 +5176,13 @@
 "ink": 0.143,
 "try": 1,
 "src": "90039844df"
+},
+"yukjeon": {
+"state": "new",
+"ink": 0.094,
+"src": "b571a20050",
+"date": "2026-12-27",
+"try": 1
 },
 "yuringi": {
 "date": "2026-12-25",
