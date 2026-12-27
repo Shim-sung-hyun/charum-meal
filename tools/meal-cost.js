@@ -1275,6 +1275,26 @@ jeonji-deopbap: 쌀80 돼지앞다리65 양파10 고추장5 양념4
 buchu-yangpa-salad: 부추35 양파15 드레싱6
 yogurt-salad: 상추20 사과15 바나나12 방울토마토8 떠먹는요거트20
 cream-bacon-beoseot: 양송이버섯30 느타리버섯20 베이컨10 크림소스20
+bunmoja-jorim: 떡볶이떡30 돼지목살35 양파10 양념8
+bajirak-muchim: 조개살35 오이15 양파10 양념7
+mara-ball: 닭고기55 소스12 식용유5
+putmaneul-ojingeo: 오징어40 쪽파20 양념8
+noodle-tteok: 떡볶이떡60 어묵15 양배추10 양념10
+ojingeo-tangsu: 오징어50 밀가루12 소스20 파프리카8 양파8
+samgyeop-deopbap: 쌀70 돼지삼겹살60 양파15 소스10
+tteok-sundae-gangjeong: 떡볶이떡25 순대40 소스12 식용유5
+saeu-ball-salad: 새우튀김35 상추20 방울토마토10 드레싱8
+fried-tteok: 떡볶이떡50 식용유5
+curry-finger: 돼지목살55 카레가루3 밀가루12 식용유6
+parae-saeu: 김5 건새우5 식용유2
+kkokko-tendong: 쌀75 닭고기45 밀가루12 꽈리고추5 달걀15 소스10
+jjokpa-sukhoe: 쪽파45 양념8
+jokjjim-cheese: 족발70 치즈15 양념8
+chamchi-yachae: 참치캔35 양파15 당근8 피망8
+kolrabi-dangam: 무30 단감25 양념4
+ham-sukju: 햄20 숙주40 대파4 식용유2
+toran-jorim: 감자60 양념8
+sigeumchi-paprika: 시금치40 파프리카12 양념3
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
