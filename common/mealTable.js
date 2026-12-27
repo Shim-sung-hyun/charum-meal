@@ -172,11 +172,16 @@ const Meal = (() => {
     const has = f => out.some(d => !d.opt && f(d)), juk = d => /죽$/.test(bare(d.name)), broth = d => BROTH.has(d.pic) || d.kind === '-면' && d.slot === 'soup', rice = out.some(d => d.slot === 'rice'), guk = has(d => d.slot === 'soup' && !juk(d));
     out.forEach(d => {
       if (d.opt || d.or) return; const n = bare(d.name), plain = /^(?:흰죽|쌀죽|미음|오늘의죽)$/.test(n) || d.daily;
-      if (plain ? has(x => x.slot === 'rice') || rice && guk || has(broth) : juk(d) && !/팥|호박|동지|잣|깨|임자|녹두/.test(n) && has(x => x.slot === 'rice') && guk) d.opt = 'sub';
+      if (plain ? has(x => x.slot === 'rice') || rice && guk || has(broth) : juk(d) && !/팥|호박|동지|잣|깨|임자|녹두/.test(n) && has(x => x.slot === 'rice') && guk && out.indexOf(d) > out.findIndex(x => x.slot === 'rice')) d.opt = 'sub';
     });
-    /* 비빔밥·볶음밥이 나온 날의 맨밥은 대신 먹는 것(2026-12-27 선생님: 밥이 있는데 또 밥이면 대체식). 카레·덮밥은 밥에 끼얹는 것이라 아래 dips가 붙이고, 국수에 딸린 밥과 김밥·주먹밥은 그대로 */
-    const grain = d => d.slot === 'rice' && !d.opt && !d.or && !ONE.has(d.pic || d.kind) && /(?:[쌀찰흰미곡조콩팥맨기니]|공기|추가|보리|수수|기장|귀리|율무|옥수수|강황|녹차|^)밥$/.test(bare(d.name)) && !/콩나물|곤드레/.test(d.name);
-    if (out.some(d => d.slot === 'rice' && !d.opt && !grain(d) && !NOODLE.has(d.pic || d.kind) && /밥|라이스|필라프|리[조소][또토]/.test(d.name) && !/김밥|주먹밥|초밥|유부|밥버거/.test(d.name) && !OVER.test(d.name) && d.kind !== '-덮밥')) out.forEach(d => { if (grain(d)) d.opt = 'sub'; });
+    /* 주식이 따로 있는 날에 딸린 밥은 대신 먹는 것(2026-12-27 선생님): (카레·비빔·영양)밥+밥, (짜장·국수·파스타)면+밥, 영양죽+밥은 앞의 것이 주식.
+       국수가 반찬이나 국 대신인 날(기장밥 | 된장찌개 | 막국수무침, 보리밥 | 잔치국수 | 갈비찜)은 밥이 주식이라 그대로 */
+    { const id = d => d.pic || d.kind, bap = out.filter(d => d.slot === 'rice' && !d.opt), own = d => !ONE.has(id(d)), noo = d => NOODLE.has(id(d)), roll = d => /김밥|주먹밥|초밥|유부|밥버거/.test(d.name);
+      const grain = d => own(d) && !d.or && (d.more || /(?:[쌀찰흰미곡조콩팥맨기니]|공기|추가|보리|수수|기장|귀리|율무|옥수수|강황|녹차|^)밥$/.test(bare(d.name)) && !/콩나물|곤드레/.test(d.name));
+      const dish = d => !grain(d) && !noo(d) && !roll(d) && (!own(d) || /밥|라이스|필라프|리[조소][또토]/.test(d.name)), soups = out.filter(d => d.slot === 'soup' && !d.opt), real = soups.some(d => !BOWL.has(id(d)) && !juk(d) && !MUL.test(d.name) && d.pic !== 'subak-hwachae');
+      const first = (x, r) => r.more || out.indexOf(x) < out.indexOf(r);
+      const main = r => bap.some(dish) || bap.some(x => noo(x) && !/미니|무침|샐러드/.test(x.name) && (first(x, r) || !real && !soups.some(broth))) || soups.some(x => broth(x) && !/미니/.test(x.name) && first(x, r)) || soups.some(x => juk(x) && (first(x, r) || !real && !/팥|호박|동지|잣|깨|임자|녹두/.test(x.name)));
+      bap.filter(r => (grain(r) || own(r) && !roll(r) && !bap.some(dish)) && main(r)).forEach(r => { r.opt = 'sub'; }); }
     /* 대신 먹는 반찬은 바로 앞에 적힌 반찬 자리에(누르면 그 칸이 바뀜) */
     out.forEach((d, i) => { if (d.opt === 'sub' && d.slot === 'side' && !d.inst) { const L = out.filter(x => !x.opt && x.slot === 'side' && !KIMCHI.test(x.name)), rx = x => TOP.test(x.name) || MID.test(x.name), p = rx(d) && L.find(rx) || L.filter(x => out.indexOf(x) < i).pop(); if (p) d.inst = p.name; } });
     /* 표시 없이 두 줄로 적힌 맨밥 두 가지(수수밥 | 잡곡밥), 김치와 백김치는 둘 중 하나 */
@@ -188,10 +193,7 @@ const Meal = (() => {
   }
   /* 쌈장·초장 같은 소스는 따로 한 줄을 쓰지 않고 찍어 먹는 음식에 붙임(모둠쌈 + 쌈장). 어울리는 음식이 없으면 그대로 한 줄 */
   const DIP = [[/약고추장/, /비빔|밥$/], [/쌈장|된장소스/, /쌈|상추|양배추|깻잎|케일|배추찜|알배기|고추$|오이|당근|스틱/, /수육|보쌈|삼겹|구이|족발/], [/초장|초고추장/, /브로콜리|숙회|양배추|미역|다시마|오징어|한치|두릅|낙지|문어|데침|회/], [/간장|양념장/, /(콩나물|곤드레|무|버섯|영양|나물|비빔|시래기)[가-힣]*밥$|두부|묵|만두|전$|부침|까스|탕수|튀김|^[가-힣]*김$|김구이/], [/드레싱/, /샐러드|야채|채소/], [/시럽|잼/, /빵|토스트|떡|와플|핫케이크|팬케이크|호떡|츄러스/], [/./, /까스|커틀|카츠|탕수|튀김|치킨|너겟|텐더|함박|스테이크|핫도그|소시지|동그랑|계란말이|달걀말이|오므라이스|훈제|오리|새우|감자|춘권|만두|멘보샤|연어|생선|떡갈비|꼬치|구이|전$|샐러드/]];
-  const OVER = /카레|커리|하이라이스|해시라이스|하야시|[짜자]장밥|덮밥$|(?:참치|치킨|스팸|닭)마요$|[규동]동$/;
   function dips(L) {
-    /* '카레라이스 | 기장밥'의 기장밥은 카레를 끼얹는 밥이라 카레라이스에 붙임(식판에 밥을 두 번 놓지 않음) */
-    const top = L.find(d => d.slot === 'rice' && !d.opt && !d.or && !d.set && (OVER.test(d.name) || d.kind === '-덮밥') && !/볶음밥|우동|면$|떡볶이/.test(d.name)); if (top) L.forEach(r => { if (r !== top && r.slot === 'rice' && !r.opt && !r.more && !r.or && !r.set && !ONE.has(r.pic || r.kind) && /[밥미]$/.test(bare(r.name))) { r.slot = null; r.to = top; (top.dip = top.dip || []).push(r); } });
     L.forEach(s => {                                                         /* '쌀밥 | 카레소스'는 카레라이스, '쌀밥 | 짜장소스'는 짜장밥 그림으로. 볶음밥·우동이면 그 음식에 딸린 소스 */
       const k = s.kind === '-소스' && s.name.match(/카레|[짜자]장|하이라이스|덮밥/), r = k && L.find(d => d.slot === 'rice' && !d.opt); if (!r) return; s.to = r; (r.dip = r.dip || []).push(s);
       if (!ONE.has(r.pic || r.kind)) { const g = /카레/.test(k[0]) ? 'curry' : /장/.test(k[0]) ? 'jjajang-bap' : (find(s.name.replace(/\s?(?:소스|S)$/, '')) || ''); if (PICS[g] && PICS[g].slot === 'rice') r.pic = r.kind = g; }
