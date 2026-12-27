@@ -521,12 +521,6 @@
      "name": "비쵸비",
      "kind": "snack",
      "rule": "^비쵸비$"
-    },
-    {
-     "id": "putmaneul-ojingeo",
-     "name": "풋마늘오징어초회",
-     "kind": "side",
-     "rule": "^풋마늘(오징)?어초회$"
     }
    ]
   },
@@ -541,12 +535,6 @@
      "name": "아침햇살",
      "kind": "drink",
      "rule": "^아침햇살$"
-    },
-    {
-     "id": "noodle-tteok",
-     "name": "누들떡볶음",
-     "kind": "side",
-     "rule": "^누들떡볶(음|이)"
     },
     {
      "id": "soup-curry",
@@ -637,12 +625,6 @@
      "name": "영지버섯쌀밥",
      "kind": "rice",
      "rule": "^영지버섯쌀밥$"
-    },
-    {
-     "id": "mara-ball",
-     "name": "마라치킨볼",
-     "kind": "side",
-     "rule": "^마라치킨볼$"
     },
     {
      "id": "danish-pie",
@@ -745,12 +727,6 @@
      "name": "피자볼",
      "kind": "snack",
      "rule": "^피자볼$"
-    },
-    {
-     "id": "ojingeo-tangsu",
-     "name": "오징어탕수",
-     "kind": "side",
-     "rule": "^오징어탕수육?$"
     }
    ]
   },
@@ -899,12 +875,6 @@
      "name": "홍어찌개",
      "kind": "soup",
      "rule": "^홍어찌개$"
-    },
-    {
-     "id": "bunmoja-jorim",
-     "name": "분모자돈육조림",
-     "kind": "side",
-     "rule": "^분모자(돈육|돼지고기)(조림|찜)$"
     },
     {
      "id": "kongnip-kimchi",
@@ -1112,12 +1082,6 @@
    "kind": "side",
    "note": "PROMPTS-016-food-47.txt",
    "pieces": [
-    {
-     "id": "bajirak-muchim",
-     "name": "바지락무침",
-     "kind": "side",
-     "rule": "^바지락무침$"
-    },
     {
      "id": "hobak-dubuguk",
      "name": "호박두부국",
@@ -2769,6 +2733,70 @@
      "rule": "^크림베이컨버섯볶음$"
     }
    ]
+  },
+  {
+   "n": 676,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-50.txt",
+   "pieces": [
+    {
+     "id": "bunmoja-jorim",
+     "name": "분모자돈육조림",
+     "kind": "side",
+     "rule": "^분모자(돈육|돼지고기)(조림|찜)$"
+    },
+    {
+     "id": "bajirak-muchim",
+     "name": "바지락무침",
+     "kind": "side",
+     "rule": "^바지락무침$"
+    },
+    {
+     "id": "mara-ball",
+     "name": "마라치킨볼",
+     "kind": "side",
+     "rule": "^마라치킨볼$"
+    },
+    {
+     "id": "putmaneul-ojingeo",
+     "name": "풋마늘오징어초회",
+     "kind": "side",
+     "rule": "^풋마늘(오징)?어초회$"
+    }
+   ]
+  },
+  {
+   "n": 677,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-50.txt",
+   "pieces": [
+    {
+     "id": "noodle-tteok",
+     "name": "누들떡볶음",
+     "kind": "side",
+     "rule": "^누들떡볶(음|이)"
+    },
+    {
+     "id": "ojingeo-tangsu",
+     "name": "오징어탕수",
+     "kind": "side",
+     "rule": "^오징어탕수육?$"
+    },
+    {
+     "id": "samgyeop-deopbap",
+     "name": "삼겹살덮밥",
+     "kind": "rice",
+     "rule": "^삼겹살?덮밥$"
+    },
+    {
+     "id": "tteok-sundae-gangjeong",
+     "name": "떡순대강정",
+     "kind": "side",
+     "rule": "^떡순대강정$|^순대떡강정$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -2801,5 +2829,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 675
+ "last": 677
 }
