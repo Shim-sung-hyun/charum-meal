@@ -15,6 +15,7 @@
   meal-ref.py      음식 참고 사진을 만개의레시피에서 6장씩 찾아 한 장에 모음(주소만 씀)
   meal_part.py     016 급식(2026-12-25): 꽉 차고 가지런한 음식 그림을 한 사람 몫만 자연스럽게 덜어 담기 — 가운데 덩이만 남기거나(pile) 온전한 조각만 골라 흩어 놓음(pick), 하나만 떼어 내거나(one:번호, 간식) 몇 조각만 뺌(less:번호+번호, X자로 놓인 고기). 번호는 --seg 뒤 --nums로 봄. 조각은 SAM 2.1이 알아봄(--seg), --set 이름=pile 이름=pick:4. 오린 그림을 크게 보기(--look)와 조각 사이 흰 자국 지우기(--wipe)
   meal-take.py     016 받은 급식 그림 한 묶음을 앱에 넣기(2026-12-27): open(zip 풀어 한눈에) → cut(오리기, 뒤에서) → look(오린 것 모아 봄) → put(그림·규칙·설명·재료값·영양까지 한 번에, 틀린 이름이 있으면 아무것도 안 바꾸고 멈춤). 차례는 016/그림일.txt 맨 위
+  meal-shot.js     016 앱 화면 시험(2026-12-27): 급식 다섯 끼를 차려 식판·영양사용·복사 화면을 띄우고 오류와 없는 파일을 셈. 끼니.json으로 새 음식을 차려 볼 수 있음
   meal-prompt.py   음식 목록 글 → 제미나이 프롬프트 글 + copy.html + 받을 그림 next.json을 한꺼번에(--list id…: 안 받은 음식의 글을 그대로 다시 꺼내 새 묶음에 넣기, --day 번호…: 안 받은 장을 한 글로 엮음)
   tools/meal-line.html             색칠 도안 고르기 — 색칠 당번이 그린 것을 보고 다시 그리기·안 쓰기를 눌러 복사 → Claude가 tools/meal-line.py --mark
   tools/meal-count.html            하나일까, 서넛일까 — 간식·과일·간식 같은 반찬 93가지를 하나·서넛·기존 그림에서 골라 복사(one=·few=·keep=) → Claude가 media/meal/count.json "pick"에 적고 meal_part.py --set 이름=img:1(하나)·img:3(서넛)·as(기존)로 앱에 넣음
