@@ -561,7 +561,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   </div>
   <div id="day"></div>
   <div id="wk" hidden></div>
-  <p class="foot" id="foot"><span class="hint1" id="hint1">옆으로 밀면 다른 날이 나옵니다. </span>그림은 비슷한 음식으로 보여 줍니다. 실제 급식과 다를 수 있습니다. 알레르기는 학교 급식표에 적힌 대로이니, 정확한 것은 학교에 확인해 주세요.</p>
+  <p class="foot" id="foot"><span class="hint1" id="hint1">옆으로 밀면 다른 날이 나옵니다. </span>그림은 비슷한 음식으로 보여 줍니다. 실제 급식과 다를 수 있습니다. 알레르기는 학교 급식표에 적힌 대로이니, 정확한 것은 학교에 확인해 주세요.<span id="milkNote" hidden> 날마다 나오는 우유는 적지 않았습니다.</span></p>
 </main>
 
 <section id="find" hidden>
@@ -1424,10 +1424,27 @@ const Meal = (() => {
     if (school !== my || my.tray) return useTray(); const v = got.filter(n => n > 3).length * 2 >= got.length && got.length ? '4' : '3';
     if (got.length > 4) { my.tray = v; store.set('webapp.meal.school', my); } Meal.seat4(v === '4');      /* 급식 날이 너무 적으면(방학) 저장하지 않고 다음에 다시 봄 */
   }
-  /* 그 끼니의 음식들. 우유는 급식표에 적힌 날만(2026-12-27 선생님: 무상으로 날마다 나오니 따로 넣지 않음) */
+  /* ── 무상 우유 ── (2026-12-28 선생님) 날마다 나오는 우유는 표시하지 않음: 받아 둔 점심의 열에 여덟 이상 적혀 있거나 무상으로 확인된 학교면 점심의 흰 우유·멸균유(우유를 못 먹는 학생의 대체식)를 뺌. 그 밖에는 적힌 날만 둠. 초코·딸기 우유, 시리얼에 붓는 우유, 아침·저녁 우유는 그날 음식이므로 어디서나 둠.
+     근거를 찾은 곳만 적음(까닭과 해는 README '무상 우유'). 특수학교는 모두(특수교육대상자는 나라 기준으로 무상). [학교급, 교육청, 주소] */
+  const MILK = [[/특수/], [/초등/, /^(B10|T10)$/], [/초등|중학|고등/, /^K10$/, /평창군|정선군|태백시/], [/초등|중학|고등/, /^R10$/, /울진군/], [/초등/, /^R10$/, /성주군/], [/초등/, /^K10$/, /철원군/], [/초등/, /^N10$/, /공주시/]];
+  const known = () => !!school && MILK.some(([k, o, a]) => k.test(school.k || '') && (!o || o.test(school.o)) && (!a || a.test(school.a || '')));
+  const PLAIN = /^(?:(?:흰|백색?|급식용?|학교|학생|무상|희망|저지방|무지방|일반|강화|고?칼슘|멸균|락토프리|유기농|친환경|국산|서울|아침|자녀사랑|키짱|키가쑥쑥|소화가잘되는|신선한)*우유(?:급식용?)?|멸균유|흰유|백유|급식유)[A-Z①-⑨]?$/;
+  const milk = x => { const t = x.replace(/[\d.]+\s*$/, ''), n = t.replace(/\([^)]*\)?/g, '').replace(/[^가-힣A-Z①-⑨]/g, ''); return !PLAIN.test(n) || /초코|딸기|바나나|커피|메론|멜론|보리|두유|\d+원/.test(t) ? '' : /멸균/.test(t) ? '멸균' : '우유'; };
+  const freeMilk = () => {
+    if (known()) return true; if (!school) return false;
+    const L = Object.keys(weeks).filter(k => k.startsWith(school.o + school.s)).flatMap(k => weeks[k]).filter(x => x.c === 2); return L.length > 2 && L.filter(x => x.m.some(milk)).length >= L.length * .8;
+  };
+  function noMilk(m) {
+    const free = freeMilk(); if (!free) return m.some(x => milk(x) === '우유') ? m.filter(x => milk(x) !== '멸균') : m;          /* 멸균유와 우유를 함께 적은 날: 멸균유는 우유를 대신하는 것이라 하나만 */
+    return m.map(x => {
+      if (milk(x)) return ''; if (!/우유|멸균유/.test(x) || /시리얼|씨리얼|그래놀라|그라놀라|첵스|푸레이크|후레이크|오즈/.test(x)) return x;
+      const p = x.split(/\s*[/,&+*]\s*(?![^(]*\))/), q = p.filter(y => !milk(y)); if (q.length === p.length) return x;      /* '섞박지/급식우유 (2.9)' → '섞박지 (9)' */
+      const c = (x.match(/\(([\d.\s]+)\)\s*$/) || [])[1]; return q.map(y => y.replace(/\s*\([\d.\s]+\)\s*$/, '')).filter(Boolean).join('/') + (c && /[^2.\s]|\d\d/.test(c) ? ` (${c.split('.').filter(n => n.trim() && +n !== 2).join('.')})` : '');
+    }).filter(Boolean);
+  }
   let picks = store.get('webapp.meal.pick') || {};                           /* 둘 중 고르기에서 고른 것(그날 그 끼니만). 고른 것 하나만 식판에 놓임 */
   const choose = (d, k) => Object.assign({}, d.set[k], { slot: d.set[k].slot || 'side', or: null, set: d.set, key: d.key, nth: k, opt: d.opt, dip: d.dip });
-  const foods = me => { const L = Meal.parse(me.m).map(d => { if (!d.or) return d; const x = { set: [d, ...d.or], key: school.s + me.d + me.c + d.name, opt: d.opt }; return choose(x, picks[x.key] < x.set.length ? picks[x.key] : 0); }); return Meal.dips(Meal.order(L)); };
+  const foods = me => { const L = Meal.parse(me.c === 2 ? noMilk(me.m) : me.m).map(d => { if (!d.or) return d; const x = { set: [d, ...d.or], key: school.s + me.d + me.c + d.name, opt: d.opt }; return choose(x, picks[x.key] < x.set.length ? picks[x.key] : 0); }); return Meal.dips(Meal.order(L)); };
 
   /* 처음 보일 끼니: 오늘 점심 → (점심이 지나면) 오늘 저녁 → 다음 급식 날 점심. 평일인데 급식이 없으면 빈 식판에 "없어요" */
   async function first() {
@@ -1580,7 +1597,7 @@ const Meal = (() => {
     if (view === 'day') days().forEach(d => { const b = el('button'), cur = d === day; b.append(el('i', '', cur ? when(d) : d === today() ? '오늘' : ''), wd(d) + (cur ? '요일' : ''), el('small', '', cur ? md(d) : dd(d))); b.setAttribute('aria-label', md(d) + ' ' + wd(d) + '요일'); if (cur) b.setAttribute('aria-current', 'true'); b.onclick = () => go(d); n.append(b); });
     else { const L = days(), a = L[0], z = L[L.length - 1], k = Math.round((D(mon) - D(monOf(t))) / 6048e5), w = el('p', 'wt'); if (Math.abs(k) < 2) w.append(el('b', '', ['지난주', '이번 주', '다음 주'][k + 1])); w.append(md(a) + ' ~ ' + (a.slice(4, 6) === z.slice(4, 6) ? +z.slice(6) + '일' : md(z))); n.append(w); }
     n.append(mv('›', '다음 주', 7));
-    $('#wkPrt').hidden = view === 'week' ? !(weeks[wkey(mon)] || []).length : !on(day, kind); $('#school').textContent = school.n; $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
+    $('#wkPrt').hidden = view === 'week' ? !(weeks[wkey(mon)] || []).length : !on(day, kind); $('#school').textContent = school.n; $('#milkNote').hidden = !freeMilk(); $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
   }
   function draw() {
     show('main'); drawTop(); $('#day').hidden = view !== 'day'; $('#wk').hidden = view !== 'week'; $('#foot').hidden = false;
