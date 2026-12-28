@@ -2344,18 +2344,6 @@
    "note": "PROMPTS-016-food-111.txt",
    "pieces": [
     {
-     "id": "hateudongaseusaelreodeu",
-     "name": "하트돈가스샐러드",
-     "kind": "side",
-     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:하트돈가스샐러드|하트돈까스샐러드)$"
-    },
-    {
-     "id": "kkaesoseuyeongeunmuchim",
-     "name": "깨소스연근무침",
-     "kind": "side",
-     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:깨소스연근무침|과일연근깨소스무침)$"
-    },
-    {
      "id": "yeongeunkkomasilchaemuchim",
      "name": "연근꼬마실채무침",
      "kind": "side",
@@ -2375,12 +2363,6 @@
    "kind": "side",
    "note": "PROMPTS-016-food-111.txt",
    "pieces": [
-    {
-     "id": "gatgimchijangteogukbap",
-     "name": "갓김치장터국밥",
-     "kind": "rice",
-     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:갓김치장터국밥)$"
-    },
     {
      "id": "penneseupagetisoseubokeum",
      "name": "펜네스파게티소스볶음",
@@ -2520,12 +2502,6 @@
      "name": "톳나물밥",
      "kind": "rice",
      "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:톳나물밥|찰보리톳밥|친환경쌀톳밥)$"
-    },
-    {
-     "id": "gematsaljuk",
-     "name": "게맛살죽",
-     "kind": "soup",
-     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:게맛살죽|영덕대게살죽|크래미게살죽)$"
     }
    ]
   },
@@ -3234,6 +3210,38 @@
      "again": 1
     }
    ]
+  },
+  {
+   "n": 1847,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-115.txt",
+   "pieces": [
+    {
+     "id": "gatgimchijangteogukbap",
+     "name": "갓김치장터국밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:갓김치장터국밥)$"
+    },
+    {
+     "id": "hateudongaseusaelreodeu",
+     "name": "하트돈가스샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:하트돈가스샐러드|하트돈까스샐러드)$"
+    },
+    {
+     "id": "kkaesoseuyeongeunmuchim",
+     "name": "깨소스연근무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:깨소스연근무침|과일연근깨소스무침)$"
+    },
+    {
+     "id": "gematsaljuk",
+     "name": "게맛살죽",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:게맛살죽|영덕대게살죽|크래미게살죽)$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -3266,5 +3274,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 1846
+ "last": 1847
 }
