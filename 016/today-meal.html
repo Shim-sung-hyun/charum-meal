@@ -505,6 +505,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
 }
 @media (prefers-reduced-motion:no-preference){.fd .tag{transition:opacity .12s}}
 @media print{
+  html,body{min-height:0!important;height:auto!important;overflow:visible!important}      /* 창 높이만큼 남는 바탕이 빈 쪽으로 나오지 않게(파이어폭스) */
   body{background:#fff!important}body>*:not(#paper){display:none!important}
   #paper{display:block!important;color:#000}
   #paper .pg{position:relative;width:277mm;height:189mm;overflow:hidden;break-after:page}#paper .pg:last-child{break-after:auto}
