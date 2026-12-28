@@ -56,6 +56,7 @@ const Meal = (() => {
     if (at >= 0 && (name.endsWith(own) || h && h[1].length > at)) h = [name, name.slice(0, at), name.slice(at)];   /* 그림 이름이 그대로 들어 있으면 그 이름을 크게(친환경 + 보리밥), 한가운데서 나누지 않음(숙주나물무침) */
     else if (h && /^(밥|김치)$/.test(h[2]) && !['rice-white', 'rice-mix', 'kimchi'].includes(pic)) h = null;   /* 차조밥·갓김치처럼 그림이 따로 있으면 나누지 않음 */
     if (h && h[2] === '국수' && /.막$/.test(h[1])) h = [name, h[1].slice(0, -1), '막국수'];
+    if (h && h[2] === '장조림' && /(?:고추|된|쌈|춘)$/.test(h[1]) && !/꽈리고추$/.test(h[1])) { const m = h[1].match(/^(.*?)((?:약?고추|된|쌈|춘))$/); h = [name, m[1], m[2] + '장조림']; }      /* 어묵채고추장조림은 장조림이 아니라 고추장조림 */
     const cut = h && h[1].trim().length > 1;                                 /* 한 글자 앞말(무밥·백김치)은 나누지 않음 */
     return { name, pre: cut ? h[1].trim() : '', head: cut ? h[2] : name, pic, kind: k, slot: k === '-면' && SOUPY.test(name.replace(/&.*$/, '')) && !DRY.test(name) ? 'soup' : k ? slotOf(k) : 'side' };
   }
