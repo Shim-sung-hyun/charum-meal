@@ -2,262 +2,6 @@
  "설명": "받을 급식 그림(프롬프트 media/prompts/PROMPTS-016-food-8.txt의 장 차례). rule은 match.json에 이미 들어 있음(그림이 올 때까지 비슷한 그림이나 글씨(-)로 이어 둠) — 받으면 tools/meal-food.py로 넣고, match.json에서 rule이 같은 줄의 이름만 새 id로 바꾸고 say.json에 한 줄, 그 장을 여기서 지움.",
  "sheets": [
   {
-   "n": 1249,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-85.txt",
-   "pieces": [
-    {
-     "id": "gimchichamchijeon",
-     "name": "김치참치전",
-     "kind": "side",
-     "rule": "^(김치참치전)$"
-    },
-    {
-     "id": "aeneutarigulsoseubokeum",
-     "name": "애느타리굴소스볶음",
-     "kind": "side",
-     "rule": "^(애느타리굴소스볶음)$"
-    },
-    {
-     "id": "egeuinhel",
-     "name": "에그인헬",
-     "kind": "side",
-     "rule": "^(에그인헬)$"
-    },
-    {
-     "id": "gonyakmyeonsaelreodeu",
-     "name": "곤약면샐러드",
-     "kind": "side",
-     "rule": "^(곤약면샐러드|곤약샐러드)$"
-    }
-   ]
-  },
-  {
-   "n": 1250,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-85.txt",
-   "pieces": [
-    {
-     "id": "gapojingeogonyakjorim",
-     "name": "갑오징어곤약조림",
-     "kind": "side",
-     "rule": "^(갑오징어곤약조림)$"
-    },
-    {
-     "id": "mukmali",
-     "name": "묵말이",
-     "kind": "soup",
-     "rule": "^(묵말이)$"
-    },
-    {
-     "id": "minialkacheu",
-     "name": "미니알카츠",
-     "kind": "side",
-     "rule": "^(미니알카츠)$"
-    },
-    {
-     "id": "meksikosiktako",
-     "name": "멕시코식타코",
-     "kind": "side",
-     "rule": "^(멕시코식타코)$"
-    }
-   ]
-  },
-  {
-   "n": 1251,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-85.txt",
-   "pieces": [
-    {
-     "id": "gamjaongsimitwigim",
-     "name": "감자옹심이튀김",
-     "kind": "side",
-     "rule": "^(감자옹심이튀김)$"
-    },
-    {
-     "id": "chamnamulojingeojeon",
-     "name": "참나물오징어전",
-     "kind": "side",
-     "rule": "^(참나물오징어전)$"
-    },
-    {
-     "id": "haembeurokolribokeum",
-     "name": "햄브로콜리볶음",
-     "kind": "side",
-     "rule": "^(햄브로콜리볶음)$"
-    },
-    {
-     "id": "ojingeoganjangjorim",
-     "name": "오징어간장조림",
-     "kind": "side",
-     "rule": "^(오징어간장조림)$"
-    }
-   ]
-  },
-  {
-   "n": 1252,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-85.txt",
-   "pieces": [
-    {
-     "id": "hunjejoksalgwailnaengchae",
-     "name": "훈제족살과일냉채",
-     "kind": "side",
-     "rule": "^(훈제족살과일냉채)$"
-    },
-    {
-     "id": "tteokgalbigangjeong",
-     "name": "떡갈비강정",
-     "kind": "side",
-     "rule": "^(떡갈비강정)$"
-    },
-    {
-     "id": "danhobakkkuljorim",
-     "name": "단호박꿀조림",
-     "kind": "side",
-     "rule": "^(단호박꿀조림)$"
-    },
-    {
-     "id": "geomeunkkaedubugimchibokeum",
-     "name": "검은깨두부김치볶음",
-     "kind": "side",
-     "rule": "^(검은깨두부김치볶음)$"
-    }
-   ]
-  },
-  {
-   "n": 1253,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-85.txt",
-   "pieces": [
-    {
-     "id": "kongnamulpachaesaengchae",
-     "name": "콩나물파채생채",
-     "kind": "side",
-     "rule": "^(콩나물파채생채)$"
-    },
-    {
-     "id": "seuwitgogumaseutik",
-     "name": "스윗고구마스틱",
-     "kind": "snack",
-     "rule": "^(스윗고구마스틱)$"
-    },
-    {
-     "id": "hwangchijeubeoteoba",
-     "name": "황치즈버터바",
-     "kind": "snack",
-     "rule": "^(황치즈버터바)$"
-    },
-    {
-     "id": "nungaeseungmadoenjangmuchim",
-     "name": "눈개승마된장무침",
-     "kind": "side",
-     "rule": "^(눈개승마된장무침)$"
-    }
-   ]
-  },
-  {
-   "n": 1254,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-85.txt",
-   "pieces": [
-    {
-     "id": "keuraemidalgyaljuk",
-     "name": "크래미달걀죽",
-     "kind": "soup",
-     "rule": "^(크래미달걀죽)$"
-    },
-    {
-     "id": "dwaejihunjeyachaegui",
-     "name": "돼지훈제야채구이",
-     "kind": "side",
-     "rule": "^(돼지훈제야채구이)$"
-    },
-    {
-     "id": "jinmichaetwigim",
-     "name": "진미채튀김",
-     "kind": "side",
-     "rule": "^(진미채튀김)$"
-    },
-    {
-     "id": "maneuljjongsaeujorim",
-     "name": "마늘쫑새우조림",
-     "kind": "side",
-     "rule": "^(마늘쫑새우조림)$"
-    }
-   ]
-  },
-  {
-   "n": 1255,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-85.txt",
-   "pieces": [
-    {
-     "id": "kkodeulmuchaejangajji",
-     "name": "꼬들무채장아찌",
-     "kind": "side",
-     "rule": "^(꼬들무채장아찌|꼬들무채짱아치|무채짱아치)$"
-    },
-    {
-     "id": "monteuriolchikin",
-     "name": "몬트리올치킨",
-     "kind": "side",
-     "rule": "^(몬트리올치킨)$"
-    },
-    {
-     "id": "galriksoseuchikin",
-     "name": "갈릭소스치킨",
-     "kind": "side",
-     "rule": "^(갈릭소스치킨)$"
-    },
-    {
-     "id": "dwaejigogibeoseotbokeum",
-     "name": "돼지고기버섯볶음",
-     "kind": "side",
-     "rule": "^(돼지고기버섯볶음)$"
-    }
-   ]
-  },
-  {
-   "n": 1256,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-85.txt",
-   "pieces": [
-    {
-     "id": "saelreodeuyeondubu",
-     "name": "샐러드연두부",
-     "kind": "side",
-     "rule": "^(샐러드연두부)$"
-    },
-    {
-     "id": "amondeukonpuroseuteu",
-     "name": "아몬드콘푸로스트",
-     "kind": "snack",
-     "rule": "^(아몬드콘푸로스트)$"
-    },
-    {
-     "id": "matsalyachaebokeum",
-     "name": "맛살야채볶음",
-     "kind": "side",
-     "rule": "^(맛살야채볶음)$"
-    },
-    {
-     "id": "saealmandugimchiguk",
-     "name": "새알만두김치국",
-     "kind": "soup",
-     "rule": "^(새알만두김치국)$"
-    }
-   ]
-  },
-  {
    "n": 1380,
    "cells": "2x2",
    "kind": "side",
@@ -327,12 +71,6 @@
    "kind": "side",
    "note": "PROMPTS-016-food-93.txt",
    "pieces": [
-    {
-     "id": "ojingeogaraage",
-     "name": "오징어가라아게",
-     "kind": "side",
-     "rule": "^(?:친환경|수제)?(오징어가라아게|오징어다리짱가라아게)$"
-    },
     {
      "id": "saelreodeuudong",
      "name": "샐러드우동",
@@ -4328,12 +4066,6 @@
    "note": "PROMPTS-016-food-99.txt",
    "pieces": [
     {
-     "id": "yeongeun-tangsu",
-     "name": "수제연근탕수",
-     "kind": "side",
-     "rule": "^(수제연근탕수|연근탕수)$"
-    },
-    {
      "id": "sukju-salad",
      "name": "숙주샐러드",
      "kind": "side",
@@ -4370,12 +4102,6 @@
      "name": "시금치겉절이",
      "kind": "side",
      "rule": "^시금치겉절이$"
-    },
-    {
-     "id": "sigeumchi-yeongeun",
-     "name": "시금치연근무침",
-     "kind": "side",
-     "rule": "^시금치연근무침$"
     },
     {
      "id": "sigeumchi-hodu",
@@ -4434,12 +4160,6 @@
      "name": "연근참나물해물전",
      "kind": "side",
      "rule": "^연근참나물해물전$"
-    },
-    {
-     "id": "yeongeun-chip-salad",
-     "name": "연근칩흑임자샐러드",
-     "kind": "side",
-     "rule": "^(연근칩흑임자샐러드|연근칩샐러드)$"
     },
     {
      "id": "ori-sogeum-ssammu",
@@ -4820,12 +4540,6 @@
      "rule": "^(크루통)$"
     },
     {
-     "id": "danhobaknyokki",
-     "name": "단호박뇨끼",
-     "kind": "side",
-     "rule": "^(단호박뇨끼)$"
-    },
-    {
      "id": "byeongarikongjorim",
      "name": "병아리콩조림",
      "kind": "side",
@@ -4840,28 +4554,10 @@
    "note": "PROMPTS-016-food-99.txt",
    "pieces": [
     {
-     "id": "yeongeungonyakjorim",
-     "name": "연근곤약조림",
-     "kind": "side",
-     "rule": "^연근곤약조림$"
-    },
-    {
-     "id": "yeongeunpikeul",
-     "name": "연근피클",
-     "kind": "side",
-     "rule": "^연근피클$"
-    },
-    {
      "id": "oisaeusalyujacheongsaelreodeu",
      "name": "오이새우살유자청샐러드",
      "kind": "side",
      "rule": "^오이새우살유자청샐러드$"
-    },
-    {
-     "id": "nurungjiguk",
-     "name": "누룽지국",
-     "kind": "soup",
-     "rule": "^누룽지국$"
     }
    ]
   },
@@ -5016,12 +4712,6 @@
      "name": "병어구이",
      "kind": "side",
      "rule": "^병어구이$"
-    },
-    {
-     "id": "baehanjjok",
-     "name": "배한쪽",
-     "kind": "snack",
-     "rule": "^(배한쪽|배한조각)$"
     }
    ]
   },
@@ -5068,12 +4758,6 @@
      "name": "태극기카츠",
      "kind": "side",
      "rule": "^태극기카츠$"
-    },
-    {
-     "id": "amondeubaengeopojorim",
-     "name": "아몬드뱅어포조림",
-     "kind": "side",
-     "rule": "^(아몬드뱅어포조림|뱅어포조림)$"
     },
     {
      "id": "paesyeonhureucheu",
@@ -5160,12 +4844,6 @@
    "note": "PROMPTS-016-food-100.txt",
    "pieces": [
     {
-     "id": "nunkkotchijeugamjajeon",
-     "name": "눈꽃치즈감자전",
-     "kind": "side",
-     "rule": "^(눈꽃치즈감자전)$"
-    },
-    {
      "id": "jeondubusaelreodeu",
      "name": "전두부샐러드",
      "kind": "side",
@@ -5234,12 +4912,6 @@
      "name": "국밥용순대수육",
      "kind": "soup",
      "rule": "^(국밥용순대수육)$"
-    },
-    {
-     "id": "yogeoteubol",
-     "name": "요거트볼",
-     "kind": "snack",
-     "rule": "^(요거트볼|요거볼)$"
     },
     {
      "id": "daksaltteokjorim",
@@ -5480,12 +5152,6 @@
    "note": "PROMPTS-016-food-100.txt",
    "pieces": [
     {
-     "id": "beibikeuraepkkanpungtwigim",
-     "name": "베이비크랩깐풍튀김",
-     "kind": "side",
-     "rule": "^(베이비크랩깐풍튀김)$"
-    },
-    {
      "id": "dakyachaegochujangbokeum",
      "name": "닭야채고추장볶음",
      "kind": "side",
@@ -5608,12 +5274,6 @@
    "note": "PROMPTS-016-food-100.txt",
    "pieces": [
     {
-     "id": "seutebiabangto",
-     "name": "스테비아방토",
-     "kind": "snack",
-     "rule": "^(스테비아방토|스테비아대추방울토마토)$"
-    },
-    {
      "id": "gungbogyejeong",
      "name": "궁보계정",
      "kind": "side",
@@ -5630,6 +5290,4614 @@
      "name": "베이컨김치볶음덮밥",
      "kind": "rice",
      "rule": "^(베이컨김치볶음덮밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1554,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "gimchichamchijeon",
+     "name": "김치참치전",
+     "kind": "side",
+     "rule": "^(김치참치전)$"
+    },
+    {
+     "id": "aeneutarigulsoseubokeum",
+     "name": "애느타리굴소스볶음",
+     "kind": "side",
+     "rule": "^(애느타리굴소스볶음)$"
+    },
+    {
+     "id": "egeuinhel",
+     "name": "에그인헬",
+     "kind": "side",
+     "rule": "^(에그인헬)$"
+    },
+    {
+     "id": "gonyakmyeonsaelreodeu",
+     "name": "곤약면샐러드",
+     "kind": "side",
+     "rule": "^(곤약면샐러드|곤약샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1555,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "gapojingeogonyakjorim",
+     "name": "갑오징어곤약조림",
+     "kind": "side",
+     "rule": "^(갑오징어곤약조림)$"
+    },
+    {
+     "id": "mukmali",
+     "name": "묵말이",
+     "kind": "soup",
+     "rule": "^(묵말이)$"
+    },
+    {
+     "id": "minialkacheu",
+     "name": "미니알카츠",
+     "kind": "side",
+     "rule": "^(미니알카츠)$"
+    },
+    {
+     "id": "meksikosiktako",
+     "name": "멕시코식타코",
+     "kind": "side",
+     "rule": "^(멕시코식타코)$"
+    }
+   ]
+  },
+  {
+   "n": 1556,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "gamjaongsimitwigim",
+     "name": "감자옹심이튀김",
+     "kind": "side",
+     "rule": "^(감자옹심이튀김)$"
+    },
+    {
+     "id": "chamnamulojingeojeon",
+     "name": "참나물오징어전",
+     "kind": "side",
+     "rule": "^(참나물오징어전)$"
+    },
+    {
+     "id": "haembeurokolribokeum",
+     "name": "햄브로콜리볶음",
+     "kind": "side",
+     "rule": "^(햄브로콜리볶음)$"
+    },
+    {
+     "id": "ojingeoganjangjorim",
+     "name": "오징어간장조림",
+     "kind": "side",
+     "rule": "^(오징어간장조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1557,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "hunjejoksalgwailnaengchae",
+     "name": "훈제족살과일냉채",
+     "kind": "side",
+     "rule": "^(훈제족살과일냉채)$"
+    },
+    {
+     "id": "tteokgalbigangjeong",
+     "name": "떡갈비강정",
+     "kind": "side",
+     "rule": "^(떡갈비강정)$"
+    },
+    {
+     "id": "danhobakkkuljorim",
+     "name": "단호박꿀조림",
+     "kind": "side",
+     "rule": "^(단호박꿀조림)$"
+    },
+    {
+     "id": "geomeunkkaedubugimchibokeum",
+     "name": "검은깨두부김치볶음",
+     "kind": "side",
+     "rule": "^(검은깨두부김치볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1558,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "kongnamulpachaesaengchae",
+     "name": "콩나물파채생채",
+     "kind": "side",
+     "rule": "^(콩나물파채생채)$"
+    },
+    {
+     "id": "seuwitgogumaseutik",
+     "name": "스윗고구마스틱",
+     "kind": "snack",
+     "rule": "^(스윗고구마스틱)$"
+    },
+    {
+     "id": "hwangchijeubeoteoba",
+     "name": "황치즈버터바",
+     "kind": "snack",
+     "rule": "^(황치즈버터바)$"
+    },
+    {
+     "id": "nungaeseungmadoenjangmuchim",
+     "name": "눈개승마된장무침",
+     "kind": "side",
+     "rule": "^(눈개승마된장무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1559,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "keuraemidalgyaljuk",
+     "name": "크래미달걀죽",
+     "kind": "soup",
+     "rule": "^(크래미달걀죽)$"
+    },
+    {
+     "id": "dwaejihunjeyachaegui",
+     "name": "돼지훈제야채구이",
+     "kind": "side",
+     "rule": "^(돼지훈제야채구이)$"
+    },
+    {
+     "id": "jinmichaetwigim",
+     "name": "진미채튀김",
+     "kind": "side",
+     "rule": "^(진미채튀김)$"
+    },
+    {
+     "id": "maneuljjongsaeujorim",
+     "name": "마늘쫑새우조림",
+     "kind": "side",
+     "rule": "^(마늘쫑새우조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1560,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "kkodeulmuchaejangajji",
+     "name": "꼬들무채장아찌",
+     "kind": "side",
+     "rule": "^(꼬들무채장아찌|꼬들무채짱아치|무채짱아치)$"
+    },
+    {
+     "id": "monteuriolchikin",
+     "name": "몬트리올치킨",
+     "kind": "side",
+     "rule": "^(몬트리올치킨)$"
+    },
+    {
+     "id": "galriksoseuchikin",
+     "name": "갈릭소스치킨",
+     "kind": "side",
+     "rule": "^(갈릭소스치킨)$"
+    },
+    {
+     "id": "dwaejigogibeoseotbokeum",
+     "name": "돼지고기버섯볶음",
+     "kind": "side",
+     "rule": "^(돼지고기버섯볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1561,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "saelreodeuyeondubu",
+     "name": "샐러드연두부",
+     "kind": "side",
+     "rule": "^(샐러드연두부)$"
+    },
+    {
+     "id": "amondeukonpuroseuteu",
+     "name": "아몬드콘푸로스트",
+     "kind": "snack",
+     "rule": "^(아몬드콘푸로스트)$"
+    },
+    {
+     "id": "matsalyachaebokeum",
+     "name": "맛살야채볶음",
+     "kind": "side",
+     "rule": "^(맛살야채볶음)$"
+    },
+    {
+     "id": "saealmandugimchiguk",
+     "name": "새알만두김치국",
+     "kind": "soup",
+     "rule": "^(새알만두김치국)$"
+    }
+   ]
+  },
+  {
+   "n": 1562,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "ojingeogaraage",
+     "name": "오징어가라아게",
+     "kind": "side",
+     "rule": "^(?:친환경|수제)?(오징어가라아게|오징어다리짱가라아게)$"
+    },
+    {
+     "id": "yeongeun-tangsu",
+     "name": "수제연근탕수",
+     "kind": "side",
+     "rule": "^(수제연근탕수|연근탕수)$"
+    },
+    {
+     "id": "sigeumchi-yeongeun",
+     "name": "시금치연근무침",
+     "kind": "side",
+     "rule": "^시금치연근무침$"
+    },
+    {
+     "id": "yeongeun-chip-salad",
+     "name": "연근칩흑임자샐러드",
+     "kind": "side",
+     "rule": "^(연근칩흑임자샐러드|연근칩샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1563,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "danhobaknyokki",
+     "name": "단호박뇨끼",
+     "kind": "side",
+     "rule": "^(단호박뇨끼)$"
+    },
+    {
+     "id": "yeongeungonyakjorim",
+     "name": "연근곤약조림",
+     "kind": "side",
+     "rule": "^연근곤약조림$"
+    },
+    {
+     "id": "yeongeunpikeul",
+     "name": "연근피클",
+     "kind": "side",
+     "rule": "^연근피클$"
+    },
+    {
+     "id": "nurungjiguk",
+     "name": "누룽지국",
+     "kind": "soup",
+     "rule": "^누룽지국$"
+    }
+   ]
+  },
+  {
+   "n": 1564,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "baehanjjok",
+     "name": "배한쪽",
+     "kind": "snack",
+     "rule": "^(배한쪽|배한조각)$"
+    },
+    {
+     "id": "amondeubaengeopojorim",
+     "name": "아몬드뱅어포조림",
+     "kind": "side",
+     "rule": "^(아몬드뱅어포조림|뱅어포조림)$"
+    },
+    {
+     "id": "nunkkotchijeugamjajeon",
+     "name": "눈꽃치즈감자전",
+     "kind": "side",
+     "rule": "^(눈꽃치즈감자전)$"
+    },
+    {
+     "id": "yogeoteubol",
+     "name": "요거트볼",
+     "kind": "snack",
+     "rule": "^(요거트볼|요거볼)$"
+    }
+   ]
+  },
+  {
+   "n": 1565,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "beibikeuraepkkanpungtwigim",
+     "name": "베이비크랩깐풍튀김",
+     "kind": "side",
+     "rule": "^(베이비크랩깐풍튀김)$"
+    },
+    {
+     "id": "seutebiabangto",
+     "name": "스테비아방토",
+     "kind": "snack",
+     "rule": "^(스테비아방토|스테비아대추방울토마토)$"
+    },
+    {
+     "id": "donyukjajangchaesobokeum",
+     "name": "돈육자장채소볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돈육자장채소볶음|춘장제육볶음)$"
+    },
+    {
+     "id": "dakgogichaesobokeum",
+     "name": "닭고기채소볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기채소볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1566,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "donyukbunmojajorim",
+     "name": "돈육분모자조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돈육분모자조림|돼지고기분모자조림)$"
+    },
+    {
+     "id": "sunsaljameikadakjorim",
+     "name": "순살자메이카닭조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:순살자메이카닭조림|자메이카닭조림)$"
+    },
+    {
+     "id": "maeundakjorim",
+     "name": "매운닭조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매운닭조림)$"
+    },
+    {
+     "id": "dakeokkaesaljorim",
+     "name": "닭어깨살조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭어깨살조림|닭어깨살간장조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1567,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "kkareubodakbokeum",
+     "name": "까르보닭볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:까르보닭볶음|까르보나라닭볶음)$"
+    },
+    {
+     "id": "dakgogikeoribokeum",
+     "name": "닭고기커리볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기커리볶음)$"
+    },
+    {
+     "id": "maekomgaraetteokyeotjorim",
+     "name": "매콤가래떡엿조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤가래떡엿조림|가래떡엿조림)$"
+    },
+    {
+     "id": "sotteokjorim",
+     "name": "소떡조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소떡조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1568,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "sotteoksotteokyachaebokeum",
+     "name": "소떡소떡야채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소떡소떡야채볶음|소떡야채볶음)$"
+    },
+    {
+     "id": "mukeunjidoenjangmuchim",
+     "name": "묵은지된장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:묵은지된장무침|씻은묵은지된장무침)$"
+    },
+    {
+     "id": "mukmalraengimuchim",
+     "name": "묵말랭이무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:묵말랭이무침)$"
+    },
+    {
+     "id": "ppuringkeulgamjagui",
+     "name": "뿌링클감자구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:뿌링클감자구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1569,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "algamjaobeungui",
+     "name": "알감자오븐구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:알감자오븐구이)$"
+    },
+    {
+     "id": "dakkkeopjiltwigim",
+     "name": "닭껍질튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭껍질튀김|바삭닭껍질튀김)$"
+    },
+    {
+     "id": "raundeuhaemjeon",
+     "name": "라운드햄전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:라운드햄전)$"
+    },
+    {
+     "id": "heukdwaejipokchapdeopbap",
+     "name": "흑돼지폭찹덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:흑돼지폭찹덮밥|폭찹덮밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1570,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "maekomdonyuksoborodeopbap",
+     "name": "매콤돈육소보로덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤돈육소보로덮밥|돈육소보로덮밥)$"
+    },
+    {
+     "id": "oichamkkaesaelreodeu",
+     "name": "오이참깨샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오이참깨샐러드|오이참깨소스샐러드)$"
+    },
+    {
+     "id": "oiholgeureinsaelreodeu",
+     "name": "오이홀그레인샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오이홀그레인샐러드|오이머스터드샐러드)$"
+    },
+    {
+     "id": "chikeorichamkkaesoseumuchim",
+     "name": "치커리참깨소스무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치커리참깨소스무침|치커리참깨무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1571,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "chikeoridangammuchim",
+     "name": "치커리단감무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치커리단감무침|단감치커리무침)$"
+    },
+    {
+     "id": "chikeorihanrabongcheongmuchim",
+     "name": "치커리한라봉청무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치커리한라봉청무침|한라봉치커리무침)$"
+    },
+    {
+     "id": "gimgaruyachaebap",
+     "name": "김가루야채밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:김가루야채밥|김가루채소밥)$"
+    },
+    {
+     "id": "eolkeundwaejigogijjigae",
+     "name": "얼큰돼지고기찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:얼큰돼지고기찌개|얼큰돼지찌개|돈육야채찌개)$"
+    }
+   ]
+  },
+  {
+   "n": 1572,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "oitangtangimuchim",
+     "name": "오이탕탕이무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오이탕탕이무침|탕탕이오이무침)$"
+    },
+    {
+     "id": "oiseutikchomuchim",
+     "name": "오이스틱초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오이스틱초무침)$"
+    },
+    {
+     "id": "chokochipteuwiseuteuppang",
+     "name": "초코칩트위스트빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:초코칩트위스트빵|초코트위스트빵)$"
+    },
+    {
+     "id": "chokochalppang",
+     "name": "초코찰빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:초코찰빵|초코찹쌀빵)$"
+    }
+   ]
+  },
+  {
+   "n": 1573,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "mucheongdoenjangmuchim",
+     "name": "무청된장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:무청된장무침)$"
+    },
+    {
+     "id": "mujjanjimuchim",
+     "name": "무짠지무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:무짠지무침|짠지무침)$"
+    },
+    {
+     "id": "saeugaseuobeungui",
+     "name": "새우가스오븐구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새우가스오븐구이)$"
+    },
+    {
+     "id": "wangsaeusogeumgui",
+     "name": "왕새우소금구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:왕새우소금구이|왕새우구이|새우소금구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1574,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "sacheongwanjasaeugui",
+     "name": "사천관자새우구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사천관자새우구이|관자새우구이)$"
+    },
+    {
+     "id": "makeunikeorichikindeopbap",
+     "name": "마크니커리치킨덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:마크니커리치킨덮밥)$"
+    },
+    {
+     "id": "dakgogideriyakkideopbap",
+     "name": "닭고기데리야끼덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기데리야끼덮밥)$"
+    },
+    {
+     "id": "daksalmayodeopbap",
+     "name": "닭살마요덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭살마요덮밥|치킨마요치밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1575,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "konripbeoteogui",
+     "name": "콘립버터구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콘립버터구이|버터콘립구이)$"
+    },
+    {
+     "id": "ppuringkeuloksusugui",
+     "name": "뿌링클옥수수구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:뿌링클옥수수구이|치즈시즈닝옥수수구이)$"
+    },
+    {
+     "id": "yeolmudeulgireummuchim",
+     "name": "열무들기름무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:열무들기름무침)$"
+    },
+    {
+     "id": "yeolmuchamkkaemuchim",
+     "name": "열무참깨무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:열무참깨무침|열무참깨소스무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1576,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "mojjachedagamjabol",
+     "name": "모짜체다감자볼",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:모짜체다감자볼)$"
+    },
+    {
+     "id": "jjondeukgamjabol",
+     "name": "쫀득감자볼",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쫀득감자볼|허니버터쫀득감자볼|허니버터감자볼)$"
+    },
+    {
+     "id": "oriyachaemalissam",
+     "name": "오리야채말이쌈",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리야채말이쌈|오리채소말이쌈)$"
+    },
+    {
+     "id": "saengchokoseunouchapssaltteok",
+     "name": "생초코스노우찹쌀떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:생초코스노우찹쌀떡)$"
+    }
+   ]
+  },
+  {
+   "n": 1577,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-101.txt",
+   "pieces": [
+    {
+     "id": "surichwichokotteok",
+     "name": "수리취초코떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:수리취초코떡)$"
+    },
+    {
+     "id": "urissaldubaijjondeukchokotteok",
+     "name": "우리쌀두바이쫀득초코떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:우리쌀두바이쫀득초코떡)$"
+    },
+    {
+     "id": "chueokuiyangbaechumuchim",
+     "name": "추억의양배추무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:추억의양배추무침|양배추케요무침)$"
+    },
+    {
+     "id": "yangbaechuilmimuchim",
+     "name": "양배추일미무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양배추일미무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1578,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "saekomyangbaechusamsaekmuchim",
+     "name": "새콤양배추삼색무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새콤양배추삼색무침|양배추삼색무침)$"
+    },
+    {
+     "id": "holgeureindaksalsaelreodeu",
+     "name": "홀그레인닭살샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:홀그레인닭살샐러드|닭살홀그레인샐러드)$"
+    },
+    {
+     "id": "dakgoginaengsaelreodeu",
+     "name": "닭고기냉샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기냉샐러드)$"
+    },
+    {
+     "id": "sujeppanegyeranppang",
+     "name": "수제빠네계란빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:수제빠네계란빵|빠네계란빵)$"
+    }
+   ]
+  },
+  {
+   "n": 1579,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "soborogyeranppang",
+     "name": "소보로계란빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소보로계란빵|수제소보로계란빵)$"
+    },
+    {
+     "id": "jjondeukbeoteotteokgui",
+     "name": "쫀득버터떡구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쫀득버터떡구이|버터떡구이)$"
+    },
+    {
+     "id": "babekyugalbitteokgui",
+     "name": "바베큐갈비떡구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:바베큐갈비떡구이|갈비맛떡구이)$"
+    },
+    {
+     "id": "oibangultomatosaelreodeu",
+     "name": "오이방울토마토샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오이방울토마토샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1580,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "tomatooichamoesaelreodeu",
+     "name": "토마토오이참외샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:토마토오이참외샐러드)$"
+    },
+    {
+     "id": "maekommechuritteokjorim",
+     "name": "매콤메추리떡조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤메추리떡조림)$"
+    },
+    {
+     "id": "modeumhaemchaesobokeum",
+     "name": "모듬햄채소볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:모듬햄채소볶음|모둠햄야채볶음)$"
+    },
+    {
+     "id": "memilyachaemuchim",
+     "name": "메밀야채무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:메밀야채무침|메밀국수채소무침|메밀국수무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1581,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "jjondeukhandondeungsimtwigim",
+     "name": "쫀득한돈등심튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쫀득한돈등심튀김|돼지등심튀김)$"
+    },
+    {
+     "id": "seutikdonkkaseutwigim",
+     "name": "스틱돈까스튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:스틱돈까스튀김)$"
+    },
+    {
+     "id": "moninggochudoenjangmuchim",
+     "name": "모닝고추된장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:모닝고추된장무침|모닝고추쌈장무침)$"
+    },
+    {
+     "id": "sangochumuchim",
+     "name": "산고추무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:산고추무침|삭힌고추무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1582,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "mugogitguk",
+     "name": "무고깃국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:무고깃국|무고기국)$"
+    },
+    {
+     "id": "eolkeunsomeorimuuguk",
+     "name": "얼큰소머리무우국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:얼큰소머리무우국)$"
+    },
+    {
+     "id": "sagwageuraenolrapineotsaelreodeu",
+     "name": "사과그래놀라피넛샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사과그래놀라피넛샐러드|사과그래놀라샐러드)$"
+    },
+    {
+     "id": "sagwagamsaelreodeu",
+     "name": "사과감샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사과감샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1583,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "sujedonyukseuteikeu",
+     "name": "수제돈육스테이크",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:수제돈육스테이크)$"
+    },
+    {
+     "id": "kkaesogeumgimchimuchim",
+     "name": "깨소금김치무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:깨소금김치무침|김치깨소금무침)$"
+    },
+    {
+     "id": "jikhwamaneuljoksalgui",
+     "name": "직화마늘족살구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:직화마늘족살구이|마늘족살구이)$"
+    },
+    {
+     "id": "yonggalichikinbol",
+     "name": "용갈이치킨볼",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:용갈이치킨볼)$"
+    }
+   ]
+  },
+  {
+   "n": 1584,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "jajanggeondububokeum",
+     "name": "자장건두부볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:자장건두부볶음|건두부자장볶음)$"
+    },
+    {
+     "id": "dubudubanjangbokeum",
+     "name": "두부두반장볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:두부두반장볶음|두반장두부볶음)$"
+    },
+    {
+     "id": "chijeutteokyeonyu",
+     "name": "치즈떡&연유",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈떡&?연유|구워먹는치즈떡)$"
+    },
+    {
+     "id": "geurikyogeoteusaelreodeu",
+     "name": "그릭요거트샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:그릭요거트샐러드|요거트가든샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1585,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "daegesilpaguk",
+     "name": "대게실파국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:대게실파국|게맛살실파국)$"
+    },
+    {
+     "id": "gasseuojjokpajangguk",
+     "name": "가쓰오쪽파장국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:가쓰오쪽파장국|쪽파가쓰오장국)$"
+    },
+    {
+     "id": "konkeureoseuteuchikin",
+     "name": "콘크러스트치킨",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콘크러스트치킨|콘치킨)$"
+    },
+    {
+     "id": "chilrisaeubol",
+     "name": "칠리새우볼",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:칠리새우볼|새우볼칠리강정)$"
+    }
+   ]
+  },
+  {
+   "n": 1586,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "keuriseupitongsaeubol",
+     "name": "크리스피통새우볼",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:크리스피통새우볼|통통새우볼|콰사삭새우볼)$"
+    },
+    {
+     "id": "daehachijeubeoteogui",
+     "name": "대하치즈버터구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:대하치즈버터구이)$"
+    },
+    {
+     "id": "maekaenchijeugui",
+     "name": "맥앤치즈구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:맥앤치즈구이)$"
+    },
+    {
+     "id": "jjamppongudongguk",
+     "name": "짬뽕우동국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:짬뽕우동국|우동짬뽕국)$"
+    }
+   ]
+  },
+  {
+   "n": 1587,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "chijeupoteitoseuteikeu",
+     "name": "치즈포테이토스테이크",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈포테이토스테이크|포테이토치즈스테이크)$"
+    },
+    {
+     "id": "chedanunkkotchijeuseuteikeu",
+     "name": "체다눈꽃치즈스테이크",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:체다눈꽃치즈스테이크|눈꽃치즈스테이크)$"
+    },
+    {
+     "id": "hwangchijeujjondeukppang",
+     "name": "황치즈쫀득빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:황치즈쫀득빵|황치즈쫀뜩빵|치즈찰빵)$"
+    },
+    {
+     "id": "dakbamjjim",
+     "name": "닭밤찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭밤찜)$"
+    }
+   ]
+  },
+  {
+   "n": 1588,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "makeunhaemulguk",
+     "name": "맑은해물국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:맑은해물국|해물채소국)$"
+    },
+    {
+     "id": "jjokpanamulmuchim",
+     "name": "쪽파나물무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쪽파나물무침|쪽파들기름무침)$"
+    },
+    {
+     "id": "janpachomuchim",
+     "name": "잔파초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:잔파초무침|쪽파초무침|쪽파초고추장무침)$"
+    },
+    {
+     "id": "aeneutarigyeojamuchim",
+     "name": "애느타리겨자무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:애느타리겨자무침|애느타리연겨자소스무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1589,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "hanujangjorimbeoteobap",
+     "name": "한우장조림버터밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:한우장조림버터밥|쇠고기버터장조림밥)$"
+    },
+    {
+     "id": "sogogisotbap",
+     "name": "소고기솥밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기솥밥|쇠고기솥밥)$"
+    },
+    {
+     "id": "daepaesamgyeopderichaesobokeum",
+     "name": "대패삼겹데리채소볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:대패삼겹데리채소볶음|대패삼겹채소볶음)$"
+    },
+    {
+     "id": "samgyeopsalganjangbokeum",
+     "name": "삼겹살간장볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:삼겹살간장볶음|삼겹간장볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1590,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "heukimjakkaejuk",
+     "name": "흑임자깨죽",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:흑임자깨죽|영양흑임자깨죽)$"
+    },
+    {
+     "id": "jokbaldangmyeonbokeum",
+     "name": "족발당면볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:족발당면볶음|납작당면족발볶음)$"
+    },
+    {
+     "id": "maekomdangmyeonbokeum",
+     "name": "매콤당면볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤당면볶음|당면매콤볶음)$"
+    },
+    {
+     "id": "bajiltomatorikotasaelreodeu",
+     "name": "바질토마토리코타샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:바질토마토리코타샐러드|리코타토마토샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1591,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "tomatocheongpodosaelreodeu",
+     "name": "토마토청포도샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:토마토청포도샐러드|청포도토마토샐러드)$"
+    },
+    {
+     "id": "ilmisagwamuchim",
+     "name": "일미사과무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:일미사과무침)$"
+    },
+    {
+     "id": "sagwadangammayomuchim",
+     "name": "사과단감마요무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사과단감마요무침|단감사과마요무침)$"
+    },
+    {
+     "id": "seupaemhaemderiyakkideopbap",
+     "name": "스팸햄데리야끼덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:스팸햄데리야끼덮밥|스팸덮밥|큐브스팸덮밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1592,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "chijeuseunouchikin",
+     "name": "치즈스노우치킨",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈스노우치킨|치즈가루치킨)$"
+    },
+    {
+     "id": "chamchimakaronisaelreodeu",
+     "name": "참치마카로니샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:참치마카로니샐러드|마카로니참치샐러드)$"
+    },
+    {
+     "id": "chamchiyachaesaelreodeu",
+     "name": "참치야채샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:참치야채샐러드|참치양상추샐러드)$"
+    },
+    {
+     "id": "saeubolchilrisoseubokeum",
+     "name": "새우볼칠리소스볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새우볼칠리소스볶음|새우볼칠리볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1593,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "saeuchaesobokeum",
+     "name": "새우채소볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새우채소볶음|새우야채볶음)$"
+    },
+    {
+     "id": "gogisoseudubujorim",
+     "name": "고기소스두부조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고기소스두부조림)$"
+    },
+    {
+     "id": "maekomsundubujorim",
+     "name": "매콤순두부조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤순두부조림|양념순두부조림)$"
+    },
+    {
+     "id": "maeunkkojieomukgui",
+     "name": "매운꼬지어묵구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매운꼬지어묵구이|어묵꼬치구이|매운어묵꼬치구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1594,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "seupaemhaemgamjajorim",
+     "name": "스팸햄감자조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:스팸햄감자조림|알감자스팸조림|감자햄매운조림)$"
+    },
+    {
+     "id": "dalgyalhaemobeungui",
+     "name": "달걀햄오븐구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:달걀햄오븐구이|구프랑햄달걀구이)$"
+    },
+    {
+     "id": "chokoteuwiseuteupai",
+     "name": "초코트위스트파이",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:초코트위스트파이|초코칩트위스트스틱파이)$"
+    },
+    {
+     "id": "chokokeureonchikoreunepai",
+     "name": "초코크런치코르네파이",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:초코크런치코르네파이|초코코르네파이)$"
+    }
+   ]
+  },
+  {
+   "n": 1595,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "danmujisaengchae",
+     "name": "단무지생채",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:단무지생채)$"
+    },
+    {
+     "id": "ansimdonkkaseusaelreodeu",
+     "name": "안심돈까스샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:안심돈까스샐러드|스틱돈까스샐러드)$"
+    },
+    {
+     "id": "budaemarabokeum",
+     "name": "부대마라볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:부대마라볶음|마라분모자볶음)$"
+    },
+    {
+     "id": "marasanggwobokeum",
+     "name": "마라상궈볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:마라상궈볶음|마라샹궈볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1596,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "makeundubujangguk",
+     "name": "맑은두부장국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:맑은두부장국|두부젓국)$"
+    },
+    {
+     "id": "okkonogyeranjeon",
+     "name": "오꼬노계란전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오꼬노계란전|오꼬노미계란전)$"
+    },
+    {
+     "id": "hateugyeranjeon",
+     "name": "하트계란전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:하트계란전|하트달걀전)$"
+    },
+    {
+     "id": "oriseuteikeuguunchaeso",
+     "name": "오리스테이크&구운채소",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리스테이크&?구운채소|오리스테이크구운채소)$"
+    }
+   ]
+  },
+  {
+   "n": 1597,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "daepaesamgyeopdeopbap",
+     "name": "대패삼겹덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:대패삼겹덮밥|삼겹두루치기덮밥)$"
+    },
+    {
+     "id": "samgyeopkyubeuseuteikeudeopbap",
+     "name": "삼겹큐브스테이크덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:삼겹큐브스테이크덮밥|삼겹스테이크덮밥)$"
+    },
+    {
+     "id": "sacheonsikhaemulbokeum",
+     "name": "사천식해물볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사천식해물볶음|어향해물볶음)$"
+    },
+    {
+     "id": "haemulmodumyachaebokeum",
+     "name": "해물모둠야채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:해물모둠야채볶음|해물모듬볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1598,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "gyeongwaryusaelreodeu",
+     "name": "견과류샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:견과류샐러드|견과그린샐러드)$"
+    },
+    {
+     "id": "maeunbeoseotguk",
+     "name": "매운버섯국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매운버섯국|모듬버섯매운국)$"
+    },
+    {
+     "id": "modeumhaemgui",
+     "name": "모듬햄구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:모듬햄구이|햄모둠구이)$"
+    },
+    {
+     "id": "kkansyosaeujorim",
+     "name": "깐쇼새우조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:깐쇼새우조림|깐쇼새우소스조림|깐쇼새우칠리조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1599,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "galbimattteokssammali",
+     "name": "갈비맛떡쌈말이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:갈비맛떡쌈말이|수제떡말이)$"
+    },
+    {
+     "id": "tteoktwigim",
+     "name": "떡튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:떡튀김|소떡튀김)$"
+    },
+    {
+     "id": "oisongsongigimchi",
+     "name": "오이송송이김치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오이송송이김치|오이깍둑김치)$"
+    },
+    {
+     "id": "aeneutaribeoseotdeulkkaebokeum",
+     "name": "애느타리버섯들깨볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:애느타리버섯들깨볶음|들깨애느타리볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1600,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "pasongsongsikppanggui",
+     "name": "파송송식빵구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:파송송식빵구이|파식빵구이)$"
+    },
+    {
+     "id": "jipaiobeungui",
+     "name": "지파이오븐구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:지파이오븐구이)$"
+    },
+    {
+     "id": "miniyeondubujjim",
+     "name": "미니연두부찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:미니연두부찜|꼬마연두부찜)$"
+    },
+    {
+     "id": "maekomyeondubujjim",
+     "name": "매콤연두부찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤연두부찜|오븐연두부양념찜)$"
+    }
+   ]
+  },
+  {
+   "n": 1601,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-102.txt",
+   "pieces": [
+    {
+     "id": "yogeoteumilkeupuding",
+     "name": "요거트밀크푸딩",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:요거트밀크푸딩)$"
+    },
+    {
+     "id": "hureucheuyogeoteupuding",
+     "name": "후르츠요거트푸딩",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:후르츠요거트푸딩|요거트후르츠푸딩)$"
+    },
+    {
+     "id": "eomukchaemuchim",
+     "name": "어묵채무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:어묵채무침|매콤어묵무침)$"
+    },
+    {
+     "id": "ganjangojingeopojorim",
+     "name": "간장오징어포조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:간장오징어포조림|오징어포간장조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1602,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "mulojingeojorim",
+     "name": "물오징어조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:물오징어조림|오징어매운조림)$"
+    },
+    {
+     "id": "oimujangajji",
+     "name": "오이무장아찌",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오이무장아찌|간장오이무장아찌)$"
+    },
+    {
+     "id": "galbimatyachaetteokssam",
+     "name": "갈비맛야채떡쌈",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:갈비맛야채떡쌈|떡쌈|갈비맛둥지떡쌈)$"
+    },
+    {
+     "id": "bangultomatobajilgui",
+     "name": "방울토마토바질구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:방울토마토바질구이|방울토마토구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1603,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "wansuktomatogui",
+     "name": "완숙토마토구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:완숙토마토구이|토마토구이)$"
+    },
+    {
+     "id": "myeongrantotbap",
+     "name": "명란톳밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:명란톳밥|건톳밥)$"
+    },
+    {
+     "id": "yangpawasabimuchim",
+     "name": "양파와사비무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양파와사비무침|양파와사비간장무침)$"
+    },
+    {
+     "id": "yangpacheongyangchoganjangmuchim",
+     "name": "양파청양초간장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양파청양초간장무침|양파간장무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1604,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "surichwichapssalkeurimtteok",
+     "name": "수리취찹쌀크림떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:수리취찹쌀크림떡|우리찹쌀크림떡)$"
+    },
+    {
+     "id": "tiramisyukeurimtteok",
+     "name": "티라미슈크림떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:티라미슈크림떡)$"
+    },
+    {
+     "id": "gamjayangnyeomjangbap",
+     "name": "감자양념장밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:감자양념장밥|부지갱이감자나물밥)$"
+    },
+    {
+     "id": "chilrisosejitteokbokeum",
+     "name": "칠리소세지떡볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:칠리소세지떡볶음|매콤달콤소시지떡볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1605,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "gochujangdaepaeoribokeum",
+     "name": "고추장대패오리볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고추장대패오리볶음|고추장소스오리볶음)$"
+    },
+    {
+     "id": "moksalkyubeubabekyujorim",
+     "name": "목살큐브바베큐조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:목살큐브바베큐조림|목살바베큐조림)$"
+    },
+    {
+     "id": "kiwisoseusaelreodeu",
+     "name": "키위소스샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:키위소스샐러드)$"
+    },
+    {
+     "id": "sukjugogimuchim",
+     "name": "숙주고기무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:숙주고기무침|숙주나물고기무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1606,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "sukjunamulsamsaekmuchim",
+     "name": "숙주나물삼색무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:숙주나물삼색무침)$"
+    },
+    {
+     "id": "hanuyangjitang",
+     "name": "한우양지탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:한우양지탕|쇠고기양지탕)$"
+    },
+    {
+     "id": "soegogicheongpotang",
+     "name": "쇠고기청포탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쇠고기청포탕|소고기청포탕)$"
+    },
+    {
+     "id": "kijogaegwanjabeoteogui",
+     "name": "키조개관자버터구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:키조개관자버터구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1607,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "kaempingjogaegui",
+     "name": "캠핑조개구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:캠핑조개구이|조개구이)$"
+    },
+    {
+     "id": "musukchaenamul",
+     "name": "무숙채나물",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:무숙채나물|무채나물)$"
+    },
+    {
+     "id": "seokryujuseu",
+     "name": "석류주스",
+     "kind": "drink",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:석류주스|석류쥬스)$"
+    },
+    {
+     "id": "eolgalichomuchim",
+     "name": "얼갈이초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:얼갈이초무침|얼갈이양념무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1608,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "eolgalissamjangmuchim",
+     "name": "얼갈이쌈장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:얼갈이쌈장무침)$"
+    },
+    {
+     "id": "dongtaepotwigim",
+     "name": "동태포튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:동태포튀김|명태살채튀김)$"
+    },
+    {
+     "id": "myeongtaekkeopjiltwigim",
+     "name": "명태껍질튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:명태껍질튀김|명태피튀김)$"
+    },
+    {
+     "id": "geurilchikintteokjorim",
+     "name": "그릴치킨떡조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:그릴치킨떡조림|닭고기데리야끼떡조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1609,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "dubukecheopgangjeong",
+     "name": "두부케첩강정",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:두부케첩강정|두부오븐강정)$"
+    },
+    {
+     "id": "dubuheonigangjeong",
+     "name": "두부허니강정",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:두부허니강정|두부꿀강정)$"
+    },
+    {
+     "id": "gogumamongdolppang",
+     "name": "고구마몽돌빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고구마몽돌빵|고구마공룡알빵)$"
+    },
+    {
+     "id": "meksikankeureonchisaeutako",
+     "name": "멕시칸크런치새우타코",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:멕시칸크런치새우타코|크런치새우타코|통살새우또띠아타코)$"
+    }
+   ]
+  },
+  {
+   "n": 1610,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "tonggochutwigim",
+     "name": "통고추튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:통고추튀김|모닝고추튀김|매콤고추튀김)$"
+    },
+    {
+     "id": "bokeumgimchitopingbap",
+     "name": "볶음김치토핑밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:볶음김치토핑밥|김치소보로밥|소보로김치밥)$"
+    },
+    {
+     "id": "yeongeunmayomuchim",
+     "name": "연근마요무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:연근마요무침|연근참깨마요무침)$"
+    },
+    {
+     "id": "sogogibassakmaekomgui",
+     "name": "소고기바싹매콤구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기바싹매콤구이|소고기매콤구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1611,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "sogogideungsimsogeumgui",
+     "name": "소고기등심소금구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기등심소금구이|소고기소금구이)$"
+    },
+    {
+     "id": "sogogichapssalgui",
+     "name": "소고기찹쌀구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기찹쌀구이|쇠고기찹쌀구이)$"
+    },
+    {
+     "id": "eomuktteokbokeum",
+     "name": "어묵떡볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:어묵떡볶음|구멍어묵떡볶음)$"
+    },
+    {
+     "id": "joraengitteokeomukyachaebokeum",
+     "name": "조랭이떡어묵야채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:조랭이떡어묵야채볶음|조랭이떡어묵볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1612,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "deulkkaebaknamulbokeum",
+     "name": "들깨박나물볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:들깨박나물볶음|박나물볶음)$"
+    },
+    {
+     "id": "dakgalbicheolpanbokeum",
+     "name": "닭갈비철판볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭갈비철판볶음|닭갈비야채볶음|닭갈비채소볶음)$"
+    },
+    {
+     "id": "bulgogimayodeopbap",
+     "name": "불고기마요덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:불고기마요덮밥|양념불고기마요덮밥)$"
+    },
+    {
+     "id": "sutbulgogisoborodeopbap",
+     "name": "숯불고기소보로덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:숯불고기소보로덮밥|간장불고기소보로덮밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1613,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "asakmupikeul",
+     "name": "아삭무피클",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:아삭무피클|직접담근무피클)$"
+    },
+    {
+     "id": "podomupikeul",
+     "name": "포도무피클",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:포도무피클|적포도무피클)$"
+    },
+    {
+     "id": "halrapinyomupikeul",
+     "name": "할라피뇨무피클",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:할라피뇨무피클|할라피뇨&?피클)$"
+    },
+    {
+     "id": "samsaekpapeurikassamjangmuchim",
+     "name": "삼색파프리카쌈장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:삼색파프리카쌈장무침|아삭파프리카쌈장무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1614,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "kolrabisaengchaemuchim",
+     "name": "콜라비생채무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콜라비생채무침|콜라비무침)$"
+    },
+    {
+     "id": "kolrabinabakmuchim",
+     "name": "콜라비나박무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콜라비나박무침|콜라비초무침)$"
+    },
+    {
+     "id": "saeubolchaesosaelreodeu",
+     "name": "새우볼채소샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새우볼채소샐러드|새우볼야채샐러드)$"
+    },
+    {
+     "id": "yangbaechubuchuchomuchim",
+     "name": "양배추부추초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양배추부추초무침|적채양배추부추무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1615,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "buchuyangbaechuwasabimuchim",
+     "name": "부추양배추와사비무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:부추양배추와사비무침|양배추부추와사비무침)$"
+    },
+    {
+     "id": "hateuyeongeunjeon",
+     "name": "하트연근전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:하트연근전|연근찹쌀전)$"
+    },
+    {
+     "id": "ppyeoeopneundakgalbijjim",
+     "name": "뼈없는닭갈비찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:뼈없는닭갈비찜|양념닭갈비찜|춘천닭갈비찜)$"
+    },
+    {
+     "id": "sosijipumeuntteok",
+     "name": "소시지품은떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소시지품은떡|소시지를품은떡)$"
+    }
+   ]
+  },
+  {
+   "n": 1616,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "sagwayujasaelreodeu",
+     "name": "사과유자샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사과유자샐러드|사과비타민유자샐러드)$"
+    },
+    {
+     "id": "gapojingeobeurokolrimuchim",
+     "name": "갑오징어브로콜리무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:갑오징어브로콜리무침|갑오징어브로컬리무침)$"
+    },
+    {
+     "id": "ojingeochaemayonejeumuchim",
+     "name": "오징어채마요네즈무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오징어채마요네즈무침|오징어채마요무침)$"
+    },
+    {
+     "id": "eolkeunyubumuguk",
+     "name": "얼큰유부무국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:얼큰유부무국)$"
+    }
+   ]
+  },
+  {
+   "n": 1617,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "maekomdubumuguk",
+     "name": "매콤두부무국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤두부무국|얼큰두부무국)$"
+    },
+    {
+     "id": "makeundubumuguk",
+     "name": "맑은두부무국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:맑은두부무국|무채두부국)$"
+    },
+    {
+     "id": "kkansyosaeutangsu",
+     "name": "깐쇼새우탕수",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:깐쇼새우탕수|새우누룽지탕수)$"
+    },
+    {
+     "id": "sirieolsaeutangsu",
+     "name": "시리얼새우탕수",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:시리얼새우탕수)$"
+    }
+   ]
+  },
+  {
+   "n": 1618,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "maneulyangnyeomdwaejigui",
+     "name": "마늘양념돼지구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:마늘양념돼지구이|마늘한돈구이)$"
+    },
+    {
+     "id": "heukimjabeurokolrimuchim",
+     "name": "흑임자브로콜리무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:흑임자브로콜리무침|브로콜리흑임자소스무침)$"
+    },
+    {
+     "id": "dolnamulchojangmuchim",
+     "name": "돌나물초장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돌나물초장무침|돌나물새콤무침)$"
+    },
+    {
+     "id": "geomeunkkaedubutangsu",
+     "name": "검은깨두부탕수",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:검은깨두부탕수|크런치두부탕수)$"
+    }
+   ]
+  },
+  {
+   "n": 1619,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "beurokolrihanchichomuchim",
+     "name": "브로콜리한치초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:브로콜리한치초무침)$"
+    },
+    {
+     "id": "galrikoksusuchijeuppang",
+     "name": "갈릭옥수수치즈빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:갈릭옥수수치즈빵|콘치즈빵)$"
+    },
+    {
+     "id": "konchijeurolppang",
+     "name": "콘치즈롤빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콘치즈롤빵|콘치즈롤)$"
+    },
+    {
+     "id": "yetsosijijeon",
+     "name": "옛소시지전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:옛소시지전|알뜰소시지전)$"
+    }
+   ]
+  },
+  {
+   "n": 1620,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "cheongoichaebokeum",
+     "name": "청오이채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:청오이채볶음|오이나물볶음)$"
+    },
+    {
+     "id": "maekomoibokeum",
+     "name": "매콤오이볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤오이볶음|오이매콤볶음)$"
+    },
+    {
+     "id": "dakgogikebap",
+     "name": "닭고기케밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기케밥|치킨케밥라이스)$"
+    },
+    {
+     "id": "bibimdakbap",
+     "name": "비빔닭밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:비빔닭밥|전주식비빔닭밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1621,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "saengorenjieideu",
+     "name": "생오렌지에이드",
+     "kind": "drink",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:생오렌지에이드|오렌지청에이드)$"
+    },
+    {
+     "id": "pachaechikinchikinmu",
+     "name": "파채치킨&치킨무",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:파채치킨&?치킨무|파채치킨)$"
+    },
+    {
+     "id": "maekomsosijieomukbokeum",
+     "name": "매콤소시지어묵볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤소시지어묵볶음|소시지어묵야채볶음)$"
+    },
+    {
+     "id": "rojesoseudakbokeum",
+     "name": "로제소스닭볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:로제소스닭볶음|로제순살닭볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1622,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "kongdanbaeksutbulgui",
+     "name": "콩단백숯불구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩단백숯불구이|콩단백숯불직화구이)$"
+    },
+    {
+     "id": "konggogiwanjagui",
+     "name": "콩고기완자구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩고기완자구이)$"
+    },
+    {
+     "id": "mechurigamjajorim",
+     "name": "메추리감자조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:메추리감자조림|감자메추리엿장조림)$"
+    },
+    {
+     "id": "danbaechudeulkkaemuchim",
+     "name": "단배추들깨무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:단배추들깨무침|알배추들깨가루무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1623,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "dongalbigimchijorim",
+     "name": "돈갈비김치조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돈갈비김치조림|돈등뼈김치조림)$"
+    },
+    {
+     "id": "dwaejigogigimchijorim",
+     "name": "돼지고기김치조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돼지고기김치조림|김치돈육사태조림)$"
+    },
+    {
+     "id": "silpaneutarichomuchim",
+     "name": "실파느타리초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:실파느타리초무침|느타리쪽파초장무침)$"
+    },
+    {
+     "id": "dakgogidangmyeonjjim",
+     "name": "닭고기당면찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기당면찜|닭당면찜)$"
+    }
+   ]
+  },
+  {
+   "n": 1624,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "haemegeukacheu",
+     "name": "햄에그카츠",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:햄에그카츠|햄에그커틀렛|에그햄카츠)$"
+    },
+    {
+     "id": "paengimatsalgyeranjeon",
+     "name": "팽이맛살계란전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:팽이맛살계란전|맛살팽이계란전)$"
+    },
+    {
+     "id": "bananageurinsaelreodeu",
+     "name": "바나나그린샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:바나나그린샐러드|바나나베리샐러드)$"
+    },
+    {
+     "id": "bananahureikeusaelreodeu",
+     "name": "바나나후레이크샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:바나나후레이크샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1625,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-103.txt",
+   "pieces": [
+    {
+     "id": "chijeutteokbiennabokeum",
+     "name": "치즈떡비엔나볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈떡비엔나볶음|치즈떡소시지볶음)$"
+    },
+    {
+     "id": "keurimchijeurol",
+     "name": "크림치즈롤",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:크림치즈롤|크림치즈오곡롤)$"
+    },
+    {
+     "id": "nakjisukhoechomuchim",
+     "name": "낙지숙회초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:낙지숙회초무침|낙지채소무침)$"
+    },
+    {
+     "id": "eorinipyeondubusaelreodeu",
+     "name": "어린잎연두부샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:어린잎연두부샐러드|연두부참깨샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1626,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "padakgui",
+     "name": "파닭구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:파닭구이|순살파닭구이|숯불파닭구이)$"
+    },
+    {
+     "id": "hateugamjakkaseu",
+     "name": "하트감자까스",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:하트감자까스|감자까스)$"
+    },
+    {
+     "id": "mechurialjajangbokeum",
+     "name": "메추리알자장볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:메추리알자장볶음|메추리알채소볶음)$"
+    },
+    {
+     "id": "dakgogitangsu",
+     "name": "닭고기탕수",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기탕수|닭탕수|수제치킨탕수)$"
+    }
+   ]
+  },
+  {
+   "n": 1627,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "haemkecheopjorim",
+     "name": "햄케첩조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:햄케첩조림|라운드햄조림)$"
+    },
+    {
+     "id": "haemkkwarijorim",
+     "name": "햄꽈리조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:햄꽈리조림|꽈리고추햄조림)$"
+    },
+    {
+     "id": "hanukkwariganjangjorim",
+     "name": "한우꽈리간장조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:한우꽈리간장조림|소고기꽈리조림)$"
+    },
+    {
+     "id": "hanurattattuijorim",
+     "name": "한우라따뚜이조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:한우라따뚜이조림|소고기라따뚜이조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1628,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "golbaengisilgonyakchaesomuchim",
+     "name": "골뱅이실곤약채소무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:골뱅이실곤약채소무침|골뱅이야채실곤약무침)$"
+    },
+    {
+     "id": "mandusagolguk",
+     "name": "만두사골국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:만두사골국|왕만두사골국)$"
+    },
+    {
+     "id": "wangmandujjamppongguk",
+     "name": "왕만두짬뽕국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:왕만두짬뽕국|만두짬뽕국)$"
+    },
+    {
+     "id": "sobulgogisaendeuwichi",
+     "name": "소불고기샌드위치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소불고기샌드위치|포켓불고기샌드위치|치아바타불고기샌드위치)$"
+    }
+   ]
+  },
+  {
+   "n": 1629,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "sukjuwasabinaengchae",
+     "name": "숙주와사비냉채",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:숙주와사비냉채|숙주크랩냉채)$"
+    },
+    {
+     "id": "osaekkkottteoksaelreodeu",
+     "name": "오색꽃떡샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오색꽃떡샐러드|떡샐러드)$"
+    },
+    {
+     "id": "donyukmodeumbeoseotbokeum",
+     "name": "돈육모듬버섯볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돈육모듬버섯볶음|매콤돈육버섯볶음)$"
+    },
+    {
+     "id": "sagwaoibammuchim",
+     "name": "사과오이밤무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사과오이밤무침|사과오이잣무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1630,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "gondeuretotbap",
+     "name": "곤드레톳밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:곤드레톳밥|곤드레나물톳밥)$"
+    },
+    {
+     "id": "kkwarigochusamgyeopsalbokeum",
+     "name": "꽈리고추삼겹살볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:꽈리고추삼겹살볶음|삼겹살꽈리고추볶음)$"
+    },
+    {
+     "id": "galrikgogigimchigui",
+     "name": "갈릭고기김치구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:갈릭고기김치구이|신김치구이)$"
+    },
+    {
+     "id": "yeongeunbeurokolrichamkkaemuchim",
+     "name": "연근브로콜리참깨무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:연근브로콜리참깨무침|연근브로콜리깨소스무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1631,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "sobulgogisotbap",
+     "name": "소불고기솥밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소불고기솥밥|직화불고기솥밥)$"
+    },
+    {
+     "id": "jijunghaesikmuneobokeum",
+     "name": "지중해식문어볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:지중해식문어볶음|방울문어볶음)$"
+    },
+    {
+     "id": "seupaemegeumayobap",
+     "name": "스팸에그마요밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:스팸에그마요밥|햄마요밥)$"
+    },
+    {
+     "id": "mucheongbokeum",
+     "name": "무청볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:무청볶음|무청나물볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1632,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "sujesosijirol",
+     "name": "수제소시지롤",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:수제소시지롤|소시지롤)$"
+    },
+    {
+     "id": "hunjechikingulsoseubokeum",
+     "name": "훈제치킨굴소스볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:훈제치킨굴소스볶음|닭굴소스볶음)$"
+    },
+    {
+     "id": "deulkkaeongsimitang",
+     "name": "들깨옹심이탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:들깨옹심이탕|조랭이들깨탕)$"
+    },
+    {
+     "id": "meowidaedeulkkaetang",
+     "name": "머위대들깨탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:머위대들깨탕|머우대들깨탕)$"
+    }
+   ]
+  },
+  {
+   "n": 1633,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "maesilgochujangjangajji",
+     "name": "매실고추장장아찌",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매실고추장장아찌|매실고추장장아찌무침)$"
+    },
+    {
+     "id": "agwisalyeotjangjorim",
+     "name": "아귀살엿장조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:아귀살엿장조림|아귀엿장조림|아귀살양념조림)$"
+    },
+    {
+     "id": "ppyeogamjaguk",
+     "name": "뼈감자국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:뼈감자국|등뼈감자국)$"
+    },
+    {
+     "id": "keuraemisagwasaelreodeu",
+     "name": "크래미사과샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:크래미사과샐러드|사과맛살샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1634,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "gimkkaesogeummuchim",
+     "name": "김깨소금무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:김깨소금무침|마른김무침)$"
+    },
+    {
+     "id": "dwaejigogigochujangbassakgui",
+     "name": "돼지고기고추장바싹구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돼지고기고추장바싹구이|돈육바싹고추장구이)$"
+    },
+    {
+     "id": "hwangtaechaebeoteogui",
+     "name": "황태채버터구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:황태채버터구이|황태채구이)$"
+    },
+    {
+     "id": "hwangtaegui",
+     "name": "황태구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:황태구이|황태양념구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1635,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "sutbulguidaktteokbokeum",
+     "name": "숯불구이닭떡볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:숯불구이닭떡볶음|불닭떡볶음|데리숯불닭떡볶음)$"
+    },
+    {
+     "id": "chijeugaraetteokgui",
+     "name": "치즈가래떡구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈가래떡구이|가래떡치즈구이)$"
+    },
+    {
+     "id": "dakgaseumsalchaesobokeum",
+     "name": "닭가슴살채소볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭가슴살채소볶음|닭가슴살야채볶음)$"
+    },
+    {
+     "id": "gimjabanmyeolchibap",
+     "name": "김자반멸치밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:김자반멸치밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1636,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "gamjagangjeong",
+     "name": "감자강정",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:감자강정|비건감자강정)$"
+    },
+    {
+     "id": "kkaetipsundeulgireumbokeum",
+     "name": "깻잎순들기름볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:깻잎순들기름볶음|깻잎들기름볶음)$"
+    },
+    {
+     "id": "danbaechukkaesogeummuchim",
+     "name": "단배추깨소금무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:단배추깨소금무침|단배추액젓무침)$"
+    },
+    {
+     "id": "multteokmodeumkkochitang",
+     "name": "물떡모듬꼬치탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:물떡모듬꼬치탕)$"
+    }
+   ]
+  },
+  {
+   "n": 1637,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "manggosagoratte",
+     "name": "망고사고라떼",
+     "kind": "drink",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:망고사고라떼|망고코코팜라떼)$"
+    },
+    {
+     "id": "baekgimchimukchaemuchim",
+     "name": "백김치묵채무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:백김치묵채무침|백김치묵무침)$"
+    },
+    {
+     "id": "moksalguideopbap",
+     "name": "목살구이덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:목살구이덮밥|목살덮밥|큐브목살덮밥)$"
+    },
+    {
+     "id": "eonyangsikbandalbulgogijeon",
+     "name": "언양식반달불고기전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:언양식반달불고기전|납작불고기전)$"
+    }
+   ]
+  },
+  {
+   "n": 1638,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "keurimsujebi",
+     "name": "크림수제비",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:크림수제비|쫄깃크림수제비)$"
+    },
+    {
+     "id": "keurimjjamppongsujebi",
+     "name": "크림짬뽕수제비",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:크림짬뽕수제비|짬뽕크림수제비)$"
+    },
+    {
+     "id": "sujechikintongsalkkochi",
+     "name": "수제치킨통살꼬치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:수제치킨통살꼬치|치킨안심꼬치)$"
+    },
+    {
+     "id": "chikinbolkkochi",
+     "name": "치킨볼꼬치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치킨볼꼬치)$"
+    }
+   ]
+  },
+  {
+   "n": 1639,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "andongjjimdaktteokbokeum",
+     "name": "안동찜닭떡볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:안동찜닭떡볶음|닭알떡볶음)$"
+    },
+    {
+     "id": "geundaechojangmuchim",
+     "name": "근대초장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:근대초장무침|근대초고추장무침)$"
+    },
+    {
+     "id": "mokibeoseotdeulkkaemuchim",
+     "name": "목이버섯들깨무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:목이버섯들깨무침|버섯들깨소스무침)$"
+    },
+    {
+     "id": "ojingeoyangnyeomgui",
+     "name": "오징어양념구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오징어양념구이|데리야끼오징어구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1640,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "gapojingeokkochigui",
+     "name": "갑오징어꼬치구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:갑오징어꼬치구이|오징어꼬치구이)$"
+    },
+    {
+     "id": "jokbalyangnyeomsamgyeopsaljorim",
+     "name": "족발양념삼겹살조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:족발양념삼겹살조림)$"
+    },
+    {
+     "id": "ssamjangsamgyeopjorim",
+     "name": "쌈장삼겹조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쌈장삼겹조림|쌈장삼겹살조림)$"
+    },
+    {
+     "id": "nakjicheolpangui",
+     "name": "낙지철판구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:낙지철판구이|낙지매콤구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1641,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "busandongraepajeon",
+     "name": "부산동래파전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:부산동래파전|동래식파전)$"
+    },
+    {
+     "id": "buldakjokbalmuchim",
+     "name": "불닭족발무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:불닭족발무침|매콤족발무침)$"
+    },
+    {
+     "id": "dakansimgyeojamuchim",
+     "name": "닭안심겨자무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭안심겨자무침)$"
+    },
+    {
+     "id": "deulkkaetorantang",
+     "name": "들깨토란탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:들깨토란탕|토란들깨탕)$"
+    }
+   ]
+  },
+  {
+   "n": 1642,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "sunsaldakgalbijorim",
+     "name": "순살닭갈비조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:순살닭갈비조림|분모자닭갈비조림)$"
+    },
+    {
+     "id": "sutbuldwaejigogikkochi",
+     "name": "숯불돼지고기꼬치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:숯불돼지고기꼬치|돼지고기꼬치)$"
+    },
+    {
+     "id": "yangbaechugulsoseubokeum",
+     "name": "양배추굴소스볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양배추굴소스볶음|굴소스양배추볶음)$"
+    },
+    {
+     "id": "donyukgochujangyachaebokeum",
+     "name": "돈육고추장야채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돈육고추장야채볶음|돈육채소고추장볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1643,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "kongbijiguk",
+     "name": "콩비지국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩비지국|콩비짓국)$"
+    },
+    {
+     "id": "umutkongguk",
+     "name": "우뭇콩국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:우뭇콩국|우뭇가사리콩국)$"
+    },
+    {
+     "id": "onmemilguk",
+     "name": "온메밀국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:온메밀국|온메밀장국)$"
+    },
+    {
+     "id": "beoseottojangjjigae",
+     "name": "버섯토장찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:버섯토장찌개|버섯모듬찌개)$"
+    }
+   ]
+  },
+  {
+   "n": 1644,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "muneochaesochomuchim",
+     "name": "문어채소초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:문어채소초무침|문어야채무침|문어무침)$"
+    },
+    {
+     "id": "yeolmudoenjangsaengchae",
+     "name": "열무된장생채",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:열무된장생채|열무생채)$"
+    },
+    {
+     "id": "dalgyalyachaesaelreodeu",
+     "name": "달걀야채샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:달걀야채샐러드|달걀샐러드|계란샐러드)$"
+    },
+    {
+     "id": "bulgogigopchangbokeum",
+     "name": "불고기곱창볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:불고기곱창볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1645,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "gulbiyangnyeomgui",
+     "name": "굴비양념구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:굴비양념구이|굴비오븐구이)$"
+    },
+    {
+     "id": "keuriseupidongangjeongbol",
+     "name": "크리스피돈강정볼",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:크리스피돈강정볼|돈카츠볼|매콤돈카츠볼)$"
+    },
+    {
+     "id": "dangmyeondalgyaljeon",
+     "name": "당면달걀전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:당면달걀전|당면반달계란전)$"
+    },
+    {
+     "id": "dubusukhoegimchibokeum",
+     "name": "두부숙회&김치볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:두부숙회&?김치볶음|두부숙회&?참치볶음김치|온두부숙회)$"
+    }
+   ]
+  },
+  {
+   "n": 1646,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "haembokeumgimchi",
+     "name": "햄볶음김치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:햄볶음김치|부대햄볶음김치)$"
+    },
+    {
+     "id": "aepeulmanggoyogeoteusogeumppang",
+     "name": "애플망고요거트소금빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:애플망고요거트소금빵|망고요거트소금빵)$"
+    },
+    {
+     "id": "danhobakjjinppang",
+     "name": "단호박찐빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:단호박찐빵|단호박안흥찐빵)$"
+    },
+    {
+     "id": "ongsimisujebideulkkaeguk",
+     "name": "옹심이수제비들깨국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:옹심이수제비들깨국|사태들깨국)$"
+    }
+   ]
+  },
+  {
+   "n": 1647,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "samchikkanpungsoseugui",
+     "name": "삼치깐풍소스구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:삼치깐풍소스구이|깐풍삼치구이)$"
+    },
+    {
+     "id": "julgisangchubokeum",
+     "name": "줄기상추볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:줄기상추볶음|줄기상추나물볶음)$"
+    },
+    {
+     "id": "gimchimalisomyeon",
+     "name": "김치말이소면",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:김치말이소면|김치소면)$"
+    },
+    {
+     "id": "gusuhannurungjitang",
+     "name": "구수한누룽지탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:구수한누룽지탕|고소한누룽지탕)$"
+    }
+   ]
+  },
+  {
+   "n": 1648,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "jangeoyeotjangjorim",
+     "name": "장어엿장조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:장어엿장조림|장어조림|장어데리야끼조림)$"
+    },
+    {
+     "id": "multteokkkochiguk",
+     "name": "물떡꼬치국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:물떡꼬치국|어떡꼬치국)$"
+    },
+    {
+     "id": "oksusumayosaelreodeu",
+     "name": "옥수수마요샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:옥수수마요샐러드|옥수수알샐러드)$"
+    },
+    {
+     "id": "dwaejigogibokeumtang",
+     "name": "돼지고기볶음탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돼지고기볶음탕|돈도리탕|매운돈갈비탕)$"
+    }
+   ]
+  },
+  {
+   "n": 1649,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-104.txt",
+   "pieces": [
+    {
+     "id": "sebalnamulsagwageotjeoli",
+     "name": "세발나물사과겉절이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:세발나물사과겉절이|쌈추사과겉절이)$"
+    },
+    {
+     "id": "matsalgyeranjeon",
+     "name": "맛살계란전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:맛살계란전|맛살달걀전)$"
+    },
+    {
+     "id": "danhobakkkulchijeugui",
+     "name": "단호박꿀치즈구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:단호박꿀치즈구이|단호박치즈꿀구이)$"
+    },
+    {
+     "id": "babikyuchikinudong",
+     "name": "바비큐치킨우동",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:바비큐치킨우동)$"
+    }
+   ]
+  },
+  {
+   "n": 1650,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "yeoldaegwailkkulmuchim",
+     "name": "열대과일꿀무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:열대과일꿀무침)$"
+    },
+    {
+     "id": "dorajichaebokeum",
+     "name": "도라지채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:도라지채볶음|도라지일미볶음)$"
+    },
+    {
+     "id": "origogichaesomuchim",
+     "name": "오리고기채소무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리고기채소무침|오리훈제샐러드무침)$"
+    },
+    {
+     "id": "meowidaemuchim",
+     "name": "머위대무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:머위대무침|머위대들깨무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1651,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "meowidoenjangnamulmuchim",
+     "name": "머위된장나물무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:머위된장나물무침|머위순무침|머위잎나물무침)$"
+    },
+    {
+     "id": "sunsalgochuchikin",
+     "name": "순살고추치킨",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:순살고추치킨|고추치킨|순살양념고추치킨)$"
+    },
+    {
+     "id": "marachikin",
+     "name": "마라치킨",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:마라치킨|꿀마라치킨)$"
+    },
+    {
+     "id": "orientalbuchujeokchaemuchim",
+     "name": "오리엔탈부추적채무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리엔탈부추적채무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1652,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "gogumawejigui",
+     "name": "고구마웨지구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고구마웨지구이|웨지고구마구이|버터고구마구이)$"
+    },
+    {
+     "id": "ssamdasimachomuchim",
+     "name": "쌈다시마초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쌈다시마초무침|생다시마초무침)$"
+    },
+    {
+     "id": "dasimaaekjeotmuchim",
+     "name": "다시마액젓무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:다시마액젓무침|다시마젓갈무침)$"
+    },
+    {
+     "id": "aehobakjeotguk",
+     "name": "애호박젓국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:애호박젓국|맑은애호박국)$"
+    }
+   ]
+  },
+  {
+   "n": 1653,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "ojingeochohoe",
+     "name": "오징어초회",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오징어초회|갑오징어초회)$"
+    },
+    {
+     "id": "danhobakkkulbeoteogui",
+     "name": "단호박꿀버터구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:단호박꿀버터구이|단호박오븐구이)$"
+    },
+    {
+     "id": "geuraenolradanhobakgui",
+     "name": "그래놀라단호박구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:그래놀라단호박구이|견과류단호박구이)$"
+    },
+    {
+     "id": "ttalgiaiseutteok",
+     "name": "딸기아이스떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:딸기아이스떡|딸기넣은아이스떡)$"
+    }
+   ]
+  },
+  {
+   "n": 1654,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "oiganjangjangajji",
+     "name": "오이간장장아찌",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오이간장장아찌|백오이장아찌|수제오이장아찌)$"
+    },
+    {
+     "id": "kongsoseuyachaesaelreodeu",
+     "name": "콩소스야채샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩소스야채샐러드|콩가루샐러드)$"
+    },
+    {
+     "id": "minmulsaeujjigae",
+     "name": "민물새우찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:민물새우찌개|새우찌개)$"
+    },
+    {
+     "id": "minimandujeon",
+     "name": "미니만두전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:미니만두전|녹두만두전|꼬마만두전)$"
+    }
+   ]
+  },
+  {
+   "n": 1655,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "gimchimayodeopbap",
+     "name": "김치마요덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:김치마요덮밥|눈꽃김치마요덮밥)$"
+    },
+    {
+     "id": "dwaejigalbibabekyubokeum",
+     "name": "돼지갈비바베큐볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돼지갈비바베큐볶음|돼지갈비양념볶음)$"
+    },
+    {
+     "id": "maneulbeoteoppang",
+     "name": "마늘버터빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:마늘버터빵|수제마늘버터빵)$"
+    },
+    {
+     "id": "papkonpiswibolgangjeong",
+     "name": "팝콘피쉬볼강정",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:팝콘피쉬볼강정|피쉬볼강정)$"
+    }
+   ]
+  },
+  {
+   "n": 1656,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "gogumachijeukeoteulret",
+     "name": "고구마치즈커틀렛",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고구마치즈커틀렛)$"
+    },
+    {
+     "id": "heoniganjangdakbongtwigim",
+     "name": "허니간장닭봉튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:허니간장닭봉튀김|닭봉간장튀김)$"
+    },
+    {
+     "id": "maekomyangnyeomdakbongtwigim",
+     "name": "매콤양념닭봉튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤양념닭봉튀김|양념닭봉튀김)$"
+    },
+    {
+     "id": "gulrimmandutangguk",
+     "name": "굴림만두탕국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:굴림만두탕국|굴림만두완자국)$"
+    }
+   ]
+  },
+  {
+   "n": 1657,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "sukjuorientalmuchim",
+     "name": "숙주오리엔탈무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:숙주오리엔탈무침|오리엔탈숙주무침)$"
+    },
+    {
+     "id": "ssamchuyujamuchim",
+     "name": "쌈추유자무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쌈추유자무침|쌈추유자청무침)$"
+    },
+    {
+     "id": "heukimjagyeongwaryusaelreodeu",
+     "name": "흑임자견과류샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:흑임자견과류샐러드|견과류흑임자샐러드)$"
+    },
+    {
+     "id": "gimchijjinppang",
+     "name": "김치찐빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:김치찐빵|김치미니찐빵)$"
+    }
+   ]
+  },
+  {
+   "n": 1658,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "sogogidoenjangjuk",
+     "name": "소고기된장죽",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기된장죽|쇠고기된장죽)$"
+    },
+    {
+     "id": "saesongiaehobakchomuchim",
+     "name": "새송이애호박초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새송이애호박초무침|새송이애호박무침)$"
+    },
+    {
+     "id": "wapeulgamjayangnyeomtwigim",
+     "name": "와플감자양념튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:와플감자양념튀김|감자양념튀김)$"
+    },
+    {
+     "id": "gochubasasakkacheubol",
+     "name": "고추바사삭카츠볼",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고추바사삭카츠볼|고추바사삭볼)$"
+    }
+   ]
+  },
+  {
+   "n": 1659,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "yangkkochijipoksusuonmyeon",
+     "name": "양꼬치집옥수수온면",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양꼬치집옥수수온면|옥수수온면)$"
+    },
+    {
+     "id": "tomatoorenjisaelreodeu",
+     "name": "토마토오렌지샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:토마토오렌지샐러드|오렌지토마토샐러드)$"
+    },
+    {
+     "id": "tomatoyogeoteusaelreodeu",
+     "name": "토마토요거트샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:토마토요거트샐러드|방울토마토요거트샐러드)$"
+    },
+    {
+     "id": "dubudonyukjorim",
+     "name": "두부돈육조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:두부돈육조림|두부돈육양념조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1660,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "karehaiseubap",
+     "name": "카레하이스밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:카레하이스밥|카레랑하이스밥)$"
+    },
+    {
+     "id": "daepaesamgyeopsalcheonggyeongchaebokeum",
+     "name": "대패삼겹살청경채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:대패삼겹살청경채볶음|삼겹살청경채볶음)$"
+    },
+    {
+     "id": "sujehanuseuteikeu",
+     "name": "수제한우스테이크",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:수제한우스테이크|담양식한우스테이크)$"
+    },
+    {
+     "id": "daktteokderiyakkigui",
+     "name": "닭떡데리야끼구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭떡데리야끼구이|어깨살떡닭구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1661,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "chamchimuchim",
+     "name": "참치무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:참치무침|참치야채무침)$"
+    },
+    {
+     "id": "dakgogigamjaobeungui",
+     "name": "닭고기감자오븐구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기감자오븐구이|허브맛닭감자구이)$"
+    },
+    {
+     "id": "memilmukdeulgireummuchim",
+     "name": "메밀묵들기름무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:메밀묵들기름무침)$"
+    },
+    {
+     "id": "mulgimguk",
+     "name": "물김국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:물김국|식김국)$"
+    }
+   ]
+  },
+  {
+   "n": 1662,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "biennachijeutteokjorim",
+     "name": "비엔나치즈떡조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:비엔나치즈떡조림|매콤비엔나치즈떡조림)$"
+    },
+    {
+     "id": "dakgogidangmyeonjorim",
+     "name": "닭고기당면조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기당면조림|닭당면조림)$"
+    },
+    {
+     "id": "yangnyeommoksalgui",
+     "name": "양념목살구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양념목살구이|매운목살구이|양념칼집목살구이)$"
+    },
+    {
+     "id": "kkulmaneulchikin",
+     "name": "꿀마늘치킨",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:꿀마늘치킨|마늘듬뿍치킨)$"
+    }
+   ]
+  },
+  {
+   "n": 1663,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "maekomchijeuchibap",
+     "name": "매콤치즈치밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤치즈치밥|치즈치밥)$"
+    },
+    {
+     "id": "sogogigochujangbokeum",
+     "name": "소고기고추장볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기고추장볶음|쇠고기양념고추장볶음)$"
+    },
+    {
+     "id": "tteokgalbitteokbokeum",
+     "name": "떡갈비떡볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:떡갈비떡볶음|떡갈비케첩떡볶음|한입떡갈비야채떡볶음)$"
+    },
+    {
+     "id": "cheonggyulpai",
+     "name": "청귤파이",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:청귤파이|제주청귤파이)$"
+    }
+   ]
+  },
+  {
+   "n": 1664,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "beuredideuswirimpeukkochi",
+     "name": "브레디드쉬림프꼬치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:브레디드쉬림프꼬치)$"
+    },
+    {
+     "id": "osaekguseultteok",
+     "name": "오색구슬떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오색구슬떡|구슬떡)$"
+    },
+    {
+     "id": "sogogibeoseotdeulkkaetang",
+     "name": "소고기버섯들깨탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기버섯들깨탕|쇠고기들깨버섯탕)$"
+    },
+    {
+     "id": "myeongrandalgyaljuk",
+     "name": "명란달걀죽",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:명란달걀죽|달걀영양죽)$"
+    }
+   ]
+  },
+  {
+   "n": 1665,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "japchaeeomukganjangjorim",
+     "name": "잡채어묵간장조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:잡채어묵간장조림)$"
+    },
+    {
+     "id": "kkwarieomukganjangjorim",
+     "name": "꽈리어묵간장조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:꽈리어묵간장조림)$"
+    },
+    {
+     "id": "gochujangdakjjim",
+     "name": "고추장닭찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고추장닭찜|매운고추장닭찜)$"
+    },
+    {
+     "id": "malchakeurimratte",
+     "name": "말차크림라떼",
+     "kind": "drink",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:말차크림라떼)$"
+    }
+   ]
+  },
+  {
+   "n": 1666,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "gimmalihatbatwigim",
+     "name": "김말이핫바튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:김말이핫바튀김)$"
+    },
+    {
+     "id": "tteokgalbideopbap",
+     "name": "떡갈비덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:떡갈비덮밥|떡갈비소보로덮밥|어니언떡갈비마요덮밥)$"
+    },
+    {
+     "id": "yangbaechuureongssam",
+     "name": "양배추우렁쌈",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양배추우렁쌈|양배추우렁강된장쌈)$"
+    },
+    {
+     "id": "beikeontteokbokeum",
+     "name": "베이컨떡볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:베이컨떡볶음|조랭이떡베이컨볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1667,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "mokibeoseotnaengchae",
+     "name": "목이버섯냉채",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:목이버섯냉채|흰목이버섯냉채)$"
+    },
+    {
+     "id": "dalgogikaregui",
+     "name": "달고기카레구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:달고기카레구이|달고기살카레구이)$"
+    },
+    {
+     "id": "dolnamulyujamuchim",
+     "name": "돌나물유자무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돌나물유자무침|돌나물유자소스무침)$"
+    },
+    {
+     "id": "bitamintomatomuchim",
+     "name": "비타민토마토무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:비타민토마토무침|그린비타민토마토무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1668,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "pyogodonyuktangsu",
+     "name": "표고돈육탕수",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:표고돈육탕수|돼지고기표고탕수)$"
+    },
+    {
+     "id": "bajiraksalchomuchim",
+     "name": "바지락살초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:바지락살초무침|바지락살야채무침)$"
+    },
+    {
+     "id": "jasaekgogumachaltteok",
+     "name": "자색고구마찰떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:자색고구마찰떡|고구마떡)$"
+    },
+    {
+     "id": "beoteogalrikkeuraemigui",
+     "name": "버터갈릭크래미구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:버터갈릭크래미구이|크래미버터구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1669,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "dubuhobakjeotguk",
+     "name": "두부호박젓국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:두부호박젓국|호박두부젓국)$"
+    },
+    {
+     "id": "hurigakemyeolchibap",
+     "name": "후리가케멸치밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:후리가케멸치밥|멸치야채밥)$"
+    },
+    {
+     "id": "gimgarudanmujibap",
+     "name": "김가루단무지밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:김가루단무지밥)$"
+    },
+    {
+     "id": "oksusuoisaelreodeu",
+     "name": "옥수수오이샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:옥수수오이샐러드|콘오이샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1670,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "aehobakkeoteulret",
+     "name": "애호박커틀렛",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:애호박커틀렛|애호박까스)$"
+    },
+    {
+     "id": "dwaejigalbitwigim",
+     "name": "돼지갈비튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돼지갈비튀김|벌집돼지갈비튀김)$"
+    },
+    {
+     "id": "sunsalgochujangsoseudakjorim",
+     "name": "순살고추장소스닭조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:순살고추장소스닭조림|닭살고추장조림)$"
+    },
+    {
+     "id": "sagwachaltteok",
+     "name": "사과찰떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사과찰떡|사과보름달떡)$"
+    }
+   ]
+  },
+  {
+   "n": 1671,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "bulgogiyachaesaelreodeu",
+     "name": "불고기야채샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:불고기야채샐러드|소불고기야채샐러드|언양식불고기샐러드)$"
+    },
+    {
+     "id": "samgakeomuktwigim",
+     "name": "삼각어묵튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:삼각어묵튀김|수제어묵튀김)$"
+    },
+    {
+     "id": "ppuringkeuleomukchaetwigim",
+     "name": "뿌링클어묵채튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:뿌링클어묵채튀김)$"
+    },
+    {
+     "id": "soegoginakjibeoseotguk",
+     "name": "쇠고기낙지버섯국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쇠고기낙지버섯국|맑은쇠고기낙지버섯국)$"
+    }
+   ]
+  },
+  {
+   "n": 1672,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "buchuyangbaechugeotjeoli",
+     "name": "부추양배추겉절이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:부추양배추겉절이|적양배추부추겉절이)$"
+    },
+    {
+     "id": "saeudimseomjjim",
+     "name": "새우딤섬찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새우딤섬찜|새우왕교자찜)$"
+    },
+    {
+     "id": "sunsalyangnyeomjokjjim",
+     "name": "순살양념족찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:순살양념족찜|순살족찜)$"
+    },
+    {
+     "id": "dakyachaegochujanggui",
+     "name": "닭야채고추장구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭야채고추장구이|닭고추장채소구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1673,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-105.txt",
+   "pieces": [
+    {
+     "id": "mulmandusaelreodeu",
+     "name": "물만두샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:물만두샐러드|만두피샐러드)$"
+    },
+    {
+     "id": "donyukpimangbokeum",
+     "name": "돈육피망볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돈육피망볶음|제육피망볶음|돈육채피망볶음)$"
+    },
+    {
+     "id": "saealmandugogijorim",
+     "name": "새알만두고기조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새알만두고기조림|새알심만두케찹조림)$"
+    },
+    {
+     "id": "yangsongijunghwabokeum",
+     "name": "양송이중화볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양송이중화볶음|양송이삼색볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1674,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "eolkeunbaechuguk",
+     "name": "얼큰배추국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:얼큰배추국|매운배추국|배추해장국)$"
+    },
+    {
+     "id": "eolkeunhobakjjigae",
+     "name": "얼큰호박찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:얼큰호박찌개)$"
+    },
+    {
+     "id": "ueongchaesobap",
+     "name": "우엉채소밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:우엉채소밥|우엉야채밥)$"
+    },
+    {
+     "id": "buchuyangpadeulkkaemuchim",
+     "name": "부추양파들깨무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:부추양파들깨무침|부추양파통들깨무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1675,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "dachaetomatosaengchae",
+     "name": "다채토마토생채",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:다채토마토생채|비타민토마토생채)$"
+    },
+    {
+     "id": "gajisaeubokeum",
+     "name": "가지새우볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:가지새우볶음|가지새우살볶음)$"
+    },
+    {
+     "id": "sundubunaengchae",
+     "name": "순두부냉채",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:순두부냉채|연두부겨자냉채)$"
+    },
+    {
+     "id": "hanusukjuguk",
+     "name": "한우숙주국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:한우숙주국|매콤한우숙주국)$"
+    }
+   ]
+  },
+  {
+   "n": 1676,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "dakgogitteokgangjeong",
+     "name": "닭고기떡강정",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기떡강정|닭살떡강정)$"
+    },
+    {
+     "id": "sosijichijeurolppang",
+     "name": "소시지치즈롤빵",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소시지치즈롤빵|치즈쏙소시지빵)$"
+    },
+    {
+     "id": "makaronikonmayobeombeok",
+     "name": "마카로니콘마요범벅",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:마카로니콘마요범벅|옥수수알범벅)$"
+    },
+    {
+     "id": "pyeonyukderisoseujorim",
+     "name": "편육데리소스조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:편육데리소스조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1677,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "aehobakdeulkkaenamul",
+     "name": "애호박들깨나물",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:애호박들깨나물|들깨애호박나물)$"
+    },
+    {
+     "id": "moksalseuteikeusaelreodeu",
+     "name": "목살스테이크샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:목살스테이크샐러드|큐브목살스테이크샐러드)$"
+    },
+    {
+     "id": "oritteokbokeum",
+     "name": "오리떡볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리떡볶음|오리주물럭떡볶음)$"
+    },
+    {
+     "id": "mukchikeorimuchim",
+     "name": "묵치커리무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:묵치커리무침|치커리묵무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1678,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "meksikopokeutako",
+     "name": "멕시코포크타코",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:멕시코포크타코|멕시칸포크타코)$"
+    },
+    {
+     "id": "sogogimunamul",
+     "name": "소고기무나물",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기무나물|쇠고기무나물)$"
+    },
+    {
+     "id": "jukkumiyangnyeomgui",
+     "name": "주꾸미양념구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:주꾸미양념구이|양념주꾸미구이)$"
+    },
+    {
+     "id": "bulgogibokeummyeon",
+     "name": "불고기볶음면",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:불고기볶음면|불고기야채볶음면|바질불고기볶음면)$"
+    }
+   ]
+  },
+  {
+   "n": 1679,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "silgonyakmayosaelreodeu",
+     "name": "실곤약마요샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:실곤약마요샐러드)$"
+    },
+    {
+     "id": "taihatgonyaksaelreodeu",
+     "name": "타이핫곤약샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:타이핫곤약샐러드|핫타이실곤약샐러드)$"
+    },
+    {
+     "id": "saeuoibokeum",
+     "name": "새우오이볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새우오이볶음|새우살오이볶음)$"
+    },
+    {
+     "id": "gyeongwaryudanhobakjjim",
+     "name": "견과류단호박찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:견과류단호박찜|꿀단호박견과류찜)$"
+    }
+   ]
+  },
+  {
+   "n": 1680,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "umunaengchae",
+     "name": "우무냉채",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:우무냉채|무쌈냉채)$"
+    },
+    {
+     "id": "deulkkaekkaetipsunnamul",
+     "name": "들깨깻잎순나물",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:들깨깻잎순나물|깻잎순들깨나물)$"
+    },
+    {
+     "id": "dwaejigulsoseubokeum",
+     "name": "돼지굴소스볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돼지굴소스볶음|돈채굴소스볶음)$"
+    },
+    {
+     "id": "dwaejigajibokeum",
+     "name": "돼지가지볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돼지가지볶음|가지돈육채볶음|돼지다짐육가지볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1681,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "sogoginakjijuk",
+     "name": "소고기낙지죽",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기낙지죽|쇠고기낙지죽)$"
+    },
+    {
+     "id": "chijeumiteupai",
+     "name": "치즈미트파이",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈미트파이|미니치즈파이|모짜렐라치즈미트파이)$"
+    },
+    {
+     "id": "donyukjoraengitteokjorim",
+     "name": "돈육조랭이떡조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돈육조랭이떡조림|조랭이떡돈육조림)$"
+    },
+    {
+     "id": "kkaetipsunmumalraengimuchim",
+     "name": "깻잎순무말랭이무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:깻잎순무말랭이무침|무말랭이깻잎순무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1682,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "munamulbap",
+     "name": "무나물밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:무나물밥|부지갱이나물무밥)$"
+    },
+    {
+     "id": "oridoritang",
+     "name": "오리도리탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리도리탕)$"
+    },
+    {
+     "id": "orimakeuntang",
+     "name": "오리맑은탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리맑은탕|오리한방탕)$"
+    },
+    {
+     "id": "gochujangsamgyeopdeopbap",
+     "name": "고추장삼겹덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고추장삼겹덮밥|삼겹살고추장덮밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1683,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "chapssalssukojaengitteok",
+     "name": "찹쌀쑥오쟁이떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:찹쌀쑥오쟁이떡|쑥갠떡)$"
+    },
+    {
+     "id": "bajilpusilrisosejibokeum",
+     "name": "바질푸실리소세지볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:바질푸실리소세지볶음|삼색푸실리비엔나볶음)$"
+    },
+    {
+     "id": "pyogotangsu",
+     "name": "표고탕수",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:표고탕수|생표고탕수)$"
+    },
+    {
+     "id": "oribulgogisangchussam",
+     "name": "오리불고기상추쌈",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리불고기상추쌈|오리불고기쌈)$"
+    }
+   ]
+  },
+  {
+   "n": 1684,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "gamjachaemuchim",
+     "name": "감자채무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:감자채무침|감자양념간장무침)$"
+    },
+    {
+     "id": "keuraemiyachaebokeum",
+     "name": "크래미야채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:크래미야채볶음|게살볶음|꽃맛살야채볶음)$"
+    },
+    {
+     "id": "chijeuseutikkkochi",
+     "name": "치즈스틱꼬치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈스틱꼬치|롱치즈스틱꼬치)$"
+    },
+    {
+     "id": "nogakdeulkkaenamul",
+     "name": "노각들깨나물",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:노각들깨나물|들깨노각나물)$"
+    }
+   ]
+  },
+  {
+   "n": 1685,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "chijeugeureinrol",
+     "name": "치즈그레인롤",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈그레인롤|오곡치즈롤)$"
+    },
+    {
+     "id": "samsaeksoborobap",
+     "name": "삼색소보로밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:삼색소보로밥|삼색소보루밥)$"
+    },
+    {
+     "id": "paraebap",
+     "name": "파래밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:파래밥)$"
+    },
+    {
+     "id": "maeunojingeoguk",
+     "name": "매운오징어국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매운오징어국|짬뽕맛오징어국)$"
+    }
+   ]
+  },
+  {
+   "n": 1686,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "baekilsongideulkkaebokeum",
+     "name": "백일송이들깨볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:백일송이들깨볶음|백일송이버섯들깨볶음)$"
+    },
+    {
+     "id": "soegoginakjitangsuguk",
+     "name": "쇠고기낙지탕수국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:쇠고기낙지탕수국|한우낙지국)$"
+    },
+    {
+     "id": "sogogitteokjorim",
+     "name": "소고기떡조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:소고기떡조림|쇠고기떡조림|궁중한우떡조림)$"
+    },
+    {
+     "id": "myeongrangamjabokeum",
+     "name": "명란감자볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:명란감자볶음|명란감자채볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1687,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "maekomgamjachaebokeum",
+     "name": "매콤감자채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:매콤감자채볶음|감자채매콤볶음)$"
+    },
+    {
+     "id": "mukgimmuchim",
+     "name": "묵김무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:묵김무침|김묵무침|4색묵김무침)$"
+    },
+    {
+     "id": "tomatokiwisaelreodeu",
+     "name": "토마토키위샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:토마토키위샐러드|토마토키위꿀샐러드)$"
+    },
+    {
+     "id": "deulkkaegungchaebokeum",
+     "name": "들깨궁채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:들깨궁채볶음|들깨궁채나물볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1688,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "agwisalbokeum",
+     "name": "아귀살볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:아귀살볶음|아귀순살볶음|아귀순살채볶음)$"
+    },
+    {
+     "id": "danhobakchapssaljeon",
+     "name": "단호박찹쌀전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:단호박찹쌀전|단호박찹쌀부침)$"
+    },
+    {
+     "id": "redeubelbetseutikkeikeu",
+     "name": "레드벨벳스틱케이크",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:레드벨벳스틱케이크|초코레드벨벳스틱케이크)$"
+    },
+    {
+     "id": "beurokolriholgeureinsaelreodeu",
+     "name": "브로콜리홀그레인샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:브로콜리홀그레인샐러드)$"
+    }
+   ]
+  },
+  {
+   "n": 1689,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "gamjahaemgochujangjorim",
+     "name": "감자햄고추장조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:감자햄고추장조림|스팸감자고추장조림)$"
+    },
+    {
+     "id": "daepaesamgyeopjjim",
+     "name": "대패삼겹찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:대패삼겹찜|대패삼겹야채찜|대패삼겹살찜)$"
+    },
+    {
+     "id": "donggeurangttaenggulsoseubokeum",
+     "name": "동그랑땡굴소스볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:동그랑땡굴소스볶음|동그랑땡볶음)$"
+    },
+    {
+     "id": "sundaejeongol",
+     "name": "순대전골",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:순대전골|매콤순대전골)$"
+    }
+   ]
+  },
+  {
+   "n": 1690,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "eomukchaesaelreodeu",
+     "name": "어묵채샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:어묵채샐러드|어묵샐러드)$"
+    },
+    {
+     "id": "hanuyachaejjim",
+     "name": "한우야채찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:한우야채찜|쇠고기야채찜)$"
+    },
+    {
+     "id": "donyukcheonggyeongchaegulsoseubokeum",
+     "name": "돈육청경채굴소스볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:돈육청경채굴소스볶음|돼지고기청경채굴소스볶음)$"
+    },
+    {
+     "id": "dakgogigulsoseujorim",
+     "name": "닭고기굴소스조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기굴소스조림|굴소스닭조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1691,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "kkaetipminiyukjeon",
+     "name": "깻잎미니육전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:깻잎미니육전)$"
+    },
+    {
+     "id": "yangbaechusaeubokeum",
+     "name": "양배추새우볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:양배추새우볶음|양배추새우살볶음)$"
+    },
+    {
+     "id": "yeongyangbuchusaelreodeu",
+     "name": "영양부추샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:영양부추샐러드|부추야채샐러드)$"
+    },
+    {
+     "id": "pyogobeoseotjangjorim",
+     "name": "표고버섯장조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:표고버섯장조림|표고버섯간장조림)$"
+    }
+   ]
+  },
+  {
+   "n": 1692,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "wansuktomatogimchi",
+     "name": "완숙토마토김치",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:완숙토마토김치|토마토김치)$"
+    },
+    {
+     "id": "juksunchaemuchim",
+     "name": "죽순채무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:죽순채무침|죽순야채초무침)$"
+    },
+    {
+     "id": "jjamppongjunghwadeopbap",
+     "name": "짬뽕중화덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:짬뽕중화덮밥|중화짬뽕덮밥)$"
+    },
+    {
+     "id": "selreorioiyujacheongmuchim",
+     "name": "셀러리오이유자청무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:셀러리오이유자청무침|참외오이유자무침)$"
+    }
+   ]
+  },
+  {
+   "n": 1693,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "gondeuredoenjangmuchim",
+     "name": "곤드레된장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:곤드레된장무침|곤드레무침)$"
+    },
+    {
+     "id": "saeusalyeondubutang",
+     "name": "새우살연두부탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새우살연두부탕|새우젓연두부탕|연두부새우살탕)$"
+    },
+    {
+     "id": "tteokmalieomukjorim",
+     "name": "떡말이어묵조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:떡말이어묵조림|떡어묵조림)$"
+    },
+    {
+     "id": "dubuegeudeopbap",
+     "name": "두부에그덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:두부에그덮밥|순두부짜글이덮밥)$"
+    }
+   ]
+  },
+  {
+   "n": 1694,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "kongssukgaetteok",
+     "name": "콩쑥개떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩쑥개떡|찰보리콩쑥떡|콩가루쑥떡)$"
+    },
+    {
+     "id": "myeolchikkaetipsunjorim",
+     "name": "멸치깻잎순조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:멸치깻잎순조림)$"
+    },
+    {
+     "id": "dakgogitongmaneulbokeum",
+     "name": "닭고기통마늘볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭고기통마늘볶음|마늘간장닭볶음)$"
+    },
+    {
+     "id": "matsalsukjubokeum",
+     "name": "맛살숙주볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:맛살숙주볶음|숙주나물크래미볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1695,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "ureongsaljuksunchomuchim",
+     "name": "우렁살죽순초무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:우렁살죽순초무침|우렁죽순초무침)$"
+    },
+    {
+     "id": "daksalchapseuteikeu",
+     "name": "닭살찹스테이크",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:닭살찹스테이크)$"
+    },
+    {
+     "id": "chamchiyangbaechubokeumdeopbap",
+     "name": "참치양배추볶음덮밥",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:참치양배추볶음덮밥|양배추참치덮밥)$"
+    },
+    {
+     "id": "obeunchaesogui",
+     "name": "오븐채소구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오븐채소구이|오븐야채구이)$"
+    }
+   ]
+  },
+  {
+   "n": 1696,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "dubuchijeugui",
+     "name": "두부치즈구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:두부치즈구이|치즈두부구이)$"
+    },
+    {
+     "id": "bangulyangbaechugui",
+     "name": "방울양배추구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:방울양배추구이|양배추구이)$"
+    },
+    {
+     "id": "tonggaraetteokbeikeongui",
+     "name": "통가래떡베이컨구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:통가래떡베이컨구이|베이컨떡구이)$"
+    },
+    {
+     "id": "taeguksikssalguksubokeum",
+     "name": "태국식쌀국수볶음",
+     "kind": "rice",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:태국식쌀국수볶음|쌀국수볶음)$"
+    }
+   ]
+  },
+  {
+   "n": 1697,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-106.txt",
+   "pieces": [
+    {
+     "id": "ueongpyeontwigim",
+     "name": "우엉편튀김",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:우엉편튀김)$"
+    },
+    {
+     "id": "konggarubuchujjim",
+     "name": "콩가루부추찜",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩가루부추찜|안동식콩가루부추찜|부추콩가루찜)$"
+    },
+    {
+     "id": "chapssalkkwabaegitwigim",
+     "name": "찹쌀꽈배기튀김",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:찹쌀꽈배기튀김|꽈배기튀김)$"
+    },
+    {
+     "id": "chamnamuhunjechikinyachaebokeum",
+     "name": "참나무훈제치킨야채볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:참나무훈제치킨야채볶음|훈제치킨야채볶음)$"
     }
    ]
   }
@@ -5664,5 +9932,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 1553
+ "last": 1697
 }
