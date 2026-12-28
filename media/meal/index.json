@@ -40569,5 +40569,3352 @@
   "nat": 1,
   "on": "on/usamgyeopyachaejjim.webp",
   "dish": "dish/usamgyeopyachaejjim.webp"
+ },
+ "jejusikgosariyukgaejang": {
+  "file": "food/jejusikgosariyukgaejang.webp",
+  "name": "제주식고사리육개장",
+  "slot": "soup",
+  "size": [
+   397,
+   397
+  ],
+  "names": [],
+  "on": "on/jejusikgosariyukgaejang.webp"
+ },
+ "buchuoiseutikmuchim": {
+  "file": "food/buchuoiseutikmuchim.webp",
+  "name": "부추오이스틱무침",
+  "slot": "side",
+  "size": [
+   425,
+   298
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/buchuoiseutikmuchim.webp",
+  "dish": "dish/buchuoiseutikmuchim.webp"
+ },
+ "jinmimayomuchim": {
+  "file": "food/jinmimayomuchim.webp",
+  "name": "진미마요무침",
+  "slot": "side",
+  "size": [
+   427,
+   270
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/jinmimayomuchim.webp",
+  "dish": "dish/jinmimayomuchim.webp"
+ },
+ "chijeugamjadokkaebibangmangi": {
+  "file": "food/chijeugamjadokkaebibangmangi.webp",
+  "name": "치즈감자도깨비방망이",
+  "slot": "side",
+  "size": [
+   462,
+   166
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chijeugamjadokkaebibangmangi.webp",
+  "dish": "dish/chijeugamjadokkaebibangmangi.webp"
+ },
+ "swirimpeuhatchikinpija": {
+  "file": "food/swirimpeuhatchikinpija.webp",
+  "name": "쉬림프핫치킨피자",
+  "slot": "side",
+  "size": [
+   397,
+   395
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/swirimpeuhatchikinpija.webp",
+  "dish": "dish/swirimpeuhatchikinpija.webp"
+ },
+ "maekomdonyukgogumajorim": {
+  "file": "food/maekomdonyukgogumajorim.webp",
+  "name": "매콤돈육고구마조림",
+  "slot": "side",
+  "size": [
+   465,
+   306
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/maekomdonyukgogumajorim.webp",
+  "dish": "dish/maekomdonyukgogumajorim.webp"
+ },
+ "dalkomchikin": {
+  "file": "food/dalkomchikin.webp",
+  "name": "달콤치킨",
+  "slot": "side",
+  "size": [
+   398,
+   389
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dalkomchikin.webp",
+  "dish": "dish/dalkomchikin.webp"
+ },
+ "hanipkkaseu": {
+  "file": "food/hanipkkaseu.webp",
+  "name": "한입까스",
+  "slot": "side",
+  "size": [
+   292,
+   288
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/hanipkkaseu.webp",
+  "dish": "dish/hanipkkaseu.webp"
+ },
+ "soegogijanggukjuk": {
+  "file": "food/soegogijanggukjuk.webp",
+  "name": "쇠고기장국죽",
+  "slot": "soup",
+  "size": [
+   375,
+   375
+  ],
+  "names": [],
+  "on": "on/soegogijanggukjuk.webp"
+ },
+ "chungmugimbapseteu": {
+  "file": "food/chungmugimbapseteu.webp",
+  "name": "충무김밥세트",
+  "slot": "rice",
+  "size": [
+   405,
+   360
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chungmugimbapseteu.webp"
+ },
+ "dubujijim": {
+  "file": "food/dubujijim.webp",
+  "name": "두부지짐",
+  "slot": "side",
+  "size": [
+   408,
+   360
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dubujijim.webp",
+  "dish": "dish/dubujijim.webp"
+ },
+ "ueongbap": {
+  "file": "food/ueongbap.webp",
+  "name": "우엉밥",
+  "slot": "rice",
+  "size": [
+   422,
+   339
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/ueongbap.webp"
+ },
+ "mechurialeomukboki": {
+  "file": "food/mechurialeomukboki.webp",
+  "name": "메추리알어묵볶이",
+  "slot": "side",
+  "size": [
+   381,
+   391
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/mechurialeomukboki.webp",
+  "dish": "dish/mechurialeomukboki.webp"
+ },
+ "painaepeulmunaengchae": {
+  "file": "food/painaepeulmunaengchae.webp",
+  "name": "파인애플무냉채",
+  "slot": "side",
+  "size": [
+   372,
+   361
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/painaepeulmunaengchae.webp",
+  "dish": "dish/painaepeulmunaengchae.webp"
+ },
+ "algamjajjim": {
+  "file": "food/algamjajjim.webp",
+  "name": "알감자찜",
+  "slot": "side",
+  "size": [
+   439,
+   333
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/algamjajjim.webp",
+  "dish": "dish/algamjajjim.webp"
+ },
+ "aehobakmakeunguk": {
+  "file": "food/aehobakmakeunguk.webp",
+  "name": "애호박맑은국",
+  "slot": "soup",
+  "size": [
+   343,
+   343
+  ],
+  "names": [],
+  "on": "on/aehobakmakeunguk.webp"
+ },
+ "deulkkaemudasimatang": {
+  "file": "food/deulkkaemudasimatang.webp",
+  "name": "들깨무다시마탕",
+  "slot": "soup",
+  "size": [
+   357,
+   357
+  ],
+  "names": [],
+  "on": "on/deulkkaemudasimatang.webp"
+ },
+ "hateuyeondubu": {
+  "file": "food/hateuyeondubu.webp",
+  "name": "하트연두부",
+  "slot": "side",
+  "size": [
+   302,
+   265
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/hateuyeondubu.webp",
+  "dish": "dish/hateuyeondubu.webp"
+ },
+ "juksunchaebokeum": {
+  "file": "food/juksunchaebokeum.webp",
+  "name": "죽순채볶음",
+  "slot": "side",
+  "size": [
+   433,
+   387
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/juksunchaebokeum.webp",
+  "dish": "dish/juksunchaebokeum.webp"
+ },
+ "biteumuchojeoli": {
+  "file": "food/biteumuchojeoli.webp",
+  "name": "비트무초절이",
+  "slot": "side",
+  "size": [
+   392,
+   355
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/biteumuchojeoli.webp",
+  "dish": "dish/biteumuchojeoli.webp"
+ },
+ "bongchubibimdeopbap": {
+  "file": "food/bongchubibimdeopbap.webp",
+  "name": "봉추비빔덮밥",
+  "slot": "rice",
+  "size": [
+   402,
+   386
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/bongchubibimdeopbap.webp"
+ },
+ "berijuseu": {
+  "file": "food/berijuseu.webp",
+  "name": "베리주스",
+  "slot": "drink",
+  "size": [
+   253,
+   412
+  ],
+  "names": [],
+  "on": "on/berijuseu.webp"
+ },
+ "hansikgeotjeoli": {
+  "file": "food/hansikgeotjeoli.webp",
+  "name": "한식겉절이",
+  "slot": "side",
+  "size": [
+   451,
+   323
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/hansikgeotjeoli.webp",
+  "dish": "dish/hansikgeotjeoli.webp"
+ },
+ "bananakeurimkeurokansyu": {
+  "file": "food/bananakeurimkeurokansyu.webp",
+  "name": "바나나크림크로칸슈",
+  "slot": "snack",
+  "size": [
+   339,
+   332
+  ],
+  "names": [],
+  "on": "on/bananakeurimkeurokansyu.webp"
+ },
+ "chikinkkochiba": {
+  "file": "food/chikinkkochiba.webp",
+  "name": "치킨꼬치바",
+  "slot": "side",
+  "size": [
+   389,
+   388
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chikinkkochiba.webp",
+  "dish": "dish/chikinkkochiba.webp"
+ },
+ "galrikheoniminibeuredeu": {
+  "file": "food/galrikheoniminibeuredeu.webp",
+  "name": "갈릭허니미니브레드",
+  "slot": "snack",
+  "size": [
+   340,
+   324
+  ],
+  "names": [],
+  "on": "on/galrikheoniminibeuredeu.webp"
+ },
+ "nemonansalgupai": {
+  "file": "food/nemonansalgupai.webp",
+  "name": "네모난살구파이",
+  "slot": "snack",
+  "size": [
+   319,
+   317
+  ],
+  "names": [],
+  "on": "on/nemonansalgupai.webp"
+ },
+ "bulgogiraiseu": {
+  "file": "food/bulgogiraiseu.webp",
+  "name": "불고기라이스",
+  "slot": "rice",
+  "size": [
+   482,
+   325
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/bulgogiraiseu.webp"
+ },
+ "soegogibuchuguk": {
+  "file": "food/soegogibuchuguk.webp",
+  "name": "쇠고기부추국",
+  "slot": "soup",
+  "size": [
+   385,
+   385
+  ],
+  "names": [],
+  "on": "on/soegogibuchuguk.webp"
+ },
+ "soegogiyachaeguk": {
+  "file": "food/soegogiyachaeguk.webp",
+  "name": "쇠고기야채국",
+  "slot": "soup",
+  "size": [
+   399,
+   399
+  ],
+  "names": [],
+  "on": "on/soegogiyachaeguk.webp"
+ },
+ "geurinbitaminmuchim": {
+  "file": "food/geurinbitaminmuchim.webp",
+  "name": "그린비타민무침",
+  "slot": "side",
+  "size": [
+   492,
+   353
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/geurinbitaminmuchim.webp",
+  "dish": "dish/geurinbitaminmuchim.webp"
+ },
+ "moksal": {
+  "file": "food/moksal.webp",
+  "name": "목살",
+  "slot": "side",
+  "size": [
+   391,
+   290
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/moksal.webp",
+  "dish": "dish/moksal.webp"
+ },
+ "manggososeusaelreodeu": {
+  "file": "food/manggososeusaelreodeu.webp",
+  "name": "망고소스샐러드",
+  "slot": "side",
+  "size": [
+   482,
+   370
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/manggososeusaelreodeu.webp",
+  "dish": "dish/manggososeusaelreodeu.webp"
+ },
+ "mukeunjisataejorim": {
+  "file": "food/mukeunjisataejorim.webp",
+  "name": "묵은지사태조림",
+  "slot": "side",
+  "size": [
+   473,
+   341
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/mukeunjisataejorim.webp",
+  "dish": "dish/mukeunjisataejorim.webp"
+ },
+ "donpokchapdeopbap": {
+  "file": "food/donpokchapdeopbap.webp",
+  "name": "돈폭찹덮밥",
+  "slot": "rice",
+  "size": [
+   411,
+   376
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/donpokchapdeopbap.webp"
+ },
+ "seopsanjeokyachaetteokjjim": {
+  "file": "food/seopsanjeokyachaetteokjjim.webp",
+  "name": "섭산적야채떡찜",
+  "slot": "side",
+  "size": [
+   431,
+   317
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/seopsanjeokyachaetteokjjim.webp",
+  "dish": "dish/seopsanjeokyachaetteokjjim.webp"
+ },
+ "gajieomukbokeum": {
+  "file": "food/gajieomukbokeum.webp",
+  "name": "가지어묵볶음",
+  "slot": "side",
+  "size": [
+   457,
+   311
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gajieomukbokeum.webp",
+  "dish": "dish/gajieomukbokeum.webp"
+ },
+ "monggolriandeopbap": {
+  "file": "food/monggolriandeopbap.webp",
+  "name": "몽골리안덮밥",
+  "slot": "rice",
+  "size": [
+   444,
+   313
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/monggolriandeopbap.webp"
+ },
+ "mapadubutomatodeopbap": {
+  "file": "food/mapadubutomatodeopbap.webp",
+  "name": "마파두부토마토덮밥",
+  "slot": "rice",
+  "size": [
+   409,
+   395
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/mapadubutomatodeopbap.webp"
+ },
+ "dubugimchijorim": {
+  "file": "food/dubugimchijorim.webp",
+  "name": "두부김치조림",
+  "slot": "side",
+  "size": [
+   407,
+   382
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dubugimchijorim.webp",
+  "dish": "dish/dubugimchijorim.webp"
+ },
+ "sunsalkkaetipchikin": {
+  "file": "food/sunsalkkaetipchikin.webp",
+  "name": "순살깻잎치킨",
+  "slot": "side",
+  "size": [
+   373,
+   302
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sunsalkkaetipchikin.webp",
+  "dish": "dish/sunsalkkaetipchikin.webp"
+ },
+ "tiramisyumuseukeikeu": {
+  "file": "food/tiramisyumuseukeikeu.webp",
+  "name": "티라미슈무스케이크",
+  "slot": "snack",
+  "size": [
+   334,
+   339
+  ],
+  "names": [],
+  "on": "on/tiramisyumuseukeikeu.webp"
+ },
+ "kongematsaltwigim": {
+  "file": "food/kongematsaltwigim.webp",
+  "name": "콘게맛살튀김",
+  "slot": "side",
+  "size": [
+   458,
+   379
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kongematsaltwigim.webp",
+  "dish": "dish/kongematsaltwigim.webp"
+ },
+ "yogeoteupainpuding": {
+  "file": "food/yogeoteupainpuding.webp",
+  "name": "요거트파인푸딩",
+  "slot": "snack",
+  "size": [
+   345,
+   345
+  ],
+  "names": [],
+  "on": "on/yogeoteupainpuding.webp"
+ },
+ "cheolpandakgalbisogeumgui": {
+  "file": "food/cheolpandakgalbisogeumgui.webp",
+  "name": "철판닭갈비소금구이",
+  "slot": "side",
+  "size": [
+   481,
+   419
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/cheolpandakgalbisogeumgui.webp",
+  "dish": "dish/cheolpandakgalbisogeumgui.webp"
+ },
+ "yubumuchaemakeunguk": {
+  "file": "food/yubumuchaemakeunguk.webp",
+  "name": "유부무채맑은국",
+  "slot": "soup",
+  "size": [
+   367,
+   367
+  ],
+  "names": [],
+  "on": "on/yubumuchaemakeunguk.webp"
+ },
+ "ssamkkaetip": {
+  "file": "food/ssamkkaetip.webp",
+  "name": "쌈깻잎",
+  "slot": "side",
+  "size": [
+   471,
+   254
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/ssamkkaetip.webp",
+  "dish": "dish/ssamkkaetip.webp"
+ },
+ "imjatang": {
+  "file": "food/imjatang.webp",
+  "name": "임자탕",
+  "slot": "soup",
+  "size": [
+   329,
+   329
+  ],
+  "names": [],
+  "on": "on/imjatang.webp"
+ },
+ "orenjijogak": {
+  "file": "food/orenjijogak.webp",
+  "name": "오렌지조각",
+  "slot": "snack",
+  "size": [
+   312,
+   256
+  ],
+  "names": [],
+  "on": "on/orenjijogak.webp"
+ },
+ "syokolrakeureipeukeik": {
+  "file": "food/syokolrakeureipeukeik.webp",
+  "name": "쇼콜라크레이프케익",
+  "slot": "snack",
+  "size": [
+   326,
+   285
+  ],
+  "names": [],
+  "on": "on/syokolrakeureipeukeik.webp"
+ },
+ "sujeyoajeong": {
+  "file": "food/sujeyoajeong.webp",
+  "name": "수제요아정",
+  "slot": "snack",
+  "size": [
+   256,
+   257
+  ],
+  "names": [],
+  "on": "on/sujeyoajeong.webp"
+ },
+ "guundanhobak": {
+  "file": "food/guundanhobak.webp",
+  "name": "구운단호박",
+  "slot": "side",
+  "size": [
+   453,
+   241
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/guundanhobak.webp",
+  "dish": "dish/guundanhobak.webp"
+ },
+ "bunjjasaelreodeu": {
+  "file": "food/bunjjasaelreodeu.webp",
+  "name": "분짜샐러드",
+  "slot": "side",
+  "size": [
+   456,
+   392
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/bunjjasaelreodeu.webp",
+  "dish": "dish/bunjjasaelreodeu.webp"
+ },
+ "maeswipoteito": {
+  "file": "food/maeswipoteito.webp",
+  "name": "매쉬포테이토",
+  "slot": "side",
+  "size": [
+   446,
+   258
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/maeswipoteito.webp",
+  "dish": "dish/maeswipoteito.webp"
+ },
+ "urissalhureikeuchikin": {
+  "file": "food/urissalhureikeuchikin.webp",
+  "name": "우리쌀후레이크치킨",
+  "slot": "side",
+  "size": [
+   364,
+   253
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/urissalhureikeuchikin.webp",
+  "dish": "dish/urissalhureikeuchikin.webp"
+ },
+ "sagwayogeoteusaelreodeu": {
+  "file": "food/sagwayogeoteusaelreodeu.webp",
+  "name": "사과요거트샐러드",
+  "slot": "side",
+  "size": [
+   397,
+   336
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sagwayogeoteusaelreodeu.webp",
+  "dish": "dish/sagwayogeoteusaelreodeu.webp"
+ },
+ "eomukgamjamaeunjorim": {
+  "file": "food/eomukgamjamaeunjorim.webp",
+  "name": "어묵감자매운조림",
+  "slot": "side",
+  "size": [
+   429,
+   324
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/eomukgamjamaeunjorim.webp",
+  "dish": "dish/eomukgamjamaeunjorim.webp"
+ },
+ "galriksoseugamjagui": {
+  "file": "food/galriksoseugamjagui.webp",
+  "name": "갈릭소스감자구이",
+  "slot": "side",
+  "size": [
+   413,
+   279
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/galriksoseugamjagui.webp",
+  "dish": "dish/galriksoseugamjagui.webp"
+ },
+ "chilrisaeutangsu": {
+  "file": "food/chilrisaeutangsu.webp",
+  "name": "칠리새우탕수",
+  "slot": "side",
+  "size": [
+   409,
+   374
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chilrisaeutangsu.webp",
+  "dish": "dish/chilrisaeutangsu.webp"
+ },
+ "agwijiriguk": {
+  "file": "food/agwijiriguk.webp",
+  "name": "아귀지리국",
+  "slot": "soup",
+  "size": [
+   365,
+   365
+  ],
+  "names": [],
+  "on": "on/agwijiriguk.webp"
+ },
+ "saeubao": {
+  "file": "food/saeubao.webp",
+  "name": "새우바오",
+  "slot": "side",
+  "size": [
+   364,
+   314
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/saeubao.webp",
+  "dish": "dish/saeubao.webp"
+ },
+ "yachaegamabokko": {
+  "file": "food/yachaegamabokko.webp",
+  "name": "야채가마보꼬",
+  "slot": "side",
+  "size": [
+   388,
+   372
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/yachaegamabokko.webp",
+  "dish": "dish/yachaegamabokko.webp"
+ },
+ "chyureoseumattang": {
+  "file": "food/chyureoseumattang.webp",
+  "name": "츄러스맛탕",
+  "slot": "side",
+  "size": [
+   465,
+   269
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chyureoseumattang.webp",
+  "dish": "dish/chyureoseumattang.webp"
+ },
+ "dasimamuchaemakeunguk": {
+  "file": "food/dasimamuchaemakeunguk.webp",
+  "name": "다시마무채맑은국",
+  "slot": "soup",
+  "size": [
+   339,
+   339
+  ],
+  "names": [],
+  "on": "on/dasimamuchaemakeunguk.webp"
+ },
+ "salsahusilrisaelreodeu": {
+  "file": "food/salsahusilrisaelreodeu.webp",
+  "name": "살사후실리샐러드",
+  "slot": "side",
+  "size": [
+   470,
+   302
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/salsahusilrisaelreodeu.webp",
+  "dish": "dish/salsahusilrisaelreodeu.webp"
+ },
+ "minidonkkaseusaelreodeu": {
+  "file": "food/minidonkkaseusaelreodeu.webp",
+  "name": "미니돈까스샐러드",
+  "slot": "side",
+  "size": [
+   432,
+   398
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/minidonkkaseusaelreodeu.webp",
+  "dish": "dish/minidonkkaseusaelreodeu.webp"
+ },
+ "maesilganjangkkaetip": {
+  "file": "food/maesilganjangkkaetip.webp",
+  "name": "매실간장깻잎",
+  "slot": "side",
+  "size": [
+   466,
+   323
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/maesilganjangkkaetip.webp",
+  "dish": "dish/maesilganjangkkaetip.webp"
+ },
+ "siraegidoenjangjjim": {
+  "file": "food/siraegidoenjangjjim.webp",
+  "name": "시래기된장찜",
+  "slot": "side",
+  "size": [
+   466,
+   264
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/siraegidoenjangjjim.webp",
+  "dish": "dish/siraegidoenjangjjim.webp"
+ },
+ "tteokissokeomukgui": {
+  "file": "food/tteokissokeomukgui.webp",
+  "name": "떡이쏙어묵구이",
+  "slot": "side",
+  "size": [
+   452,
+   135
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/tteokissokeomukgui.webp",
+  "dish": "dish/tteokissokeomukgui.webp"
+ },
+ "yangnyeomsamgyeopsalbokeum": {
+  "file": "food/yangnyeomsamgyeopsalbokeum.webp",
+  "name": "양념삼겹살볶음",
+  "slot": "side",
+  "size": [
+   468,
+   272
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/yangnyeomsamgyeopsalbokeum.webp",
+  "dish": "dish/yangnyeomsamgyeopsalbokeum.webp"
+ },
+ "jeyukchaesobokeum": {
+  "file": "food/jeyukchaesobokeum.webp",
+  "name": "제육채소볶음",
+  "slot": "side",
+  "size": [
+   463,
+   366
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/jeyukchaesobokeum.webp",
+  "dish": "dish/jeyukchaesobokeum.webp"
+ },
+ "kkokkonurungjitang": {
+  "file": "food/kkokkonurungjitang.webp",
+  "name": "꼬꼬누룽지탕",
+  "slot": "soup",
+  "size": [
+   403,
+   403
+  ],
+  "names": [],
+  "on": "on/kkokkonurungjitang.webp"
+ },
+ "hwanggetang": {
+  "file": "food/hwanggetang.webp",
+  "name": "황게탕",
+  "slot": "soup",
+  "size": [
+   397,
+   397
+  ],
+  "names": [],
+  "on": "on/hwanggetang.webp"
+ },
+ "baeksundaetteokbokeum": {
+  "file": "food/baeksundaetteokbokeum.webp",
+  "name": "백순대떡볶음",
+  "slot": "side",
+  "size": [
+   444,
+   411
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/baeksundaetteokbokeum.webp",
+  "dish": "dish/baeksundaetteokbokeum.webp"
+ },
+ "chamnamulmukmuchim": {
+  "file": "food/chamnamulmukmuchim.webp",
+  "name": "참나물묵무침",
+  "slot": "side",
+  "size": [
+   465,
+   343
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chamnamulmukmuchim.webp",
+  "dish": "dish/chamnamulmukmuchim.webp"
+ },
+ "yachaesamgyeopsalderiyakkimuchim": {
+  "file": "food/yachaesamgyeopsalderiyakkimuchim.webp",
+  "name": "야채삼겹살데리야끼무침",
+  "slot": "side",
+  "size": [
+   479,
+   376
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/yachaesamgyeopsalderiyakkimuchim.webp",
+  "dish": "dish/yachaesamgyeopsalderiyakkimuchim.webp"
+ },
+ "heonigalrikjeongaengisalgui": {
+  "file": "food/heonigalrikjeongaengisalgui.webp",
+  "name": "허니갈릭전갱이살구이",
+  "slot": "side",
+  "size": [
+   470,
+   325
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/heonigalrikjeongaengisalgui.webp",
+  "dish": "dish/heonigalrikjeongaengisalgui.webp"
+ },
+ "somyeonguk": {
+  "file": "food/somyeonguk.webp",
+  "name": "소면국",
+  "slot": "soup",
+  "size": [
+   363,
+   363
+  ],
+  "names": [],
+  "on": "on/somyeonguk.webp"
+ },
+ "algamjabeoteojorim": {
+  "file": "food/algamjabeoteojorim.webp",
+  "name": "알감자버터조림",
+  "slot": "side",
+  "size": [
+   441,
+   325
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/algamjabeoteojorim.webp",
+  "dish": "dish/algamjabeoteojorim.webp"
+ },
+ "mujeolim": {
+  "file": "food/mujeolim.webp",
+  "name": "무절임",
+  "slot": "side",
+  "size": [
+   444,
+   316
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/mujeolim.webp",
+  "dish": "dish/mujeolim.webp"
+ },
+ "saesongiganjangjorim": {
+  "file": "food/saesongiganjangjorim.webp",
+  "name": "새송이간장조림",
+  "slot": "side",
+  "size": [
+   410,
+   363
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/saesongiganjangjorim.webp",
+  "dish": "dish/saesongiganjangjorim.webp"
+ },
+ "kkareubobuldakudong": {
+  "file": "food/kkareubobuldakudong.webp",
+  "name": "까르보불닭우동",
+  "slot": "side",
+  "size": [
+   450,
+   346
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kkareubobuldakudong.webp",
+  "dish": "dish/kkareubobuldakudong.webp"
+ },
+ "galrikkeurimchijeubageteubol": {
+  "file": "food/galrikkeurimchijeubageteubol.webp",
+  "name": "갈릭크림치즈바게트볼",
+  "slot": "snack",
+  "size": [
+   328,
+   318
+  ],
+  "names": [],
+  "on": "on/galrikkeurimchijeubageteubol.webp"
+ },
+ "sujebigyeranjjamppongguk": {
+  "file": "food/sujebigyeranjjamppongguk.webp",
+  "name": "수제비계란짬뽕국",
+  "slot": "soup",
+  "size": [
+   387,
+   387
+  ],
+  "names": [],
+  "on": "on/sujebigyeranjjamppongguk.webp"
+ },
+ "chikindendeo": {
+  "file": "food/chikindendeo.webp",
+  "name": "치킨덴더",
+  "slot": "side",
+  "size": [
+   439,
+   192
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chikindendeo.webp",
+  "dish": "dish/chikindendeo.webp"
+ },
+ "konpeulreikeusaelreodeu": {
+  "file": "food/konpeulreikeusaelreodeu.webp",
+  "name": "콘플레이크샐러드",
+  "slot": "side",
+  "size": [
+   420,
+   373
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/konpeulreikeusaelreodeu.webp",
+  "dish": "dish/konpeulreikeusaelreodeu.webp"
+ },
+ "kongbulgui": {
+  "file": "food/kongbulgui.webp",
+  "name": "콩불구이",
+  "slot": "side",
+  "size": [
+   398,
+   341
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kongbulgui.webp",
+  "dish": "dish/kongbulgui.webp"
+ },
+ "miniseuteuroberipai": {
+  "file": "food/miniseuteuroberipai.webp",
+  "name": "미니스트로베리파이",
+  "slot": "snack",
+  "size": [
+   208,
+   206
+  ],
+  "names": [],
+  "on": "on/miniseuteuroberipai.webp"
+ },
+ "maekomkongnamuldangmyeonmuchim": {
+  "file": "food/maekomkongnamuldangmyeonmuchim.webp",
+  "name": "매콤콩나물당면무침",
+  "slot": "side",
+  "size": [
+   405,
+   357
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/maekomkongnamuldangmyeonmuchim.webp",
+  "dish": "dish/maekomkongnamuldangmyeonmuchim.webp"
+ },
+ "sirieologokchekseu": {
+  "file": "food/sirieologokchekseu.webp",
+  "name": "시리얼오곡첵스",
+  "slot": "snack",
+  "size": [
+   353,
+   313
+  ],
+  "names": [],
+  "on": "on/sirieologokchekseu.webp"
+ },
+ "dubuhobakjjigae": {
+  "file": "food/dubuhobakjjigae.webp",
+  "name": "두부호박찌개",
+  "slot": "soup",
+  "size": [
+   369,
+   369
+  ],
+  "names": [],
+  "on": "on/dubuhobakjjigae.webp"
+ },
+ "kkaetmuk": {
+  "file": "food/kkaetmuk.webp",
+  "name": "깻묵",
+  "slot": "side",
+  "size": [
+   409,
+   278
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kkaetmuk.webp",
+  "dish": "dish/kkaetmuk.webp"
+ },
+ "kongnamuldwaejigogibokeum": {
+  "file": "food/kongnamuldwaejigogibokeum.webp",
+  "name": "콩나물돼지고기볶음",
+  "slot": "side",
+  "size": [
+   457,
+   271
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kongnamuldwaejigogibokeum.webp",
+  "dish": "dish/kongnamuldwaejigogibokeum.webp"
+ },
+ "selpeuchamchimayogimssam": {
+  "file": "food/selpeuchamchimayogimssam.webp",
+  "name": "셀프참치마요김쌈",
+  "slot": "side",
+  "size": [
+   478,
+   326
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/selpeuchamchimayogimssam.webp",
+  "dish": "dish/selpeuchamchimayogimssam.webp"
+ },
+ "sunsaldeungppyeotang": {
+  "file": "food/sunsaldeungppyeotang.webp",
+  "name": "순살등뼈탕",
+  "slot": "soup",
+  "size": [
+   367,
+   367
+  ],
+  "names": [],
+  "on": "on/sunsaldeungppyeotang.webp"
+ },
+ "donyukgimchijorim": {
+  "file": "food/donyukgimchijorim.webp",
+  "name": "돈육김치조림",
+  "slot": "side",
+  "size": [
+   478,
+   295
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/donyukgimchijorim.webp",
+  "dish": "dish/donyukgimchijorim.webp"
+ },
+ "eotteokhaemkkochi": {
+  "file": "food/eotteokhaemkkochi.webp",
+  "name": "어떡햄꼬치",
+  "slot": "side",
+  "size": [
+   404,
+   396
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/eotteokhaemkkochi.webp",
+  "dish": "dish/eotteokhaemkkochi.webp"
+ },
+ "monseuteohuraideuojingeo": {
+  "file": "food/monseuteohuraideuojingeo.webp",
+  "name": "몬스터후라이드오징어",
+  "slot": "side",
+  "size": [
+   431,
+   348
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/monseuteohuraideuojingeo.webp",
+  "dish": "dish/monseuteohuraideuojingeo.webp"
+ },
+ "beurokolrikeuraemimuchim": {
+  "file": "food/beurokolrikeuraemimuchim.webp",
+  "name": "브로콜리크래미무침",
+  "slot": "side",
+  "size": [
+   413,
+   273
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/beurokolrikeuraemimuchim.webp",
+  "dish": "dish/beurokolrikeuraemimuchim.webp"
+ },
+ "sutbulhyanggalbibulgogi": {
+  "file": "food/sutbulhyanggalbibulgogi.webp",
+  "name": "숯불향갈비불고기",
+  "slot": "side",
+  "size": [
+   445,
+   345
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sutbulhyanggalbibulgogi.webp",
+  "dish": "dish/sutbulhyanggalbibulgogi.webp"
+ },
+ "galrikmayosaeu": {
+  "file": "food/galrikmayosaeu.webp",
+  "name": "갈릭마요새우",
+  "slot": "side",
+  "size": [
+   425,
+   241
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/galrikmayosaeu.webp",
+  "dish": "dish/galrikmayosaeu.webp"
+ },
+ "gesaltang": {
+  "file": "food/gesaltang.webp",
+  "name": "게살탕",
+  "slot": "soup",
+  "size": [
+   375,
+   375
+  ],
+  "names": [],
+  "on": "on/gesaltang.webp"
+ },
+ "gochuyangpamuchim": {
+  "file": "food/gochuyangpamuchim.webp",
+  "name": "고추양파무침",
+  "slot": "side",
+  "size": [
+   416,
+   356
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gochuyangpamuchim.webp",
+  "dish": "dish/gochuyangpamuchim.webp"
+ },
+ "tomatotangmyeon": {
+  "file": "food/tomatotangmyeon.webp",
+  "name": "토마토탕면",
+  "slot": "soup",
+  "size": [
+   385,
+   385
+  ],
+  "names": [],
+  "on": "on/tomatotangmyeon.webp"
+ },
+ "haemulmatjuk": {
+  "file": "food/haemulmatjuk.webp",
+  "name": "해물맛죽",
+  "slot": "soup",
+  "size": [
+   377,
+   377
+  ],
+  "names": [],
+  "on": "on/haemulmatjuk.webp"
+ },
+ "meorigogigukbap": {
+  "file": "food/meorigogigukbap.webp",
+  "name": "머리고기국밥",
+  "slot": "soup",
+  "size": [
+   383,
+   383
+  ],
+  "names": [],
+  "on": "on/meorigogigukbap.webp"
+ },
+ "dubugochujangbokeum": {
+  "file": "food/dubugochujangbokeum.webp",
+  "name": "두부고추장볶음",
+  "slot": "side",
+  "size": [
+   455,
+   331
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dubugochujangbokeum.webp",
+  "dish": "dish/dubugochujangbokeum.webp"
+ },
+ "chikinbaken": {
+  "file": "food/chikinbaken.webp",
+  "name": "치킨바켄",
+  "slot": "side",
+  "size": [
+   448,
+   409
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chikinbaken.webp",
+  "dish": "dish/chikinbaken.webp"
+ },
+ "yeolmuyangnyeommuchim": {
+  "file": "food/yeolmuyangnyeommuchim.webp",
+  "name": "열무양념무침",
+  "slot": "side",
+  "size": [
+   440,
+   383
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/yeolmuyangnyeommuchim.webp",
+  "dish": "dish/yeolmuyangnyeommuchim.webp"
+ },
+ "minichokobageteu": {
+  "file": "food/minichokobageteu.webp",
+  "name": "미니초코바게트",
+  "slot": "snack",
+  "size": [
+   340,
+   269
+  ],
+  "names": [],
+  "on": "on/minichokobageteu.webp"
+ },
+ "silchaebokeum": {
+  "file": "food/silchaebokeum.webp",
+  "name": "실채볶음",
+  "slot": "side",
+  "size": [
+   438,
+   356
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/silchaebokeum.webp",
+  "dish": "dish/silchaebokeum.webp"
+ },
+ "urimiluyuweipeo": {
+  "file": "food/urimiluyuweipeo.webp",
+  "name": "우리밀우유웨이퍼",
+  "slot": "snack",
+  "size": [
+   340,
+   263
+  ],
+  "names": [],
+  "on": "on/urimiluyuweipeo.webp"
+ },
+ "naengkongguksu": {
+  "file": "food/naengkongguksu.webp",
+  "name": "냉콩국수",
+  "slot": "soup",
+  "size": [
+   375,
+   375
+  ],
+  "names": [],
+  "on": "on/naengkongguksu.webp"
+ },
+ "jangttokttoki": {
+  "file": "food/jangttokttoki.webp",
+  "name": "장똑똑이",
+  "slot": "side",
+  "size": [
+   422,
+   353
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/jangttokttoki.webp",
+  "dish": "dish/jangttokttoki.webp"
+ },
+ "geonkeuraenberi": {
+  "file": "food/geonkeuraenberi.webp",
+  "name": "건크랜베리",
+  "slot": "snack",
+  "size": [
+   289,
+   278
+  ],
+  "names": [],
+  "on": "on/geonkeuraenberi.webp"
+ },
+ "sosijikkochi": {
+  "file": "food/sosijikkochi.webp",
+  "name": "소시지꼬치",
+  "slot": "side",
+  "size": [
+   351,
+   340
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sosijikkochi.webp",
+  "dish": "dish/sosijikkochi.webp"
+ },
+ "meksikantongsalsaeutako": {
+  "file": "food/meksikantongsalsaeutako.webp",
+  "name": "멕시칸통살새우타코",
+  "slot": "side",
+  "size": [
+   361,
+   348
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/meksikantongsalsaeutako.webp",
+  "dish": "dish/meksikantongsalsaeutako.webp"
+ },
+ "simkungjjimdakboki": {
+  "file": "food/simkungjjimdakboki.webp",
+  "name": "심쿵찜닭볶이",
+  "slot": "side",
+  "size": [
+   445,
+   323
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/simkungjjimdakboki.webp",
+  "dish": "dish/simkungjjimdakboki.webp"
+ },
+ "butgakeudong": {
+  "file": "food/butgakeudong.webp",
+  "name": "붓가케우동",
+  "slot": "soup",
+  "size": [
+   285,
+   285
+  ],
+  "names": [],
+  "on": "on/butgakeudong.webp"
+ },
+ "yogureuteujjujjuba": {
+  "file": "food/yogureuteujjujjuba.webp",
+  "name": "요구르트쭈쭈바",
+  "slot": "snack",
+  "size": [
+   291,
+   356
+  ],
+  "names": [],
+  "on": "on/yogureuteujjujjuba.webp"
+ },
+ "gamjamattang": {
+  "file": "food/gamjamattang.webp",
+  "name": "감자맛탕",
+  "slot": "side",
+  "size": [
+   438,
+   335
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gamjamattang.webp",
+  "dish": "dish/gamjamattang.webp"
+ },
+ "kongnamuljuk": {
+  "file": "food/kongnamuljuk.webp",
+  "name": "콩나물죽",
+  "slot": "soup",
+  "size": [
+   349,
+   349
+  ],
+  "names": [],
+  "on": "on/kongnamuljuk.webp"
+ },
+ "goraebapsirieol": {
+  "file": "food/goraebapsirieol.webp",
+  "name": "고래밥시리얼",
+  "slot": "snack",
+  "size": [
+   363,
+   336
+  ],
+  "names": [],
+  "on": "on/goraebapsirieol.webp"
+ },
+ "gimchidoria": {
+  "file": "food/gimchidoria.webp",
+  "name": "김치도리아",
+  "slot": "rice",
+  "size": [
+   403,
+   360
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gimchidoria.webp"
+ },
+ "pepeoronichiabata": {
+  "file": "food/pepeoronichiabata.webp",
+  "name": "페퍼로니치아바타",
+  "slot": "snack",
+  "size": [
+   371,
+   378
+  ],
+  "names": [],
+  "on": "on/pepeoronichiabata.webp"
+ },
+ "tomatogeotjeoli": {
+  "file": "food/tomatogeotjeoli.webp",
+  "name": "토마토겉절이",
+  "slot": "side",
+  "size": [
+   469,
+   308
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/tomatogeotjeoli.webp",
+  "dish": "dish/tomatogeotjeoli.webp"
+ },
+ "bireumdoenjangmuchim": {
+  "file": "food/bireumdoenjangmuchim.webp",
+  "name": "비름된장무침",
+  "slot": "side",
+  "size": [
+   461,
+   283
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/bireumdoenjangmuchim.webp",
+  "dish": "dish/bireumdoenjangmuchim.webp"
+ },
+ "junghwajeyukbokeummyeon": {
+  "file": "food/junghwajeyukbokeummyeon.webp",
+  "name": "중화제육볶음면",
+  "slot": "side",
+  "size": [
+   471,
+   380
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/junghwajeyukbokeummyeon.webp",
+  "dish": "dish/junghwajeyukbokeummyeon.webp"
+ },
+ "beurokolriyachaebokeum": {
+  "file": "food/beurokolriyachaebokeum.webp",
+  "name": "브로콜리야채볶음",
+  "slot": "side",
+  "size": [
+   425,
+   374
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/beurokolriyachaebokeum.webp",
+  "dish": "dish/beurokolriyachaebokeum.webp"
+ },
+ "egeumoningppangsaendeuwichi": {
+  "file": "food/egeumoningppangsaendeuwichi.webp",
+  "name": "에그모닝빵샌드위치",
+  "slot": "snack",
+  "size": [
+   328,
+   299
+  ],
+  "names": [],
+  "on": "on/egeumoningppangsaendeuwichi.webp"
+ },
+ "dwaejideungppyeogimchijorim": {
+  "file": "food/dwaejideungppyeogimchijorim.webp",
+  "name": "돼지등뼈김치조림",
+  "slot": "side",
+  "size": [
+   418,
+   268
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dwaejideungppyeogimchijorim.webp",
+  "dish": "dish/dwaejideungppyeogimchijorim.webp"
+ },
+ "eomukudonggukmul": {
+  "file": "food/eomukudonggukmul.webp",
+  "name": "어묵우동국물",
+  "slot": "soup",
+  "size": [
+   355,
+   355
+  ],
+  "names": [],
+  "on": "on/eomukudonggukmul.webp"
+ },
+ "geonsaeuaehobaknamul": {
+  "file": "food/geonsaeuaehobaknamul.webp",
+  "name": "건새우애호박나물",
+  "slot": "side",
+  "size": [
+   433,
+   247
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/geonsaeuaehobaknamul.webp",
+  "dish": "dish/geonsaeuaehobaknamul.webp"
+ },
+ "aeneutaribalsamikmuchim": {
+  "file": "food/aeneutaribalsamikmuchim.webp",
+  "name": "애느타리발사믹무침",
+  "slot": "side",
+  "size": [
+   431,
+   308
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/aeneutaribalsamikmuchim.webp",
+  "dish": "dish/aeneutaribalsamikmuchim.webp"
+ },
+ "gwakamolri": {
+  "file": "food/gwakamolri.webp",
+  "name": "과카몰리",
+  "slot": "side",
+  "size": [
+   399,
+   342
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gwakamolri.webp",
+  "dish": "dish/gwakamolri.webp"
+ },
+ "yeonbukeogangjeong": {
+  "file": "food/yeonbukeogangjeong.webp",
+  "name": "연북어강정",
+  "slot": "side",
+  "size": [
+   436,
+   304
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/yeonbukeogangjeong.webp",
+  "dish": "dish/yeonbukeogangjeong.webp"
+ },
+ "saeusalcheonggyeongchaenamul": {
+  "file": "food/saeusalcheonggyeongchaenamul.webp",
+  "name": "새우살청경채나물",
+  "slot": "side",
+  "size": [
+   433,
+   317
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/saeusalcheonggyeongchaenamul.webp",
+  "dish": "dish/saeusalcheonggyeongchaenamul.webp"
+ },
+ "goreugonjolra": {
+  "file": "food/goreugonjolra.webp",
+  "name": "고르곤졸라",
+  "slot": "side",
+  "size": [
+   382,
+   380
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/goreugonjolra.webp",
+  "dish": "dish/goreugonjolra.webp"
+ },
+ "gajidonyukbokeum": {
+  "file": "food/gajidonyukbokeum.webp",
+  "name": "가지돈육볶음",
+  "slot": "side",
+  "size": [
+   444,
+   291
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gajidonyukbokeum.webp",
+  "dish": "dish/gajidonyukbokeum.webp"
+ },
+ "minichokoring": {
+  "file": "food/minichokoring.webp",
+  "name": "미니초코링",
+  "slot": "snack",
+  "size": [
+   266,
+   238
+  ],
+  "names": [],
+  "on": "on/minichokoring.webp"
+ },
+ "neopjeokbulgogigui": {
+  "file": "food/neopjeokbulgogigui.webp",
+  "name": "넙적불고기구이",
+  "slot": "side",
+  "size": [
+   384,
+   257
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/neopjeokbulgogigui.webp",
+  "dish": "dish/neopjeokbulgogigui.webp"
+ },
+ "sansuyubap": {
+  "file": "food/sansuyubap.webp",
+  "name": "산수유밥",
+  "slot": "rice",
+  "size": [
+   338,
+   339
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sansuyubap.webp"
+ },
+ "gajamisunsalyuringi": {
+  "file": "food/gajamisunsalyuringi.webp",
+  "name": "가자미순살유린기",
+  "slot": "side",
+  "size": [
+   434,
+   379
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gajamisunsalyuringi.webp",
+  "dish": "dish/gajamisunsalyuringi.webp"
+ },
+ "heobeusosijigeurinsaelreodeu": {
+  "file": "food/heobeusosijigeurinsaelreodeu.webp",
+  "name": "허브소시지그린샐러드",
+  "slot": "side",
+  "size": [
+   462,
+   269
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/heobeusosijigeurinsaelreodeu.webp",
+  "dish": "dish/heobeusosijigeurinsaelreodeu.webp"
+ },
+ "oridoenjangbulgogi": {
+  "file": "food/oridoenjangbulgogi.webp",
+  "name": "오리된장불고기",
+  "slot": "side",
+  "size": [
+   394,
+   360
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/oridoenjangbulgogi.webp",
+  "dish": "dish/oridoenjangbulgogi.webp"
+ },
+ "majeudong": {
+  "file": "food/majeudong.webp",
+  "name": "마제우동",
+  "slot": "side",
+  "size": [
+   465,
+   340
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/majeudong.webp",
+  "dish": "dish/majeudong.webp"
+ },
+ "gwanjatwigim": {
+  "file": "food/gwanjatwigim.webp",
+  "name": "관자튀김",
+  "slot": "side",
+  "size": [
+   456,
+   322
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gwanjatwigim.webp",
+  "dish": "dish/gwanjatwigim.webp"
+ },
+ "amondeuttangkongjorim": {
+  "file": "food/amondeuttangkongjorim.webp",
+  "name": "아몬드땅콩조림",
+  "slot": "side",
+  "size": [
+   378,
+   332
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/amondeuttangkongjorim.webp",
+  "dish": "dish/amondeuttangkongjorim.webp"
+ },
+ "sutbuldakjorim": {
+  "file": "food/sutbuldakjorim.webp",
+  "name": "숯불닭조림",
+  "slot": "side",
+  "size": [
+   468,
+   294
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sutbuldakjorim.webp",
+  "dish": "dish/sutbuldakjorim.webp"
+ },
+ "gimchinaengguksu": {
+  "file": "food/gimchinaengguksu.webp",
+  "name": "김치냉국수",
+  "slot": "soup",
+  "size": [
+   349,
+   349
+  ],
+  "names": [],
+  "on": "on/gimchinaengguksu.webp"
+ },
+ "rajoyuk": {
+  "file": "food/rajoyuk.webp",
+  "name": "라조육",
+  "slot": "side",
+  "size": [
+   440,
+   379
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/rajoyuk.webp",
+  "dish": "dish/rajoyuk.webp"
+ },
+ "eomuksosijibokeum": {
+  "file": "food/eomuksosijibokeum.webp",
+  "name": "어묵소시지볶음",
+  "slot": "side",
+  "size": [
+   464,
+   259
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/eomuksosijibokeum.webp",
+  "dish": "dish/eomuksosijibokeum.webp"
+ },
+ "sosijipaeseuchyurisaendeu": {
+  "file": "food/sosijipaeseuchyurisaendeu.webp",
+  "name": "소시지패스츄리샌드",
+  "slot": "snack",
+  "size": [
+   335,
+   221
+  ],
+  "names": [],
+  "on": "on/sosijipaeseuchyurisaendeu.webp"
+ },
+ "kodarimusiraegijjim": {
+  "file": "food/kodarimusiraegijjim.webp",
+  "name": "코다리무시래기찜",
+  "slot": "side",
+  "size": [
+   410,
+   381
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kodarimusiraegijjim.webp",
+  "dish": "dish/kodarimusiraegijjim.webp"
+ },
+ "yubutguk": {
+  "file": "food/yubutguk.webp",
+  "name": "유붓국",
+  "slot": "soup",
+  "size": [
+   337,
+   337
+  ],
+  "names": [],
+  "on": "on/yubutguk.webp"
+ },
+ "chijeugamjapumeunsaeu": {
+  "file": "food/chijeugamjapumeunsaeu.webp",
+  "name": "치즈감자품은새우",
+  "slot": "side",
+  "size": [
+   300,
+   336
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chijeugamjapumeunsaeu.webp",
+  "dish": "dish/chijeugamjapumeunsaeu.webp"
+ },
+ "ttangkongbeoteobeurokolrimuchim": {
+  "file": "food/ttangkongbeoteobeurokolrimuchim.webp",
+  "name": "땅콩버터브로콜리무침",
+  "slot": "side",
+  "size": [
+   419,
+   308
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/ttangkongbeoteobeurokolrimuchim.webp",
+  "dish": "dish/ttangkongbeoteobeurokolrimuchim.webp"
+ },
+ "baengeopoyangnyeomgui": {
+  "file": "food/baengeopoyangnyeomgui.webp",
+  "name": "뱅어포양념구이",
+  "slot": "side",
+  "size": [
+   456,
+   296
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/baengeopoyangnyeomgui.webp",
+  "dish": "dish/baengeopoyangnyeomgui.webp"
+ },
+ "jjolboki": {
+  "file": "food/jjolboki.webp",
+  "name": "쫄볶이",
+  "slot": "side",
+  "size": [
+   439,
+   343
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/jjolboki.webp",
+  "dish": "dish/jjolboki.webp"
+ },
+ "reoseukeu": {
+  "file": "food/reoseukeu.webp",
+  "name": "러스크",
+  "slot": "snack",
+  "size": [
+   233,
+   232
+  ],
+  "names": [],
+  "on": "on/reoseukeu.webp"
+ },
+ "biennagamjachaebokeum": {
+  "file": "food/biennagamjachaebokeum.webp",
+  "name": "비엔나감자채볶음",
+  "slot": "side",
+  "size": [
+   424,
+   369
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/biennagamjachaebokeum.webp",
+  "dish": "dish/biennagamjachaebokeum.webp"
+ },
+ "gulrimmandujorim": {
+  "file": "food/gulrimmandujorim.webp",
+  "name": "굴림만두조림",
+  "slot": "side",
+  "size": [
+   433,
+   302
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gulrimmandujorim.webp",
+  "dish": "dish/gulrimmandujorim.webp"
+ },
+ "wanjabuchim": {
+  "file": "food/wanjabuchim.webp",
+  "name": "완자부침",
+  "slot": "side",
+  "size": [
+   306,
+   288
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/wanjabuchim.webp",
+  "dish": "dish/wanjabuchim.webp"
+ },
+ "chapssalkonggimbugak": {
+  "file": "food/chapssalkonggimbugak.webp",
+  "name": "찹쌀콩김부각",
+  "slot": "side",
+  "size": [
+   359,
+   377
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chapssalkonggimbugak.webp",
+  "dish": "dish/chapssalkonggimbugak.webp"
+ },
+ "raiseuchip": {
+  "file": "food/raiseuchip.webp",
+  "name": "라이스칩",
+  "slot": "snack",
+  "size": [
+   385,
+   347
+  ],
+  "names": [],
+  "on": "on/raiseuchip.webp"
+ },
+ "saeusalmujorim": {
+  "file": "food/saeusalmujorim.webp",
+  "name": "새우살무조림",
+  "slot": "side",
+  "size": [
+   437,
+   306
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/saeusalmujorim.webp",
+  "dish": "dish/saeusalmujorim.webp"
+ },
+ "gimchinalchialdeopbap": {
+  "file": "food/gimchinalchialdeopbap.webp",
+  "name": "김치날치알덮밥",
+  "slot": "rice",
+  "size": [
+   372,
+   363
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gimchinalchialdeopbap.webp"
+ },
+ "kkwarigochumatsalbokeum": {
+  "file": "food/kkwarigochumatsalbokeum.webp",
+  "name": "꽈리고추맛살볶음",
+  "slot": "side",
+  "size": [
+   406,
+   325
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kkwarigochumatsalbokeum.webp",
+  "dish": "dish/kkwarigochumatsalbokeum.webp"
+ },
+ "gugukon": {
+  "file": "food/gugukon.webp",
+  "name": "구구콘",
+  "slot": "snack",
+  "size": [
+   335,
+   337
+  ],
+  "names": [],
+  "on": "on/gugukon.webp"
+ },
+ "hanipsogeumgui": {
+  "file": "food/hanipsogeumgui.webp",
+  "name": "한입소금구이",
+  "slot": "side",
+  "size": [
+   425,
+   339
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/hanipsogeumgui.webp",
+  "dish": "dish/hanipsogeumgui.webp"
+ },
+ "donchaejjajangbokeum": {
+  "file": "food/donchaejjajangbokeum.webp",
+  "name": "돈채짜장볶음",
+  "slot": "side",
+  "size": [
+   484,
+   317
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/donchaejjajangbokeum.webp",
+  "dish": "dish/donchaejjajangbokeum.webp"
+ },
+ "makeundongtaejjigae": {
+  "file": "food/makeundongtaejjigae.webp",
+  "name": "맑은동태찌개",
+  "slot": "soup",
+  "size": [
+   397,
+   397
+  ],
+  "names": [],
+  "on": "on/makeundongtaejjigae.webp"
+ },
+ "haemuljjajangbokeumudong": {
+  "file": "food/haemuljjajangbokeumudong.webp",
+  "name": "해물짜장볶음우동",
+  "slot": "side",
+  "size": [
+   478,
+   366
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/haemuljjajangbokeumudong.webp",
+  "dish": "dish/haemuljjajangbokeumudong.webp"
+ },
+ "cheonggukjangdubujjigae": {
+  "file": "food/cheonggukjangdubujjigae.webp",
+  "name": "청국장두부찌개",
+  "slot": "soup",
+  "size": [
+   339,
+   339
+  ],
+  "names": [],
+  "on": "on/cheonggukjangdubujjigae.webp"
+ },
+ "syuseuteuring": {
+  "file": "food/syuseuteuring.webp",
+  "name": "슈스트링",
+  "slot": "side",
+  "size": [
+   393,
+   410
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/syuseuteuring.webp",
+  "dish": "dish/syuseuteuring.webp"
+ },
+ "donburideopbap": {
+  "file": "food/donburideopbap.webp",
+  "name": "돈부리덮밥",
+  "slot": "rice",
+  "size": [
+   401,
+   394
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/donburideopbap.webp"
+ },
+ "geonparaebap": {
+  "file": "food/geonparaebap.webp",
+  "name": "건파래밥",
+  "slot": "rice",
+  "size": [
+   392,
+   379
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/geonparaebap.webp"
+ },
+ "jwiposilchaemuchim": {
+  "file": "food/jwiposilchaemuchim.webp",
+  "name": "쥐포실채무침",
+  "slot": "side",
+  "size": [
+   399,
+   416
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/jwiposilchaemuchim.webp",
+  "dish": "dish/jwiposilchaemuchim.webp"
+ },
+ "ojingeodorajisaengchae": {
+  "file": "food/ojingeodorajisaengchae.webp",
+  "name": "오징어도라지생채",
+  "slot": "side",
+  "size": [
+   427,
+   376
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/ojingeodorajisaengchae.webp",
+  "dish": "dish/ojingeodorajisaengchae.webp"
+ },
+ "kongnamulyangnyeomeomuk": {
+  "file": "food/kongnamulyangnyeomeomuk.webp",
+  "name": "콩나물양념어묵",
+  "slot": "side",
+  "size": [
+   409,
+   369
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kongnamulyangnyeomeomuk.webp",
+  "dish": "dish/kongnamulyangnyeomeomuk.webp"
+ },
+ "ojingeomaeunguk": {
+  "file": "food/ojingeomaeunguk.webp",
+  "name": "오징어매운국",
+  "slot": "soup",
+  "size": [
+   331,
+   331
+  ],
+  "names": [],
+  "on": "on/ojingeomaeunguk.webp"
+ },
+ "angbeoteobokhodu": {
+  "file": "food/angbeoteobokhodu.webp",
+  "name": "앙버터복호두",
+  "slot": "snack",
+  "size": [
+   205,
+   228
+  ],
+  "names": [],
+  "on": "on/angbeoteobokhodu.webp"
+ },
+ "haempokchapbokeum": {
+  "file": "food/haempokchapbokeum.webp",
+  "name": "햄폭찹볶음",
+  "slot": "side",
+  "size": [
+   448,
+   327
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/haempokchapbokeum.webp",
+  "dish": "dish/haempokchapbokeum.webp"
+ },
+ "bokeumgimchiminijjinppang": {
+  "file": "food/bokeumgimchiminijjinppang.webp",
+  "name": "볶음김치미니찐빵",
+  "slot": "snack",
+  "size": [
+   244,
+   236
+  ],
+  "names": [],
+  "on": "on/bokeumgimchiminijjinppang.webp"
+ },
+ "yogeoteumatpuding": {
+  "file": "food/yogeoteumatpuding.webp",
+  "name": "요거트맛푸딩",
+  "slot": "snack",
+  "size": [
+   376,
+   376
+  ],
+  "names": [],
+  "on": "on/yogeoteumatpuding.webp"
+ },
+ "moksalduruchigi": {
+  "file": "food/moksalduruchigi.webp",
+  "name": "목살두루치기",
+  "slot": "side",
+  "size": [
+   459,
+   284
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/moksalduruchigi.webp",
+  "dish": "dish/moksalduruchigi.webp"
+ },
+ "heonibeoteokonrip": {
+  "file": "food/heonibeoteokonrip.webp",
+  "name": "허니버터콘립",
+  "slot": "side",
+  "size": [
+   450,
+   340
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/heonibeoteokonrip.webp",
+  "dish": "dish/heonibeoteokonrip.webp"
+ },
+ "imsilgogumachijeurol": {
+  "file": "food/imsilgogumachijeurol.webp",
+  "name": "임실고구마치즈롤",
+  "slot": "side",
+  "size": [
+   410,
+   259
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/imsilgogumachijeurol.webp",
+  "dish": "dish/imsilgogumachijeurol.webp"
+ },
+ "dasimachohoe": {
+  "file": "food/dasimachohoe.webp",
+  "name": "다시마초회",
+  "slot": "side",
+  "size": [
+   453,
+   309
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dasimachohoe.webp",
+  "dish": "dish/dasimachohoe.webp"
+ },
+ "keurimchijeuchapssaldoneocheu": {
+  "file": "food/keurimchijeuchapssaldoneocheu.webp",
+  "name": "크림치즈찹쌀도너츠",
+  "slot": "snack",
+  "size": [
+   271,
+   251
+  ],
+  "names": [],
+  "on": "on/keurimchijeuchapssaldoneocheu.webp"
+ },
+ "hanugopchanggogijeongol": {
+  "file": "food/hanugopchanggogijeongol.webp",
+  "name": "한우곱창고기전골",
+  "slot": "soup",
+  "size": [
+   357,
+   357
+  ],
+  "names": [],
+  "on": "on/hanugopchanggogijeongol.webp"
+ },
+ "jogisunsaltwigim": {
+  "file": "food/jogisunsaltwigim.webp",
+  "name": "조기순살튀김",
+  "slot": "side",
+  "size": [
+   413,
+   358
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/jogisunsaltwigim.webp",
+  "dish": "dish/jogisunsaltwigim.webp"
+ },
+ "maneuljjongjorim": {
+  "file": "food/maneuljjongjorim.webp",
+  "name": "마늘쫑조림",
+  "slot": "side",
+  "size": [
+   432,
+   283
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/maneuljjongjorim.webp",
+  "dish": "dish/maneuljjongjorim.webp"
+ },
+ "noryangjinkeopbap": {
+  "file": "food/noryangjinkeopbap.webp",
+  "name": "노량진컵밥",
+  "slot": "rice",
+  "size": [
+   405,
+   378
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/noryangjinkeopbap.webp"
+ },
+ "eomukgyeranjeon": {
+  "file": "food/eomukgyeranjeon.webp",
+  "name": "어묵계란전",
+  "slot": "side",
+  "size": [
+   412,
+   380
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/eomukgyeranjeon.webp",
+  "dish": "dish/eomukgyeranjeon.webp"
+ },
+ "gimchimemiljeonbyeonggui": {
+  "file": "food/gimchimemiljeonbyeonggui.webp",
+  "name": "김치메밀전병구이",
+  "slot": "side",
+  "size": [
+   470,
+   265
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gimchimemiljeonbyeonggui.webp",
+  "dish": "dish/gimchimemiljeonbyeonggui.webp"
+ },
+ "guunyakbam": {
+  "file": "food/guunyakbam.webp",
+  "name": "구운약밤",
+  "slot": "snack",
+  "size": [
+   320,
+   301
+  ],
+  "names": [],
+  "on": "on/guunyakbam.webp"
+ },
+ "chikinbap": {
+  "file": "food/chikinbap.webp",
+  "name": "치킨밥",
+  "slot": "rice",
+  "size": [
+   411,
+   277
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chikinbap.webp"
+ },
+ "chikeoripainmuchim": {
+  "file": "food/chikeoripainmuchim.webp",
+  "name": "치커리파인무침",
+  "slot": "side",
+  "size": [
+   443,
+   288
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chikeoripainmuchim.webp",
+  "dish": "dish/chikeoripainmuchim.webp"
+ },
+ "kkotmatsalmechurialbeombeok": {
+  "file": "food/kkotmatsalmechurialbeombeok.webp",
+  "name": "꽃맛살메추리알범벅",
+  "slot": "side",
+  "size": [
+   439,
+   316
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kkotmatsalmechurialbeombeok.webp",
+  "dish": "dish/kkotmatsalmechurialbeombeok.webp"
+ },
+ "algamjakkochitwigim": {
+  "file": "food/algamjakkochitwigim.webp",
+  "name": "알감자꼬치튀김",
+  "slot": "side",
+  "size": [
+   353,
+   342
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/algamjakkochitwigim.webp",
+  "dish": "dish/algamjakkochitwigim.webp"
+ },
+ "ilsikkareseutyu": {
+  "file": "food/ilsikkareseutyu.webp",
+  "name": "일식카레스튜",
+  "slot": "soup",
+  "size": [
+   339,
+   339
+  ],
+  "names": [],
+  "on": "on/ilsikkareseutyu.webp"
+ },
+ "urissaldanpatdoneot": {
+  "file": "food/urissaldanpatdoneot.webp",
+  "name": "우리쌀단팥도넛",
+  "slot": "snack",
+  "size": [
+   328,
+   320
+  ],
+  "names": [],
+  "on": "on/urissaldanpatdoneot.webp"
+ },
+ "chamnamulbap": {
+  "file": "food/chamnamulbap.webp",
+  "name": "참나물밥",
+  "slot": "rice",
+  "size": [
+   390,
+   274
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chamnamulbap.webp"
+ },
+ "putgochuyeolmumulgimchi": {
+  "file": "food/putgochuyeolmumulgimchi.webp",
+  "name": "풋고추열무물김치",
+  "slot": "side",
+  "size": [
+   453,
+   300
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/putgochuyeolmumulgimchi.webp",
+  "dish": "dish/putgochuyeolmumulgimchi.webp"
+ },
+ "jatgimgarumuchim": {
+  "file": "food/jatgimgarumuchim.webp",
+  "name": "잣김가루무침",
+  "slot": "side",
+  "size": [
+   458,
+   360
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/jatgimgarumuchim.webp",
+  "dish": "dish/jatgimgarumuchim.webp"
+ },
+ "galbiyangnyeomdwaejigogigui": {
+  "file": "food/galbiyangnyeomdwaejigogigui.webp",
+  "name": "갈비양념돼지고기구이",
+  "slot": "side",
+  "size": [
+   470,
+   305
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/galbiyangnyeomdwaejigogigui.webp",
+  "dish": "dish/galbiyangnyeomdwaejigogigui.webp"
+ },
+ "yeongeunchapssalgui": {
+  "file": "food/yeongeunchapssalgui.webp",
+  "name": "연근찹쌀구이",
+  "slot": "side",
+  "size": [
+   456,
+   362
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/yeongeunchapssalgui.webp",
+  "dish": "dish/yeongeunchapssalgui.webp"
+ },
+ "kkotsaeuamondeubokeum": {
+  "file": "food/kkotsaeuamondeubokeum.webp",
+  "name": "꽃새우아몬드볶음",
+  "slot": "side",
+  "size": [
+   444,
+   316
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kkotsaeuamondeubokeum.webp",
+  "dish": "dish/kkotsaeuamondeubokeum.webp"
+ },
+ "bomdongdeulkkaejangguk": {
+  "file": "food/bomdongdeulkkaejangguk.webp",
+  "name": "봄동들깨장국",
+  "slot": "soup",
+  "size": [
+   373,
+   373
+  ],
+  "names": [],
+  "on": "on/bomdongdeulkkaejangguk.webp"
+ },
+ "haemuldubuguk": {
+  "file": "food/haemuldubuguk.webp",
+  "name": "해물두부국",
+  "slot": "soup",
+  "size": [
+   371,
+   371
+  ],
+  "names": [],
+  "on": "on/haemuldubuguk.webp"
+ },
+ "kkansyodubu": {
+  "file": "food/kkansyodubu.webp",
+  "name": "깐쇼두부",
+  "slot": "side",
+  "size": [
+   452,
+   321
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kkansyodubu.webp",
+  "dish": "dish/kkansyodubu.webp"
+ },
+ "basaktonggochutwigim": {
+  "file": "food/basaktonggochutwigim.webp",
+  "name": "바삭통고추튀김",
+  "slot": "side",
+  "size": [
+   384,
+   294
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/basaktonggochutwigim.webp",
+  "dish": "dish/basaktonggochutwigim.webp"
+ },
+ "rajeuberideniswi": {
+  "file": "food/rajeuberideniswi.webp",
+  "name": "라즈베리데니쉬",
+  "slot": "snack",
+  "size": [
+   237,
+   230
+  ],
+  "names": [],
+  "on": "on/rajeuberideniswi.webp"
+ },
+ "matmechurial": {
+  "file": "food/matmechurial.webp",
+  "name": "맛메추리알",
+  "slot": "side",
+  "size": [
+   393,
+   215
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/matmechurial.webp",
+  "dish": "dish/matmechurial.webp"
+ },
+ "galtteokgaltteokgui": {
+  "file": "food/galtteokgaltteokgui.webp",
+  "name": "갈떡갈떡구이",
+  "slot": "side",
+  "size": [
+   334,
+   342
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/galtteokgaltteokgui.webp",
+  "dish": "dish/galtteokgaltteokgui.webp"
+ },
+ "siraegigalbijjim": {
+  "file": "food/siraegigalbijjim.webp",
+  "name": "시래기갈비찜",
+  "slot": "side",
+  "size": [
+   408,
+   367
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/siraegigalbijjim.webp",
+  "dish": "dish/siraegigalbijjim.webp"
+ },
+ "halrapinyochijeuchikin": {
+  "file": "food/halrapinyochijeuchikin.webp",
+  "name": "할라피뇨치즈치킨",
+  "slot": "side",
+  "size": [
+   473,
+   284
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/halrapinyochijeuchikin.webp",
+  "dish": "dish/halrapinyochijeuchikin.webp"
+ },
+ "chikeoriorenjimuchim": {
+  "file": "food/chikeoriorenjimuchim.webp",
+  "name": "치커리오렌지무침",
+  "slot": "side",
+  "size": [
+   473,
+   371
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chikeoriorenjimuchim.webp",
+  "dish": "dish/chikeoriorenjimuchim.webp"
+ },
+ "beulraekolribeudalgyalchaesosaelre": {
+  "file": "food/beulraekolribeudalgyalchaesosaelre.webp",
+  "name": "블랙올리브달걀채소샐러드",
+  "slot": "side",
+  "size": [
+   473,
+   370
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/beulraekolribeudalgyalchaesosaelre.webp",
+  "dish": "dish/beulraekolribeudalgyalchaesosaelre.webp"
+ },
+ "guunnan": {
+  "file": "food/guunnan.webp",
+  "name": "구운난",
+  "slot": "side",
+  "size": [
+   426,
+   384
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/guunnan.webp",
+  "dish": "dish/guunnan.webp"
+ },
+ "meoseutadeuyachaemuchim": {
+  "file": "food/meoseutadeuyachaemuchim.webp",
+  "name": "머스타드야채무침",
+  "slot": "side",
+  "size": [
+   419,
+   355
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/meoseutadeuyachaemuchim.webp",
+  "dish": "dish/meoseutadeuyachaemuchim.webp"
+ },
+ "keuraemikongnamulmuchim": {
+  "file": "food/keuraemikongnamulmuchim.webp",
+  "name": "크래미콩나물무침",
+  "slot": "side",
+  "size": [
+   408,
+   326
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/keuraemikongnamulmuchim.webp",
+  "dish": "dish/keuraemikongnamulmuchim.webp"
+ },
+ "samgyeopsalgimchibokeumdeopbap": {
+  "file": "food/samgyeopsalgimchibokeumdeopbap.webp",
+  "name": "삼겹살김치볶음덮밥",
+  "slot": "rice",
+  "size": [
+   419,
+   352
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/samgyeopsalgimchibokeumdeopbap.webp"
+ },
+ "tongdakdarisalgui": {
+  "file": "food/tongdakdarisalgui.webp",
+  "name": "통닭다리살구이",
+  "slot": "side",
+  "size": [
+   455,
+   324
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/tongdakdarisalgui.webp",
+  "dish": "dish/tongdakdarisalgui.webp"
+ },
+ "kkotmatsalmayomuchim": {
+  "file": "food/kkotmatsalmayomuchim.webp",
+  "name": "꽃맛살마요무침",
+  "slot": "side",
+  "size": [
+   440,
+   286
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kkotmatsalmayomuchim.webp",
+  "dish": "dish/kkotmatsalmayomuchim.webp"
+ },
+ "gogumabachike": {
+  "file": "food/gogumabachike.webp",
+  "name": "고구마바치케",
+  "slot": "snack",
+  "size": [
+   241,
+   234
+  ],
+  "names": [],
+  "on": "on/gogumabachike.webp"
+ },
+ "salsapusilri": {
+  "file": "food/salsapusilri.webp",
+  "name": "살사푸실리",
+  "slot": "side",
+  "size": [
+   467,
+   286
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/salsapusilri.webp",
+  "dish": "dish/salsapusilri.webp"
+ },
+ "saeuseutik": {
+  "file": "food/saeuseutik.webp",
+  "name": "새우스틱",
+  "slot": "side",
+  "size": [
+   347,
+   353
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/saeuseutik.webp",
+  "dish": "dish/saeuseutik.webp"
+ },
+ "sukjudubumuchim": {
+  "file": "food/sukjudubumuchim.webp",
+  "name": "숙주두부무침",
+  "slot": "side",
+  "size": [
+   433,
+   391
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sukjudubumuchim.webp",
+  "dish": "dish/sukjudubumuchim.webp"
+ },
+ "jogakjamong": {
+  "file": "food/jogakjamong.webp",
+  "name": "조각자몽",
+  "slot": "snack",
+  "size": [
+   337,
+   330
+  ],
+  "names": [],
+  "on": "on/jogakjamong.webp"
+ },
+ "maneulppanggui": {
+  "file": "food/maneulppanggui.webp",
+  "name": "마늘빵구이",
+  "slot": "snack",
+  "size": [
+   374,
+   347
+  ],
+  "names": [],
+  "on": "on/maneulppanggui.webp"
+ },
+ "ganjajangraiseu": {
+  "file": "food/ganjajangraiseu.webp",
+  "name": "간자장라이스",
+  "slot": "rice",
+  "size": [
+   408,
+   367
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/ganjajangraiseu.webp"
+ },
+ "eorinipchaesosaengchae": {
+  "file": "food/eorinipchaesosaengchae.webp",
+  "name": "어린잎채소생채",
+  "slot": "side",
+  "size": [
+   476,
+   332
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/eorinipchaesosaengchae.webp",
+  "dish": "dish/eorinipchaesosaengchae.webp"
+ },
+ "sanjeokjorim": {
+  "file": "food/sanjeokjorim.webp",
+  "name": "산적조림",
+  "slot": "side",
+  "size": [
+   430,
+   343
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sanjeokjorim.webp",
+  "dish": "dish/sanjeokjorim.webp"
+ },
+ "chikintangsu": {
+  "file": "food/chikintangsu.webp",
+  "name": "치킨탕수",
+  "slot": "side",
+  "size": [
+   468,
+   314
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chikintangsu.webp",
+  "dish": "dish/chikintangsu.webp"
+ },
+ "saeukkochigui": {
+  "file": "food/saeukkochigui.webp",
+  "name": "새우꼬치구이",
+  "slot": "side",
+  "size": [
+   413,
+   373
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/saeukkochigui.webp",
+  "dish": "dish/saeukkochigui.webp"
+ },
+ "haeparimuchim": {
+  "file": "food/haeparimuchim.webp",
+  "name": "해파리무침",
+  "slot": "side",
+  "size": [
+   433,
+   362
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/haeparimuchim.webp",
+  "dish": "dish/haeparimuchim.webp"
+ },
+ "hodugangjeong": {
+  "file": "food/hodugangjeong.webp",
+  "name": "호두강정",
+  "slot": "side",
+  "size": [
+   457,
+   320
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/hodugangjeong.webp",
+  "dish": "dish/hodugangjeong.webp"
+ },
+ "raundeuhaeswibeuraun": {
+  "file": "food/raundeuhaeswibeuraun.webp",
+  "name": "라운드해쉬브라운",
+  "slot": "side",
+  "size": [
+   329,
+   331
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/raundeuhaeswibeuraun.webp",
+  "dish": "dish/raundeuhaeswibeuraun.webp"
+ },
+ "soegogibeoseotbap": {
+  "file": "food/soegogibeoseotbap.webp",
+  "name": "쇠고기버섯밥",
+  "slot": "rice",
+  "size": [
+   386,
+   366
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/soegogibeoseotbap.webp"
+ },
+ "mechurialkechapbokeum": {
+  "file": "food/mechurialkechapbokeum.webp",
+  "name": "메추리알케찹볶음",
+  "slot": "side",
+  "size": [
+   404,
+   307
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/mechurialkechapbokeum.webp",
+  "dish": "dish/mechurialkechapbokeum.webp"
+ },
+ "sunsalgogalbi": {
+  "file": "food/sunsalgogalbi.webp",
+  "name": "순살고갈비",
+  "slot": "side",
+  "size": [
+   426,
+   369
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sunsalgogalbi.webp",
+  "dish": "dish/sunsalgogalbi.webp"
+ },
+ "musilpasaengchae": {
+  "file": "food/musilpasaengchae.webp",
+  "name": "무실파생채",
+  "slot": "side",
+  "size": [
+   390,
+   335
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/musilpasaengchae.webp",
+  "dish": "dish/musilpasaengchae.webp"
+ },
+ "konggogigochujangbokeum": {
+  "file": "food/konggogigochujangbokeum.webp",
+  "name": "콩고기고추장볶음",
+  "slot": "side",
+  "size": [
+   466,
+   310
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/konggogigochujangbokeum.webp",
+  "dish": "dish/konggogigochujangbokeum.webp"
+ },
+ "soegogijjajangudong": {
+  "file": "food/soegogijjajangudong.webp",
+  "name": "쇠고기짜장우동",
+  "slot": "side",
+  "size": [
+   413,
+   401
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/soegogijjajangudong.webp",
+  "dish": "dish/soegogijjajangudong.webp"
+ },
+ "mujangguk": {
+  "file": "food/mujangguk.webp",
+  "name": "무장국",
+  "slot": "soup",
+  "size": [
+   415,
+   415
+  ],
+  "names": [],
+  "on": "on/mujangguk.webp"
+ },
+ "eonyangsikbandalseuteikeu": {
+  "file": "food/eonyangsikbandalseuteikeu.webp",
+  "name": "언양식반달스테이크",
+  "slot": "side",
+  "size": [
+   410,
+   284
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/eonyangsikbandalseuteikeu.webp",
+  "dish": "dish/eonyangsikbandalseuteikeu.webp"
+ },
+ "makeunjejugogiguksu": {
+  "file": "food/makeunjejugogiguksu.webp",
+  "name": "맑은제주고기국수",
+  "slot": "soup",
+  "size": [
+   335,
+   335
+  ],
+  "names": [],
+  "on": "on/makeunjejugogiguksu.webp"
+ },
+ "dakjajangbokeum": {
+  "file": "food/dakjajangbokeum.webp",
+  "name": "닭자장볶음",
+  "slot": "side",
+  "size": [
+   442,
+   279
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dakjajangbokeum.webp",
+  "dish": "dish/dakjajangbokeum.webp"
+ },
+ "chokoaiseukeurimwapeul": {
+  "file": "food/chokoaiseukeurimwapeul.webp",
+  "name": "초코아이스크림와플",
+  "slot": "snack",
+  "size": [
+   352,
+   351
+  ],
+  "names": [],
+  "on": "on/chokoaiseukeurimwapeul.webp"
+ },
+ "konchijeumaneulbaketeubol": {
+  "file": "food/konchijeumaneulbaketeubol.webp",
+  "name": "콘치즈마늘바케트볼",
+  "slot": "snack",
+  "size": [
+   333,
+   333
+  ],
+  "names": [],
+  "on": "on/konchijeumaneulbaketeubol.webp"
+ },
+ "chikeorijeokchaemuchim": {
+  "file": "food/chikeorijeokchaemuchim.webp",
+  "name": "치커리적채무침",
+  "slot": "side",
+  "size": [
+   465,
+   304
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chikeorijeokchaemuchim.webp",
+  "dish": "dish/chikeorijeokchaemuchim.webp"
+ },
+ "chamnamulmaesilcheonggeotjeoli": {
+  "file": "food/chamnamulmaesilcheonggeotjeoli.webp",
+  "name": "참나물매실청겉절이",
+  "slot": "side",
+  "size": [
+   446,
+   295
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/chamnamulmaesilcheonggeotjeoli.webp",
+  "dish": "dish/chamnamulmaesilcheonggeotjeoli.webp"
+ },
+ "sujemanggobananasweikeu": {
+  "file": "food/sujemanggobananasweikeu.webp",
+  "name": "수제망고바나나쉐이크",
+  "slot": "drink",
+  "size": [
+   239,
+   371
+  ],
+  "names": [],
+  "on": "on/sujemanggobananasweikeu.webp"
+ },
+ "sujeeonieonsogeumppangdogeu": {
+  "file": "food/sujeeonieonsogeumppangdogeu.webp",
+  "name": "수제어니언소금빵도그",
+  "slot": "snack",
+  "size": [
+   343,
+   396
+  ],
+  "names": [],
+  "on": "on/sujeeonieonsogeumppangdogeu.webp"
  }
 }
