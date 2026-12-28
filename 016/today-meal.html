@@ -115,6 +115,8 @@ button{background:none;border:0;cursor:pointer;text-align:left;touch-action:mani
 .alg button[aria-pressed=true]{color:#a5331f;font-weight:700;box-shadow:inset 0 -2px #a5331f;border-color:#a5331f}
 em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);font-weight:700;line-height:1.25;color:#a5331f;margin-left:.5em}
 .fd .tag{text-align:center}.in1{display:none}
+/* 알레르기 이름표: 하루 보기 식판에서 고른 것이 든 음식 아래쪽에 작게. 칸보다 길면 두 줄. 음식을 눌러 이름이 뜨면 비킴 */
+.alm{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);width:max-content;max-width:104%;background:#fffdf9;color:#a5331f;border:1.5px solid #a5331f;border-radius:.8em;font-size:clamp(12px,calc(var(--tw)*.023),21px);font-weight:700;line-height:1.2;padding:.08em .5em .14em;text-align:center;word-break:keep-all;pointer-events:none;z-index:1}.fd.on .alm{visibility:hidden}
 .fd .tag small{display:block;font-size:max(.62em,13px);font-weight:500;line-height:1.35;color:var(--sub);white-space:normal;word-break:keep-all;width:max-content;max-width:calc(var(--tw)*.34);margin:auto;text-align:center}
 .foot{font-size:14px;line-height:1.5;color:#54675e;word-break:keep-all}
 
@@ -1446,6 +1448,12 @@ const Meal = (() => {
   let mine = store.get('webapp.meal.mine') || [];                            /* 급식 보기에서 눌러 둔 것: 들어 있는 음식 옆에 이름이 붙음(다른 날·한 주에도) */
   const alAll = d => [...new Set([d, ...(d.dip || [])].flatMap(x => x.al || []))].sort((a, b) => a - b);   /* 곁들인 소스의 번호까지 */
   const mark = d => { const h = alAll(d).filter(n => mine.includes(n)); return h.length ? el('em', 'al', h.map(n => AL[n]).join('·')) : ''; };
+  function label(T, ds, gone, box) {                                          /* 식판 그림에도(2026-12-28 선생님). 한 그림이 여러 음식을 대신하면(rep) 모두 모아서. 둘까지는 이름을, 셋부터는 '난류 외 2' */
+    box.querySelectorAll('.fd').forEach(b => {
+      const d = ds[+b.dataset.i]; if (!d) return; const h = [...new Set([d, ...ds.filter(x => !gone.has(x) && !T.sub.includes(x) && !T.free.includes(x) && T.rep(x) === d)].flatMap(alAll))].filter(n => mine.includes(n)).sort((x, y) => x - y).map(n => AL[n]); if (!h.length) return;
+      const t = el('span', 'alm', h[0]); if (h.length === 2) t.append('·', el('wbr'), h[1]); else if (h.length > 2) t.append(' ', el('span', 'nw', '외 ' + (h.length - 1))); b.append(t); b.setAttribute('aria-label', b.getAttribute('aria-label') + ', 알레르기 ' + h.join(', '));
+    });
+  }
   function allergy(ds) {
     const has = AL.map((_, n) => n).filter(n => n && ds.some(d => [d, ...(d.set || [])].some(x => x.al.includes(n)))), p = el('div', 'alg'); if (!has.length) { p.append(el('span', '', '이 급식표에는 알레르기 표시가 없어요. 학교에 확인해 주세요.')); return p; }
     p.append(el('b', '', '알레르기')); has.forEach(n => { const b = el('button', '', AL[n]); b.setAttribute('aria-pressed', mine.includes(n)); b.onclick = () => { mine = mine.includes(n) ? mine.filter(x => x !== n) : [...mine, n]; store.set('webapp.meal.mine', mine); drawDay(); }; p.append(b); }); return p;
@@ -1515,7 +1523,7 @@ const Meal = (() => {
   function drawDay() {
     const box = $('#day'), me = on(day, kind), ks = kinds(day); box.textContent = '';
     const ds = me ? foods(me) : [], T = tray(ds, true), gone = new Set(T.swap.values()), side = el('div', 'beside n' + (T.extra.length > 4 ? 5 : T.extra.length));
-    T.extra.forEach(d => side.append(food(d, 'beside', T.id(d))));
+    T.extra.forEach(d => side.append(food(d, 'beside', T.id(d)))); if (mine.length) [T.t, side].forEach(x => label(T, ds, gone, x));
     const menu = el('div', 'menu');
     if (note) menu.append(el('p', 'note', note));
     if (ds.length) { const k = el('div', 'kinds'); if (ks.length < 2) k.append(el('h1', '', KIND[kind] || '점심')); else ks.forEach(c => { const b = el('button', '', KIND[c]); b.setAttribute('aria-pressed', c === kind); b.onclick = () => { kind = c; alt = new Set(); draw(); }; k.append(b); }); menu.append(k); }
