@@ -2357,6 +2357,29 @@ const Meal = (() => {
     PrintFit.page('landscape', 10); $('#prtGo').disabled = true; Promise.all(waits).then(() => { goPrint(); window.print(); });
   }
 
+  /* ── 뒤로 가기 ── (2026-12-28 선생님, 사용자 의견) 브라우저의 ←를 누르면 앱을 나가지 않고 한 단계 앞으로: 학습 → 학습 설정 → 급식 → 학교 찾기 → 밖. 출력은 닫힘.
+     화면을 바꾸는 곳은 그대로 두고, 지금 보이는 화면의 깊이(deep)를 보아 방문 기록을 맞춤. 앱 단추로 앞 단계에 가면 기록도 함께 되돌려 ←를 여러 번 누르지 않게 */
+  (() => {
+    const deep = () => { const b = !$('#find').hidden ? 0 : !$('#set').hidden ? 2 : !$('#act').hidden ? 3 : !$('#main').hidden ? 1 : -1; return b < 0 ? b : b + !$('#prt').hidden; };
+    const mark = e => (e && e.meal) || 0;
+    let at = mark(history.state), wait = 0;
+    const put = (n, add) => history[add ? 'pushState' : 'replaceState']({ ...history.state, meal: n }, '');
+    function sync() {
+      const n = deep(); if (wait || n < 0 || n === at) return;
+      try {
+        if (n > at) { while (at < n) put(++at, true); return; }
+        wait = setTimeout(() => { wait = 0; at = deep(); put(at); }, 1500); history.go(n - at);          /* 되돌릴 기록이 없으면 지금 자리에 다시 적음 */
+      } catch (e) {}
+    }
+    addEventListener('popstate', e => {
+      at = mark(e.state); if (wait) { clearTimeout(wait); wait = 0; sync(); return; }
+      if (at && !$('#find').hidden && school) $('#back').onclick();                                       /* 앞으로 가기(→): 학교 찾기에서 보던 급식으로 */
+      while (deep() > at) { if (!$('#prt').hidden) shutPrint(); else if (!$('#act').hidden) { setAdmin(false); if (at === 2) { leave(); openSet(); } else home(); } else if (!$('#set').hidden) { show('main'); draw(); } else openFind(); }
+      sync();
+    });
+    const ob = new MutationObserver(sync); ['main', 'find', 'set', 'act', 'prt'].forEach(k => ob.observe($('#' + k), { attributes: true, attributeFilter: ['hidden'] }));
+  })();
+
   /* ── 시작 ── */
   (async () => {
     school = store.get('webapp.meal.school'); if (!school || !school.s) school = null;
