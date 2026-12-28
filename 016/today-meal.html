@@ -369,6 +369,7 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 body.admin #cover{display:block}
 #dock{display:none;position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:80;max-width:calc(100vw - 24px);overflow-x:auto;touch-action:pan-x;white-space:nowrap;background:#fbfcfa;border-radius:8px;padding:6px;box-shadow:0 2px 10px rgba(20,35,29,.25)}
 body.admin #dock{display:block}
+#doneBtn{display:none;padding:10px 18px 11px;border-radius:999px;background:#fbfcfa;border:1.5px solid var(--math);color:var(--deep);font-size:16px;font-weight:700;line-height:1.2;box-shadow:0 2px 8px rgba(20,35,29,.16)}body.admin #doneBtn{display:block}
 #dock button{padding:9px 13px;border-radius:6px;font-size:16px}
 #dock button.main{background:var(--math);color:#fff}
 #dock .lvs{display:inline-block;margin:0 6px;padding:0 8px 0 12px;border-left:1px solid #c5d0ca;border-right:1px solid #c5d0ca;font-size:15px;color:var(--sub)}
@@ -427,10 +428,12 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   #wk h2{grid-column:1/-1;margin-bottom:10px;font-size:21px;padding-bottom:5px;justify-content:flex-start;gap:10px}
   #wk ul{margin:0}#wk li{font-size:17px;line-height:1.42}
   #find{padding:76px 20px 70px}
-  #find .bg{right:auto;left:50%;top:auto;bottom:70px;width:min(118vw,calc((var(--vh) - 370px)*1.3333));transform:translateX(-50%);opacity:.9}
+  #find .bg{right:auto;left:50%;top:auto;bottom:70px;width:min(118vw,calc((var(--vh) - 465px)*1.3333));transform:translateX(-50%);opacity:.9}
   #set{padding-bottom:86px}
   #find .by{right:20px;bottom:13px;max-width:calc(100vw - 92px);font-size:14px;line-height:1.5;text-align:right}
-  #find.busy .bg,#find.has .bg{display:none}
+  /* 학교를 고른 뒤나 찾는 동안에는 아래가 차므로 제목 오른쪽에 걸쳐 둠. 식판 그림은 어느 크기에서나 보임(2026-12-28 선생님) */
+  #find.busy .bg,#find.has .bg{left:max(246px,58vw);right:auto;top:26px;bottom:auto;width:clamp(176px,50vw,222px);transform:rotate(-7deg);opacity:1;filter:drop-shadow(0 8px 9px rgba(30,45,40,.22))}
+  @media (min-width:600px) and (min-height:860px){#find.has:not(.busy) .bg{left:50%;top:auto;bottom:70px;width:min(92vw,calc((var(--vh) - 660px)*1.3333));transform:translateX(-50%)}}
   .goWrap{padding-left:46px}
   .week .wt{flex:1;text-align:center;padding:18px 0 9px}
 
@@ -582,7 +585,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <button class="opt" data-v="2">2 끌기<span>손가락으로 끌어다 놓습니다. 가까이에만 놓아도 들어갑니다.</span></button>
     <button class="opt" data-v="3">3 쓰거나 말하기<span>요일과 음식 이름을 칸에 쓰거나 마이크에 말합니다.</span></button></div>
     <p class="tip" id="micTip" hidden></p>
-    <p class="tip">하는 동안에도 오른쪽 아래 둥근 단추를 3초 누르면 학생마다 수준을 바꾸거나, 활동을 다시 하거나, 학습지를 뽑거나, 급식 보기로 나갈 수 있습니다.</p></div>
+    <p class="tip">하는 동안에도 오른쪽 아래 둥근 단추를 3초 누르면 학생마다 수준을 바꾸거나, 활동을 다시 하거나, 학습지를 뽑거나, 학습을 끝내고 급식으로 돌아갈 수 있습니다.</p></div>
   <div class="sec"><h2><i>2</i>오늘 할 것</h2><div class="opts" data-m="acts">
     <button class="opt" data-v="day">요일<span>오늘이 무슨 요일인지 찾습니다.</span></button>
     <button class="opt" data-v="fill">식판 채우기<span>오늘 음식을 식판에 담습니다.</span></button>
@@ -609,7 +612,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
 <section id="act" hidden><div id="prog"></div><div id="box" style="height:100%"></div></section>
 <div id="cover"></div>
 <div id="dock">
-  <button class="main" data-a="resume">이어서</button><span class="lvs">수준<button data-lv="1">1 누르기</button><button data-lv="2">2 끌기</button><button data-lv="3">3 쓰거나 말하기</button></span><button data-a="day">요일</button><button data-a="fill">식판 채우기</button><button data-a="care" id="dockCare">조심할 음식</button><button data-a="talk">말하기</button><button data-a="home">급식 보기</button><button data-a="print">출력</button><button data-a="setup">설정</button><button data-a="help">도움말</button>
+  <button class="main" data-a="resume">이어서</button><span class="lvs">수준<button data-lv="1">1 누르기</button><button data-lv="2">2 끌기</button><button data-lv="3">3 쓰거나 말하기</button></span><button data-a="day">요일</button><button data-a="fill">식판 채우기</button><button data-a="care" id="dockCare">조심할 음식</button><button data-a="talk">말하기</button><button data-a="print">출력</button><button data-a="setup">설정</button><button data-a="help">도움말</button>
 </div>
 <section id="prt" role="dialog" aria-modal="true" aria-labelledby="prtH" hidden><div class="in">
   <div class="ptop"><h1 id="prtH" tabindex="-1">학습지 출력</h1><button class="lk" id="prtX">닫기</button></div>
@@ -642,7 +645,8 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   <p><b>이어서</b> — 멈춘 곳부터 계속합니다.</p>
   <p><b>수준</b> — 다음 학생에게 맞는 것을 고르고 ‘이어서’를 누르면, 하던 곳에서 그 수준으로 이어집니다. 이미 담은 음식은 그대로 있습니다.</p>
   <p><b>요일 · 식판 채우기 · 말하기</b> — 그 활동을 처음부터 합니다. 학습은 늘 오늘 날짜와 오늘 급식으로 합니다. 오늘 급식이 없으면 보고 있던 날의 급식으로 합니다.</p>
-  <p><b>출력</b> — 다음 주 급식까지 날을 골라 미리 뽑을 수 있습니다. 오려 붙이기, 식판 색칠하기, 음식 색칠하기 가운데 골라 종이로 뽑습니다. 흐린 글자는 따라 쓰거나 그 위에 카드를 붙입니다. 손힘이 약한 학생은 음식 하나를 한 장에 크게 뽑아 주세요.</p>
+  <p><b>출력</b> — 다음 주 급식까지 날을 골라 미리 뽑을 수 있습니다. 아침 학습지, 오려 붙이기, 식판 색칠하기, 음식 색칠하기 가운데 골라 종이로 뽑습니다. 흐린 글자는 따라 쓰거나 그 위에 카드를 붙입니다. 손힘이 약한 학생은 음식 하나를 한 장에 크게 뽑아 주세요.</p>
+  <p><b>학습 끝내기</b> — 왼쪽 아래에 있습니다. 학습을 마치고 급식 화면으로 돌아갑니다. 앱은 닫히지 않습니다.</p>
   <p><b>조심할 음식</b> — 설정에서 알레르기를 적어 둔 학생이 있고, 그 재료가 든 음식이 나오는 날에만 말하기 앞에 나옵니다. 무엇이 들었는지는 보아서 알 수 없으니 앱이 먼저 알려 줍니다. 학생이 표시를 붙인 뒤 “저는 새우를 못 먹어요. 빼 주세요.”처럼 직접 말해 보게 해 주세요.</p>
   <p>8초가 지나면 한 번 더 말하고, 16초가 지나면 할 곳에 테두리가 생깁니다. 다른 것을 누르거나 다른 데 놓으면 아무 일도 일어나지 않습니다.</p>
   <p><b>이름 듣고 찾기</b> — 이름은 한 번만 말합니다. 큰 글씨로 적힌 이름을 누르면 다시 들려줍니다. 기다리면 짧은 설명으로 귀띔하고, 그다음에는 자리를 알려 줍니다.</p>
@@ -2174,10 +2178,12 @@ const Meal = (() => {
     small();
   }
   const levels = () => document.querySelectorAll('#dock [data-lv]').forEach(b => { const v = b.dataset.lv === opt.lv; b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); });
+  /* 학습 끝내기(2026-12-28 선생님): 앱을 닫지 않고 급식 화면으로. 다른 앱의 공통 '수업 끝내기'(endLesson)는 이 앱에서 쓰지 않음 — 급식을 보다가 잠깐 학습하는 앱이라 */
+  addEventListener('DOMContentLoaded', () => { const b = el('button', '', '학습 끝내기'); b.id = 'doneBtn'; b.type = 'button'; b.onclick = e => { e.stopPropagation(); setAdmin(false); home(); }; ReportLink.corner().append(b); });
   function resume() { setAdmin(false); if (!S.step) return; stop(); S.step(); }
   $('#dock').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return; if (b.dataset.lv) { opt.lv = b.dataset.lv; saveOpt(); levels(); return; }                 /* 수준은 고르기만 하고, 이어서를 누르면 하던 곳에서 그 수준으로 */
-    const a = b.dataset.a; if (a === 'resume') resume(); else if (a === 'help') { $('#help').style.setProperty('--ht', $('#dock').getBoundingClientRect().bottom + 8 + 'px'); $('#help').classList.toggle('open'); } else if (a === 'print') askPrint(); else if (a === 'home') { setAdmin(false); home(); }
+    const a = b.dataset.a; if (a === 'resume') resume(); else if (a === 'help') { $('#help').style.setProperty('--ht', $('#dock').getBoundingClientRect().bottom + 8 + 'px'); $('#help').classList.toggle('open'); } else if (a === 'print') askPrint();
     else if (a === 'setup') { setAdmin(false); leave(); openSet(); } else if (on(day, kind)) { setAdmin(false); begin(a); }
   });
   AdminButton.hold({ isOpen: () => S.admin, canOpen: () => document.body.classList.contains('learn') && !document.body.classList.contains('setup'), open: () => setAdmin(true), close: () => resume() });
@@ -2411,74 +2417,6 @@ window.ReportLink = (function () {
 })();
 </script>
 <script>ReportLink.set({ board: 'https://www.charum.org/webapp', color: '#17766F' });</script>
-<script id="endLesson">
-/* 차름 공통 모듈: 수업 끝내기(endLesson) — 원본은 common/endLesson.js. 앱 안의 <script id="endLesson">는 tools/sync-modules.py가 복사해 넣은 것이라 손으로 고치지 않는다.
-   전자칠판엔 Esc가 없음 → 관리 메뉴를 열면 전체 화면에서 나오고(잠깐 나가기),
-   관리 메뉴에 있는 동안 왼쪽 아래 "⏻ 수업 끝내기"(두 번 눌러야)로 앱을 아예 끝냄: 소리 멈춤 → 저장 신호 → 전체 화면 나감 → 탭 닫기 → 안 닫히면 "수업을 마쳤어요".
-   오류·의견 알리기(reportLink)와 같은 왼쪽 아래 묶음(#chCorner)에서 그 위에 놓여 서로 겹치지 않음.
-   앱이 넘겨 줌: EndLesson.set({ board: 'https://www.charum.org/webapp/59784', when: () => 참/거짓 })
-     board  "차름 게시판으로" 주소     when  관리 메뉴가 열려 있는지(없으면 body에 admin이 붙었을 때)   2026-10-22 처음, 2026-11-25 모듈로 */
-window.EndLesson = (function () {
-  var o = { board: 'https://www.charum.org/webapp', when: null };
-  var ctxs = []; ['AudioContext', 'webkitAudioContext'].forEach(function (n) {
-    var C = window[n]; if (!C || C.__endWrap) return;
-    var W = function () { var c = new (Function.prototype.bind.apply(C, [null].concat([].slice.call(arguments))))(); ctxs.push(c); return c; };
-    W.prototype = C.prototype; W.__endWrap = true; try { window[n] = W; } catch (e) {}
-  });
-  var css = document.createElement('style');
-  css.textContent = '#endBtn{display:none;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;background:#fff;border:1.5px solid #B4473B;color:#9A3328;font:700 14px/1.2 "Noto Sans KR","Apple SD Gothic Neo",sans-serif;box-shadow:0 2px 8px rgba(0,0,0,.1);cursor:pointer;touch-action:none}#endBtn.on{display:inline-flex}#endBtn.sure{background:#B4473B;color:#fff}'
-    + '#endCover{position:fixed;inset:0;z-index:2147483600;background:#F3F1EC;display:flex;align-items:center;justify-content:center;font-family:"Noto Sans KR","Apple SD Gothic Neo",sans-serif;color:#2B3236}'
-    + '#endCover .c{text-align:center;display:flex;flex-direction:column;gap:18px;align-items:center}#endCover h1{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;font-size:44px;margin:0}#endCover p{margin:0;color:#5E676B;font-size:16px}'
-    + '#endCover .r{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}#endCover button,#endCover a{font:700 18px/1 "Noto Sans KR",sans-serif;padding:14px 26px;border-radius:14px;border:1.5px solid #8B979B;background:#fff;color:#2B3236;text-decoration:none;cursor:pointer}#endCover .p{background:#2B3236;color:#fff;border-color:#2B3236}@media print{#endBtn{display:none!important}}';
-  document.head.appendChild(css);
-  function admin() { try { return o.when ? !!o.when() : document.body.classList.contains('admin'); } catch (e) { return false; } }
-  function exitFull() { try { if (document.fullscreenElement) document.exitFullscreen().catch(function () {}); else if (document.webkitFullscreenElement) document.webkitExitFullscreen(); } catch (e) {} }
-  function hush() { try { speechSynthesis.cancel(); } catch (e) {} document.querySelectorAll('audio,video').forEach(function (m) { try { m.pause(); } catch (e) {} }); ctxs.forEach(function (c) { try { c.suspend(); } catch (e) {} }); }
-  function end() {
-    hush(); try { window.dispatchEvent(new Event('pagehide')); } catch (e) {} exitFull();
-    var cv = document.createElement('div'); cv.id = 'endCover';
-    cv.innerHTML = '<div class="c"><h1>수업을 마쳤어요</h1><p>이 창(탭)을 닫아도 됩니다. 하던 것은 이 기기에 저장되어 있습니다.</p><div class="r"><button type="button" class="p" id="endAgain">다시 시작</button><a href="' + o.board + '">차름 게시판으로</a></div></div>';
-    document.body.appendChild(cv);
-    cv.querySelector('#endAgain').onclick = function () { location.reload(); };
-    ['pointerdown', 'click', 'touchstart', 'keydown'].forEach(function (t) { cv.addEventListener(t, function (e) { e.stopPropagation(); });   /* 단추가 받은 뒤 막음(잡는 단계에서 막으면 "다시 시작"까지 막힘, 2026-10-26) */ });
-    setTimeout(function () { try { window.close(); } catch (e) {} }, 150);
-    setInterval(hush, 1000);   /* 늦게 시작한 소리도 멈춤 */
-  }
-  function corner() {
-    if (window.ReportLink) return window.ReportLink.corner();
-    var c = document.getElementById('chCorner');
-    if (!c) { c = document.createElement('div'); c.id = 'chCorner'; c.style.cssText = 'position:fixed;left:12px;bottom:12px;z-index:2147480001;display:flex;flex-direction:column-reverse;align-items:flex-start;gap:8px'; document.body.appendChild(c); }
-    return c;
-  }
-  var was = false, sureT = 0;
-  function tick() {
-    if (!document.body) return;
-    var b = document.getElementById('endBtn');
-    if (!b) {
-      b = document.createElement('button'); b.id = 'endBtn'; b.type = 'button'; b.title = '앱을 끝내요(전체 화면에서 나가고 탭을 닫아요)';
-      b.innerHTML = '<span aria-hidden="true">⏻</span><span class="t">수업 끝내기</span>';
-      b.addEventListener('pointerdown', function (e) {
-        e.preventDefault(); e.stopPropagation();
-        if (!b.classList.contains('sure')) {
-          b.classList.add('sure'); b.querySelector('.t').textContent = '한 번 더 누르면 끝나요'; clearTimeout(sureT);
-          sureT = setTimeout(function () { b.classList.remove('sure'); b.querySelector('.t').textContent = '수업 끝내기'; }, 3000); return;
-        }
-        end();
-      });
-      ['click', 'pointerup'].forEach(function (t) { b.addEventListener(t, function (e) { e.stopPropagation(); }); });
-      corner().appendChild(b);
-    }
-    var a = admin();
-    b.classList.toggle('on', a);
-    if (a && !was) exitFull();   /* 관리 메뉴를 열면 전체 화면에서 나옴(잠깐 나가기) */
-    was = a;
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tick); else tick();
-  setInterval(tick, 400);
-  return { set: function (x) { for (var k in x) o[k] = x[k]; tick(); } };
-})();
-</script>
-<script>EndLesson.set({ board: 'https://www.charum.org/webapp' });</script>
 <script id="usage">
 /* 차름 공통 모듈: 사용 횟수(usage) — 원본은 common/usage.js. 앱 안에서 고치지 말고 고친 뒤 python3 tools/sync-modules.py (2026-11-23)
    앱 번호와 '열림'·'다 함' 횟수만 charum.org/charum-api/usage.php로 보냄. 학생 이름·기록·기기 정보는 보내지 않음.
