@@ -81,7 +81,11 @@ elif cmd == 'put':
     def tag(k, name):
         r = [i for i, s in enumerate(T) if s.strip().startswith('["') and len(e := lk(s) or []) == 4 and e[0] == name]; assert len(r) == 1, ('끝말', name); e = lk(T[r[0]]); e[3] = (e[3] + ' ' + k).strip(); T[r[0]] = re.match(r'\s*', T[r[0]])[0] + json.dumps(e, ensure_ascii=False) + (',' if T[r[0]].rstrip().endswith(',') else '')
     for g in G: [tag(g[0], w) for w in (PC[g[0]].get('ends') or '').split()]
-    i = next(i for i, s in enumerate(T) if '"rules"' in s); T[i + 1:i + 1] = [json.dumps([g[0], PC[g[0]]['rule']], ensure_ascii=False) + ',' for g in G if PC[g[0]].get('rule')]; t = '\n'.join(T); json.loads(t); open(M('match.json'), 'w', encoding='utf-8').write(t)
+    i = next(i for i, s in enumerate(T) if '"rules"' in s); NR = [(g[0], re.compile(PC[g[0]]['rule'])) for g in G if PC[g[0]].get('rule')]   # same이 규칙보다 앞서므로, 새 그림의 이름이 옛 그림에 이어져 있으면 뺌(2026-12-28 보쌈김치)
+    for j in range(next(j for j, s in enumerate(T) if '"same"' in s) + 1, i):
+        e = lk(T[j])
+        if e and len(e) == 2: v = [w for w in e[1].split() if not any(k != e[0] and r.search(w) for k, r in NR)]; T[j] = json.dumps([e[0], ' '.join(v)], ensure_ascii=False) + (',' if T[j].rstrip().endswith(',') else '') if len(v) < len(e[1].split()) else T[j]
+    T[i + 1:i + 1] = [json.dumps([g[0], PC[g[0]]['rule']], ensure_ascii=False) + ',' for g in G if PC[g[0]].get('rule')]; t = '\n'.join(T); json.loads(t); open(M('match.json'), 'w', encoding='utf-8').write(t)
     s = J(M('say.json')); s.update({PC[g[0]]['name']: g[1] for g in G}); save(M('say.json'), s)
     h = P('016/today-meal.html'); H = open(h, encoding='utf-8').read(); a = H.index('ALIKE = ['); b = H.index(']', a); Z = H[a:b]
     for g in G:
