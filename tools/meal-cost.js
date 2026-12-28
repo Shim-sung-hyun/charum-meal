@@ -3204,6 +3204,260 @@ basakkwinkacheu: 돼지앞다리60 밀가루10 식용유5
 bukgyeongsikoribabekyu: 오리고기65
 orenjichilrichikin: 오렌지90 닭고기70 소스10 식용유5
 deungppyeodangmyeonjjim: 돼지갈비95 감자40 당면12 양념5
+dungjitteokssam: 떡40
+chwinamulgeotjeoli: 산나물30 양념5 고춧가루1
+modeumtteokgangjeong: 떡볶이떡30 양념5
+ppyeoeopneundakbal: 닭고기70 양념5
+chamsorajuk: 쌀50 조개살20 당근6
+beulruberisweikeu: 우유150 블루베리15
+mapamechurialbokeum: 메추리알40 돼지앞다리20 소스10
+deungsimkkotsalchapseuteikeu: 소고기40 파프리카12 양파10 소스10
+singimchigimgarujanchiguksu: 국수60 완제품김치30 잔멸치8 조미김2
+pokeuhuraideukkochi: 돼지앞다리40 식용유5
+hanusogogiguk: 콩나물30 무30 소고기25 대파4
+kongnamulsangchumuchim: 콩나물30 상추20 양념5 고춧가루1
+seuteikeutteokmali: 떡볶이떡30 소고기25 양념5
+yangsongigulsoseubokeum: 양송이버섯15 소스10
+yeoneosaelreodeu: 연어35 상추20 양파10
+ssamchujeon: 상추25 부침가루15 식용유5
+sosijigyeranbap: 쌀80 소시지30 달걀20
+yeomtonggui: 닭고기60 양념3
+gasseuopaengiguk: 느타리버섯20 팽이버섯15 쪽파10 유부8
+peseuchyurisosejippang: 빵45 소시지30
+chikeoribaemuchim: 배25 상추20 양념5
+albaegimuchim: 알배추40 배추25 양념5 고춧가루1
+sobulgogisamgakbap: 쌀75 소고기25
+garaetteokgulsoseubokeum: 떡볶이떡30 양파10 소스10 피망8
+agwisalhuraideu: 흰살생선60 식용유5
+chijeudeumppukgyeranboki: 떡볶이떡30 달걀20 치즈12 양념5
+rolkacheu: 돼지앞다리40 식용유5
+sotteokkechapbokeum: 소시지30 떡볶이떡30 소스10
+ojingeochaesochomuchim: 오징어35 오이15 양파10 미나리6 고추장5
+paengimatsaljeon: 어묵20 느타리버섯20 팽이버섯15 부침가루10
+urissalgogumabol: 쌀20 고구마30 식용유5
+gungjungtteokgalbibolchijeugeurata: 돼지앞다리40 치즈12
+ssukgatudonggukmul: 우동면130 산나물30 유부8
+kaokamudeopbap: 쌀80 돼지앞다리45 얼갈이배추15 달걀15 양념5
+janmyeolchibap: 쌀80 잔멸치8
+hanutang: 무30 소고기25 대파4
+yeolmujanchiguksu: 국수60 열무50 완제품김치30 잔멸치8
+donyukchijeutteokbokeum: 돼지앞다리40 떡볶이떡30 치즈12 양념5
+sujemaneulchikin: 닭고기70 소스10 식용유5 마늘4
+ttalgitanghuru: 딸기60
+eolkeunsundubu: 두부35 조개살15 대파4
+yadeuldakbulgogi: 닭고기70 양념5
+beurokolriyachaesaelreodeu: 브로콜리35 상추20 방울토마토12 옥수수캔12
+gajibeoseotobeungui: 가지40 느타리버섯20
+nurungjichapssalbap: 쌀80 찹쌀25
+mukmalraengiyachaemuchim: 묵60 오이15 양파10 양념5
+aseuparageoseu: 브로콜리40
+dubugyeranjijim: 두부35 달걀20
+jikobasikchikinjorim: 닭고기70 떡볶이떡30 양념5
+beurokolribeoseotchomuchim: 브로콜리35 느타리버섯20 고추장5
+gimchieomukguksu: 국수60 완제품김치30 어묵20 조미김2
+marabulgogibunmojasari: 소고기25 당면12 양념5
+memilipnamul: 산나물35 양념3
+obeunkkaseu: 돼지앞다리60 밀가루10
+dwaejiganjangbulbaek: 돼지앞다리40 양념5
+insamjeonboksamgyeguk: 닭고기70 조개살15
+chikeoriyachaemuchim: 양배추20 상추20 당근6 양념5
+sangchudoenjangsoseumuchim: 무30 상추20 소스10 된장5
+tomatobeuruseugeta: 빵30 토마토20
+chipilringkacheu: 돼지앞다리60 치즈12 밀가루10 식용유5
+dwaejigimchigui: 돼지앞다리40 완제품김치30
+juksunmuchim: 산나물35 양념5
+gorokebulgogisaendeuwichi: 빵45 소고기25 양배추20
+geontotoidoenjangmuchim: 해초25 오이15 된장5 양념5
+keuraeptwigim: 꽃게40 밀가루10 식용유5
+aehobakmiljeon: 애호박15 밀가루10 부침가루10
+aiseukakaosyu: 빵30 생크림10 초콜릿8
+dakgogigulsoseubokeum: 닭고기70 느타리버섯20 소스10 피망8
+buldakchijeutteokbokeum: 닭고기70 떡볶이떡30 치즈12 양념5
+ugeojidwaejigogijorim: 돼지앞다리40 삶은나물25 배추25 된장5 양념5
+kkodeuldanmujikkaetipmuchim: 단무지12 깻잎5 고춧가루1
+dakmubulgogi: 닭고기70 무30 양념5
+sutbulpokeudeopbap: 쌀80 돼지앞다리40 소스10 양념5
+gwailtareuteu: 빵30 딸기12 참다래10 생크림10
+yuringichibarou: 돼지앞다리40 찹쌀25 소스10 식용유5 풋고추5 양념5
+peolboki: 떡볶이떡30 양념5
+jjolbaengimuchim: 양배추20 오이15 양념5
+eomukudongjjigae: 우동면100 어묵30 대파4
+kkaenamulbokeum: 산나물30 깻잎5 깨1
+gamjappyeodagwitang: 돼지갈비90 감자40 삶은나물25
+chokochipseolgi: 떡볶이떡30 초콜릿8
+sujebigimchiguk: 완제품김치30 조미김2
+chaesojjinppang: 빵45 양배추10 당근5
+jjeurankokkokchikin: 닭고기70 식용유5
+mukbap: 쌀60 묵60 완제품김치20 조미김1
+sorasalyachaemuchim: 조개살15 오이15 미나리6 고추장5
+deunggalbisiraegijorim: 돼지갈비95 삶은나물25 된장5 양념5
+mapadubugogideopbap: 쌀80 두부35 소고기25
+gajichijeugui: 가지40 토마토20 치즈12 소스10
+chaesokkaemuchim: 시금치35 양배추20 소스10 당근6 깨1
+ueongchaetwigim: 우엉30 식용유5
+konbeoteo: 옥수수캔12 버터6
+soegogitteokbokeum: 떡볶이떡30 소고기25 양념5
+dalgyaldangmyeonbuchim: 당면12 달걀40 부침가루5
+chikeoripachaemuchim: 상추20 양념5 대파4 고춧가루1
+gimgarusigeumchimuchim: 시금치35 조미김2
+tongdeulkkaeoimuchim: 오이15 양념5 들깨4
+nokduchaejeon: 숙주25 완제품김치20 녹두20 부침가루10
+milpoeyunabe: 소고기30 배추35 깻잎5
+dwaejigogigamjabokeum: 돼지앞다리40 감자40 고추장5 양념5
+putgochuojingeoguk: 오징어35 무30 풋고추5
+kkaetipsundubumuchim: 두부35 깻잎5
+guundakgwachaesomuchim: 닭고기70 상추20 양파10
+mucheongsiraegitguk: 무30 삶은나물25 된장5 대파4
+mucheongsiraegijjim: 삶은나물40 된장5 양념5
+dolnamulgeotjeoli: 산나물30 양념5 고춧가루1
+banilrasyu: 빵30 생크림12
+dubuchikin: 닭고기70 두부35 식용유5
+gajisoegogideopbap: 쌀80 가지40 소고기25 양념5
+dakgogigimchijorim: 닭고기70 완제품김치30 배추25
+kkakdukmuchojeoli: 무30
+geomjeongkkaechikin: 닭고기70 식용유5 깨1
+eomukchaemiltteokbokeum: 떡볶이떡30 어묵20 양념5
+deriyakkiyeoneodeopbap: 쌀80 연어35 소스10
+pijamoningppang: 빵40 치즈12 햄10 토마토소스10
+yangbaechussukssam: 양배추20
+yangnyeompapkonchikin: 닭고기70 양념8 식용유5
+beikeonbeurokolrinyokki: 뇨끼50 브로콜리35 베이컨12 생크림10 소스10
+budaehaemgimchibokeum: 소시지30 완제품김치30 햄20
+wolnamssam: 새우20 오이15 파프리카12 당근6
+gyeojachaesomuchim: 양배추20 상추20 오이15 소스10 당근6
+cheongyangpungganjangdakjorim: 닭고기70 풋고추5 양념5
+kaljipdaebakmulgalbi: 돼지갈비95 콩나물30
+beurokolrigamjachaebokeum: 감자40 브로콜리35
+dakgaseumsalchogyeguksu: 국수60 닭고기40 오이15 배10
+keildoenjangmuchim: 상추20 된장5
+moksalyachaebokeum: 돼지목살60 양파10 피망8 당근6 양념5
+bibimmiyeokguksu: 국수60 양념5 마른미역2
+aeneutarisilpachomuchim: 느타리버섯20 양념5
+naengmomilmyeon: 메밀면50 무30 쪽파10 조미김2
+geurinpapayasaengchae: 당근6 양념5
+cheongyanggochueomukmuchim: 어묵20 풋고추5 양념5
+dubusaeuchaesobokeum: 두부35 새우20 양파10 소스10 피망8
+mujangajjibokeum: 무30
+jeonwonsiksutbulgui: 돼지앞다리40 양념5
+seumokeuhaemyachaejeon: 햄20 부침가루10 부추8 당근6
+cheonggyeongchaedubutang: 두부35 얼갈이배추25 느타리버섯20
+hobakbaechujjigae: 두부35 배추25 애호박15 된장5
+gungjungtteokjjim: 떡볶이떡40 소고기25 표고버섯10 당근6 양념5
+orihunjeeonieonsaelreodeu: 오리고기65 상추20 양파10 소스10
+tongoksusutendeo: 닭고기60 옥수수캔12 식용유5
+chipolreswirimpeukacheu: 새우45 밀가루10 식용유5 소스10
+kongbijitang: 삶은콩비지60 돼지앞다리30 완제품김치30
+wapeulsaendeu: 빵40 딸기12 생크림10
+dubumakeunjangguk: 두부35 느타리버섯20 팽이버섯15 쪽파10
+nugakeuraekeo: 과자25 우유5
+karebutadong: 쌀80 돼지앞다리40 양파10 카레가루6 양념5
+oiyujacheongsaelreodeu: 오이15
+banmaritongdakgui: 닭고기150
+baeknyeonchomukmuchim: 묵60 양념5
+tanduridakbokeum: 닭고기70 양파10 피망8 양념5
+jinmibaemuchim: 오징어35 배25 고추장5 양념5
+bujigaenginamulbap: 쌀80 산나물30
+tanduritongdakdarigui: 닭고기70 양념5
+yujadanmujinaengchae: 무30 어묵20 오이15 단무지12 소스10
+saeujeon: 새우40 달걀10 부침가루5
+miniromeinmuchim: 상추20 양념5 고춧가루1
+keuraemisukjubokeum: 숙주25 어묵20
+rureoupandeopbap: 쌀80 돼지앞다리40 양념5
+daemansikgogitwigim: 돼지앞다리50 밀가루10 식용유5
+bulnakgopchangbokeum: 곱창45 소고기25 낙지25 양념5
+hambageudong: 쌀80 소고기40 달걀50 소스10
+ttalgikokopongdangeideu: 주스160 딸기15 젤리10
+gamjakeureonchiring: 감자40 식용유5
+marakeurimsaeubol: 새우20 생크림10 소스10
+geurinyogeoteusaelreodeu: 포도50 떠먹는요거트20 오이15
+minisaradappang: 빵45 감자40 오이15
+heukdangdanggokkochi: 떡45 소스8
+dwaejigogihuraideutwigim: 돼지앞다리40 식용유5
+gochunamulmuchim: 산나물30 풋고추5 양념5
+saesongideulkkaebokeumtang: 새송이버섯25 느타리버섯20 들깨4
+gamjagogumabeombeok: 고구마45 감자40 옥수수캔12
+kkokkosoborodeopbap: 쌀80 닭고기30 달걀30 부추5
+ojingeotongsalkkochi: 오징어35
+gamjabeikeonobeungui: 감자40 베이컨12
+kkokkoseuteikeu: 닭고기80 양파10 소스10
+hanchiyeongyangbuchusaelreodeu: 오징어35 부추15 드레싱8
+dubuhaemkarejorim: 감자40 두부35 햄20 소스10 카레가루6
+chamnamuldoenjanggeotjeoli: 산나물30 된장5 양념5
+dongraesorajukkumichomuchim: 주꾸미45 조개살15 오이15 고추장5
+maneuldakgogitteokgangjeong: 닭고기70 떡볶이떡30 식용유5 양념5 마늘4
+yangsongideulkkaetang: 양송이버섯15 부추8 들깨4
+moningppangjambongboereu: 빵45 햄20 버터6
+danpatsikppangtwigim: 빵40 팥10 식용유5
+deungchonsikbeoseotsyabeu: 느타리버섯40 소고기25 미나리6 양념5
+doenjangdeopbap: 쌀80 두부35 애호박15 소스10 된장5
+yubuyangnyeombap: 쌀80 유부8 양념5
+danhobakamondeujorim: 단호박50 양념5 견과4
+gammalraengigyeongwaryubokeum: 견과4
+chikobachibap: 쌀80 떡볶이떡30 양념5
+dakgogihunjemussam: 닭고기70 무30
+jikobolrabokeummyeon: 라면사리60 양념5
+keurimchijeupeseuchyuri: 빵45 치즈12 생크림10
+eomukmaganjangjorim: 어묵20 양념5
+ilbonsikchaesojeolim: 무20 오이20 가지20
+saesongibeoseotdonyukjangjorim: 돼지앞다리40 새송이버섯25 느타리버섯20 양념5
+sundubuhwangtaeguk: 두부35 쪽파10 황태포10
+bananayachaesaelreodeu: 바나나30 사과25 상추20 드레싱8
+jjamppongsyaomandu: 만두60
+kondipingsunsalbabekyu: 닭고기70 치즈12 옥수수캔12 소스5
+jejuuyubeoteosaendeu: 과자25 버터6 생크림5
+gungjungtteokjorim: 떡볶이떡30 소고기25 느타리버섯20 양념5
+bulgogisaendeuwichi: 빵45 소고기25 상추20 치즈12
+amondeutwiil: 과자20 견과6
+neutariyachaebokeum: 느타리버섯20 양파10 피망8 당근6
+modeumhaembokeum: 소시지30 햄20 양파10 피망8
+maneuldonyukbulgogi: 돼지앞다리45 양념5 마늘4
+yusanseul: 새우20 해초10 표고버섯10 돼지앞다리20 소스10
+basakbeibikeuraeptwigim: 꽃게30 식용유5
+eomuktteokjorim: 떡볶이떡30 어묵20 양념5
+dechinojingeomulhoe: 오징어35 배25 오이15 양념5
+hanugamjadalgyalguk: 감자40 소고기25
+saeubolgangjeong: 새우20 양념5
+bossammumalraengigimchigeotjeoli: 완제품김치30 무30 배추25 양념5
+syurekbap: 쌀80 시금치35
+yonggwayogeoteusaelreodeu: 포도40 떠먹는요거트30
+soegogisukjumuchim: 소고기25 숙주25 미나리6 양념5
+gamjayakgochujangbokeum: 감자40 소고기25 고추장5
+maekomdonyukchijeuobeungui: 돼지앞다리40 치즈12 양념5
+sotteoksotteokjorim: 소시지30 떡볶이떡30 양념5
+beulruberitareuteu: 빵30 블루베리12 생크림8
+algamjayeotjangjorim: 감자40 양념5
+dubusukhoedonyukgimchibokeum: 돼지앞다리40 두부35 완제품김치30
+meowichomuchim: 산나물30 고추장5
+haejangguk: 콩나물30 삶은나물25 된장5 대파4
+moksamgyeopsangchu: 돼지목살70 상추20
+dotorijeon: 완제품김치30 부침가루10 부추8
+ureongsalgosarideulkkaejjim: 삶은나물25 조개살15 들깨4
+ssamchudoenjangmuchim: 상추35 된장5
+keijunchikinbeombeok: 닭고기60 감자20 소스10 식용유5
+heukdwaejisogeumgui: 돼지앞다리40
+jjangttungeotang: 삶은나물25 대파4 들깨4
+gesaloinaengchae: 어묵20 오이15 소스10
+bihukkaseu: 소고기70 밀가루10 식용유5
+tongyeongjangeotangsu: 장어55 소스10 식용유5
+agigochujjim: 밀가루10 풋고추5 양념5
+eomuktteokhaembokeum: 떡볶이떡30 어묵20 햄20 고추장5 양념5
+aeneutarissukgatmuchim: 산나물30 느타리버섯20
+beurokolrialgamjagui: 감자40 브로콜리35
+saesongibeoseottwigim: 새송이버섯25 느타리버섯20 식용유5
+bajilhyangdalgogigui: 흰살생선60 양념3
+maekomsataetteokbokeum: 돼지앞다리40 떡볶이떡30 양념5
+oksusukongeuratang: 옥수수캔12 치즈12 소스10
+beoljipsamgyeopdwaekoba: 돼지삼겹살65 떡볶이떡30 양념5
+tongbaechusukchae: 산나물30 배추25 된장5
+paengibeoseotyubuudonggukmul: 우동면130 느타리버섯20 팽이버섯15 쪽파10 유부8
+heobeugajigui: 가지40
+seupaemdubugimchijjim: 두부35 완제품김치30 햄20
+gungjungkkaetipyukjeon: 소고기40 깻잎5 달걀10 부침가루5
+eomukbeoseotjorim: 어묵20 느타리버섯20 표고버섯10 양념5
+beoseotderidakgui: 닭고기70 느타리버섯20 소스10
+modumyachaebokeum: 양배추20 느타리버섯20 애호박15 당근6
+hwangtaechaetwigim: 황태포10 식용유5
+oichamoeyujacheongmuchim: 오이30 참외20 양념5
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
