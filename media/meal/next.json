@@ -2216,12 +2216,6 @@
    "note": "PROMPTS-016-food-75.txt",
    "pieces": [
     {
-     "id": "taegeukgikacheu",
-     "name": "태극기카츠",
-     "kind": "side",
-     "rule": "^태극기카츠$"
-    },
-    {
      "id": "minikeurungji",
      "name": "미니크룽지",
      "kind": "snack",
@@ -2568,18 +2562,6 @@
    "note": "PROMPTS-016-food-76.txt",
    "pieces": [
     {
-     "id": "aiseukeurimchyureoseu",
-     "name": "아이스크림츄러스",
-     "kind": "snack",
-     "rule": "^(아이스크림츄러스)$"
-    },
-    {
-     "id": "paesyeonhureucheu",
-     "name": "패션후르츠",
-     "kind": "snack",
-     "rule": "^(패션후르츠)$"
-    },
-    {
      "id": "keuriseupidubutwigim",
      "name": "크리스피두부튀김",
      "kind": "side",
@@ -2823,12 +2805,6 @@
    "kind": "side",
    "note": "PROMPTS-016-food-76.txt",
    "pieces": [
-    {
-     "id": "amondeubaengeopojorim",
-     "name": "아몬드뱅어포조림",
-     "kind": "side",
-     "rule": "^(아몬드뱅어포조림|뱅어포조림)$"
-    },
     {
      "id": "golbaengigonyakmuchim",
      "name": "골뱅이곤약무침",
@@ -12384,6 +12360,38 @@
      "rule": "^오이참외유자청무침$"
     }
    ]
+  },
+  {
+   "n": 1329,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-89.txt",
+   "pieces": [
+    {
+     "id": "taegeukgikacheu",
+     "name": "태극기카츠",
+     "kind": "side",
+     "rule": "^태극기카츠$"
+    },
+    {
+     "id": "amondeubaengeopojorim",
+     "name": "아몬드뱅어포조림",
+     "kind": "side",
+     "rule": "^(아몬드뱅어포조림|뱅어포조림)$"
+    },
+    {
+     "id": "paesyeonhureucheu",
+     "name": "패션후르츠",
+     "kind": "snack",
+     "rule": "^패션후르츠$"
+    },
+    {
+     "id": "aiseukeurimchyureoseu",
+     "name": "아이스크림츄러스",
+     "kind": "snack",
+     "rule": "^아이스크림츄러스$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -12416,5 +12424,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 1328
+ "last": 1329
 }
