@@ -8,7 +8,9 @@ media/meal/food의 음식 그림을 Cloudflare Workers AI(FLUX.2 klein)로 검�
   next   {try, ink, src, date} 새 사진으로 다시 그린 도안(line/next/<id>.webp). 선생님이 고르실 때까지 앱은 쓰던 도안(ok)을 임시로 씀.
          --mark ok=이면 새것이 그 자리로 가고 옛 도안은 보관함(media/archive), redo=면 새것만 다시 그림, no=면 둘 다 안 씀
 아직 가지런한 옛 사진(반찬·밥 가운데 index.json "nat" 없음)과 "stiff"인 것, 새 그림을 부탁해 둔 것(next.json)은 새 사진이 올 때까지 그리지 않음 — 곧 다시 그려야 하므로.
-차례는 media/meal/line/order.json(자주 나오는 음식 먼저), 거기 없는 새 음식은 그 뒤.
+그리는 것은 **실제 급식 식판에 올라오는 사진만**(2026-12-28 선생님: 두 번 일하지 않게). 모아 둔 급식(menu-names.json)을 앱처럼 읽어 셈(meal-missing.js --used) → 한 번도 안 나온 사진은 건너뛰고, 많이 나온 것부터.
+새로 받은 사진도 급식에 나오면 저절로 들어감. 안 쓰기(no)로 고르신 것은 사진이 새것으로 바뀌기 전에는 다시 그리지 않음.
+처음 그릴 것이 얼마 안 남으면 node tools/meal-missing.js --fetch로 새 급식을 모아 올림(철이 바뀌면 나오는 음식도 달라짐).
 .github/workflows/meal-line.yml이 날마다 한 번, 그날 남은 무료 사용량만큼 돌린다(차면 멈추고 다음 날 이어서). 순서: 사진이 바뀐 것·다시 그릴 것 → 처음 그리는 것.
 선생님은 tools/meal-line.html에서 보고 고른 글을 Claude에게 주고, Claude가 --mark로 적는다.
   CF_ACCOUNT_ID=... CF_API_TOKEN=... python3 tools/meal-line.py [--max 80] [--ids a,b]
@@ -163,6 +165,13 @@ def unframe(g, sol=.8):
     return h
 
 
+def used():
+    """실제 급식에 나온 사진과 횟수. 셈하지 못하면 아무거나 그리지 않고 멈춤"""
+    r = subprocess.run(['node', '--max-old-space-size=1500', os.path.join(ROOT, 'tools', 'meal-missing.js'), '--used'], capture_output=True, text=True)
+    if r.returncode or not r.stdout.strip(): sys.exit('급식에 나온 그림을 세지 못해 그리지 않음: ' + r.stderr[-400:])
+    return json.loads(r.stdout)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--max', type=int, default=200); ap.add_argument('--ids', default='')
@@ -193,7 +202,7 @@ def main():
             for _ in range(int(n or 1)): g = unframe(g)
             im, ink = tidy(Image.fromarray(g)); put(im, f); o.update(ink=ink, state='new'); o['try'] += 1; print('테두리 지움', k, ink)
         save(); return
-    order = [k for k in J(os.path.join(D, 'order.json'), []) if k in X]; seen = set(order); order += [k for k in X if k not in seen]
+    U = used(); order = sorted((k for k in X if U.get(k)), key=lambda k: -U[k])      # 식판에 올라오는 것만, 많이 나온 차례
     now = {k: src(X[k]) for k in order}
     def why(k):
         e = L.get(k); n = e and e.get('next')
@@ -205,7 +214,8 @@ def main():
     W = {k: why(k) for k in order}; todo = [k for k in order if W[k] in ('처음', '사진 바뀜', '다시')]
     todo.sort(key=lambda k: W[k] == '처음')                              # 다시 그릴 것 먼저
     if a.ids: todo = [k for k in a.ids.split(',') if k in X]
-    print(f'남은 음식 {len(todo)}가지 / 모두 {len(X)}가지 —', ', '.join(f'{w} {sum(v == w for v in W.values())}' for w in ('사진 바뀜', '다시', '처음', '새 사진 기다림')), f'· 도안은 있지만 사진이 곧 바뀔 것 {sum(wait(k, X[k]) and not W[k] for k in order)}')
+    print(f'남은 음식 {len(todo)}가지 / 식판에 올라오는 것 {len(order)}가지(안 올라와 건너뜀 {len(X) - len(order)}) —', ', '.join(f'{w} {sum(v == w for v in W.values())}' for w in ('사진 바뀜', '다시', '처음', '새 사진 기다림')), f'· 도안은 있지만 사진이 곧 바뀔 것 {sum(wait(k, X[k]) and not W[k] for k in order)}')
+    if sum(v == '처음' for v in W.values()) < 200: print('처음 그릴 것이 얼마 안 남음 — meal-missing.js --fetch로 새 급식을 모아 주세요')
     if a.left: return
     acc, tok = os.environ.get('CF_ACCOUNT_ID', '').strip(), os.environ.get('CF_API_TOKEN', '').strip()
     if not acc or not tok: print('CF_ACCOUNT_ID·CF_API_TOKEN이 없음 — 쉬어 감'); return

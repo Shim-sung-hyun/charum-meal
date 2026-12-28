@@ -9,6 +9,7 @@
    node tools/meal-missing.js --old [--top 44]   아직 가지런하고 꽉 찬 그림(반찬·밥은 옛것 모두, 국과 새로 받은 반찬은 index.json "stiff": 1인 것) — 오늘에서 가까운 날 메뉴부터. 날마다 부탁하는 것의 절반은 여기서(2026-12-25 선생님). 새 말로 받아 넣은 것은 index.json "nat": 1
    node tools/meal-missing.js --plan 13   다음 묶음 고르기: 없는 음식 13장(52가지)·바꾸기 13장(52가지)을 오늘에서 가까운 날부터(2026-12-26 선생님: 자주 나오는 것보다도). 안 받은 것과 새로 쓸 것(✎)을 섞어 보임 → 안 받은 것은 meal-prompt.py --list로 글을 다시 꺼냄
    node tools/meal-missing.js --wait   부탁해 두고 아직 안 받은 음식 — 오늘에서 가까운 날부터
+   node tools/meal-missing.js --used   모은 급식에서 식판에 실제로 올라온 그림과 횟수 {id: 몇 번} — 색칠 당번(meal-line.py)이 이것만 그림(2026-12-28 선생님)
    node tools/meal-missing.js --schools    학교 번호 목록 만들기(media/meal/schools.json, 이름은 안 적음). 나이스는 키가 없으면 한 번에 다섯 곳까지, 쪽 번호는 안 먹힘 → 이름 글자를 바꿔 가며 찾음
    node tools/meal-missing.js --fetch 60 20261228 [20261221 …]   갈래마다 학교 60곳씩 새로 골라 그 주(월요일) 점심을 받아 모음(같은 학교·같은 주는 한 번만)
    모은 것 media/meal/menu-names.json {날: {날짜: {음식: 몇 번}}, 이름: 두 달 지난 것을 합친 것} — 학교 이름은 적지 않음. NODE_USE_ENV_PROXY=1이 있어야 나이스에 닿음 */
@@ -98,6 +99,7 @@ if (require.main === module) (async () => {
   if (A[0] === '--blocked') return blocked();
   if (A[0] === '--old') return old();
   if (A[0] === '--wait') return waiting();
+  if (A[0] === '--used') { Meal.set(M, X); const c = {}; for (const [raw, n] of Object.entries(counts())) for (const k of new Set(Meal.parse([raw]).flatMap(d => [d, ...(d.or || [])]).map(d => d.pic).filter(Boolean))) c[k] = (c[k] || 0) + n; return console.log(JSON.stringify(c)); }
   if (A[0] === '--plan') return plan(+A[1] || 13);
   const tr = A.flatMap((x, i) => x === '--try' ? [A[i + 1]] : []), pend = J('media/meal/next.json').sheets.flatMap(s => s.pieces.filter(p => p.rule).map(p => { X[p.id] = X[p.id] || { slot: p.kind || s.kind, name: p.name, ends: p.ends }; return [p.id, p.rule]; }));
   if (tr.length) { const q = report([...tr.map((r, i) => ['try' + i, r]), ...pend, ...RU].map(r => (r[0].startsWith('try') && (X[r[0]] = { slot: 'side', name: '' }), r))); tr.forEach((r, i) => console.log(r, '→', Object.entries(q.by['try' + i] || {}).sort((x, y) => y[1] - x[1]).map(x => x.join(' ')).join(', '))); return; }
