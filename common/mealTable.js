@@ -101,6 +101,8 @@ const Meal = (() => {
   const TAIL = /(?:김치|주스|쥬스|우유|음료|짬뽕|붕어빵|찐빵|호빵|요구르트|요거트|아이스크림|마카롱|롤케이크|롤케익)$/, LEAF = /^(?:배추|총각|알타리|열무|깻잎|갓|쪽?파|부추|오이|고들빼기|무|백|봄동|얼갈이|나박|맛|포기|무말랭이)$/;
   const WITH = /(?:사리|당면|소면|치면|치즈|후리[카가]케|^라이스|^[짜자]장|^난|꽃빵|옹심이|새알심?|^꽃잎?떡|^치즈떡|^마시멜로우?|^누룽지|^유부|^순두부)$/;                                 /* 늘 앞 음식에 딸리는 것 */
   const LOOSE = /^(?:(?:중화|옥수수|뉴진|쌀|생|우동|라|칼국수|파스타|메밀)?면|우동|쌀국수|칼국수|국수)$/, with2 = (x, y) => WITH.test(bare(y.name)) || LOOSE.test(bare(y.name)) && (x.slot === 'soup' || /(?:갈비|볶음|찜|찜닭|두루치기|불고기|전골|샤브샤브|구이|치킨|바베큐|스테이크)$/.test(bare(x.name)));      /* '나가사끼짬뽕/우동', '닭갈비&우동' */
+  const TWO = /^(?:음료|국|죽|면|빵|케이크|떡|피자|까스|치킨|꼬치|아이스크림|단것볼)$/;   /* '초코우유&딸기우유'처럼 같은 음식 두 가지를 &로 이으면 고르기(2026-12-28 선생님). 튀김·전·구이·과일·나물은 함께 담는 일이 많아 그대로 */
+  const TOPPING = /(?:불고기|갈비|고르곤(?:졸라)?|콤비네이션|페퍼로니|포테이토|마르게[리르]타|슈프림|하와이안|디아볼라|[가-힣]치즈|^치즈)$/;   /* '나폴리직화불고기&고르곤피자' → 피자 두 가지. '갈릭&더블치즈피자'처럼 앞말이 맛뿐이면 한 이름 */
   const group = d => KIMCHI.test(d.name) ? '김치' : NOODLE.has(d.pic || d.kind) ? '면' : d.slot === 'rice' ? '밥' : /죽$/.test(bare(d.name)) ? '죽' : d.slot === 'soup' ? '국' : d.slot === 'drink' ? '음료' : endOf(d.name) || d.kind;
   function names(n, pick, must) {   /* 이름 글 하나 → [[이름, 고를 다른 이름들], …] */
     n = n.replace(/^(?:우유|음료|주스|과일|김치|후식|간식|디저트)\d*\s*-\s*(?=.*[/&,])/, '').replace(/^([가-힣\s]*찜닭)\s*[&/,]\s*[가-힣]{0,3}분모자(?:당면|사리)?$/, '분모자 $1');
@@ -115,6 +117,7 @@ const Meal = (() => {
     let q = p0.filter(([x]) => (/[가-힣a-zA-Z]{2}/.test(x) || /^[귤배감김밥떡빵묵전쌈회죽국면난윙무]$/.test(x))); if (q.some(([x]) => !ROLE.test(x))) q = q.filter(([x]) => !ROLE.test(x)); if (q.length === 2 && /^(?:작은|적은|소량|미니)밥$/.test(q[1][0]) && /밥$/.test(q[0][0])) q.pop(); let p = q.map(x => x[0]); if (p.length < 2) return [[p[0] || n]];
     const last = p[p.length - 1], t = (last.match(TAIL) || [])[0];
     if (t && (t === '김치' || pick || must || q.some(x => x[1] === '/'))) p = p.map((x, i) => i < p.length - 1 && !x.endsWith(t) && (t === '김치' ? LEAF.test(x) : rawish(x) && x.length < 6) && find(x + t) ? x + t : x);   /* '배추/총각김치' → 배추김치, 총각김치 */
+    if (p.length === 2 && q[1][1] === '&' && (/피자$/.test(p[1]) && !/피자$/.test(p[0]) && TOPPING.test(bare(p[0])) || /(?:붕어빵|국화빵)$/.test(p[1]) && /(?:팥|슈크림|초코|피자|고구마)$/.test(p[0]))) return [[p[0] + p[1].match(/피자$|붕어빵$|국화빵$/)[0], [p[1]]]];
     if (p.length === 2 && /^(?:작은|적은|소량|미니|추가)[가-힣]{0,3}밥$/.test(p[0]) && /^(?:김가루|후리[카가]케|김자반|조미김)$/.test(p[1])) return [[p.join('&')]];
     const D = p.map(x => dish(x)), a = endOf(p[0]), sep = i => q[i][1], slash = q.some(x => x[1] === '/');
     if (must && slash && D.every(d => d.kind && d.kind !== '-소스')) return [[p[0], p.slice(1)]];
@@ -124,7 +127,7 @@ const Meal = (() => {
     if (!slash && !pick && rawish(p[0]) && !rawish(last) && !KIMCHI.test(last) && D.every(d => d.slot !== 'soup')) return [[p.join('&')]];                 /* '고구마&치즈돈가스'·'초코&딸기라떼'는 한 이름 */
     if (slash && !pick && D.length === 2 && /덮밥$/.test(p[0]) && /밥$/.test(p[1]) && !/덮밥$/.test(p[1])) return [[p[0]]];
     if (sep(1) === ',' && RAWFOOD.test(p[0]) && D[D.length - 1].slot === 'soup') return [[p.join('&')]];
-    const g = D.map(group); if ((slash || pick) && D.every(d => d.slot && d.kind) && !D.slice(1).some(d => with2(D[0], d)) && g.every(x => x === g[0]) && !(BOTH.test(g[0]) && !pick)) return [[p[0], p.slice(1)]];
+    const g = D.map(group), two = !slash && q.slice(1).every(x => x[1] === '&') && TWO.test(g[0]); if ((slash || pick || two) && D.every(d => d.slot && d.kind) && !D.slice(1).some(d => with2(D[0], d)) && g.every(x => x === g[0]) && !(BOTH.test(g[0]) && !pick)) return [[p[0], p.slice(1)]];
     const plain = d => d.slot === 'rice' && !ONE.has(d.pic || d.kind), noodle = d => group(d) === '면' || BROTH.has(d.pic);
     const apart = (x, y, c) => {                                              /* 자리가 다르면 따로 */
       const s = x.slot, u = y.slot, e = endOf(y.name), f = endOf(x.name); if (!s || !u || !x.kind || !y.kind || with2(x, y)) return false;
@@ -150,6 +153,7 @@ const Meal = (() => {
     const part = r.match(/^[^가-힣]*\(([가-힣]*(?:국수|우동|면))\)\s*(장국|육수|국물|고명|양념장|면)$/); if (part) return part[2] === '장국' || part[2] === '육수' ? [mk(part[1])] : [];      /* '(온국수)장국'·'(온국수)고명'은 온국수 한 그릇 */
     const ch = r.match(/^[^가-힣]*선택\s*\(([^)]*[/,][^)]*)\)/), alt = r.match(/\((?:밥은\s*)?(?:선택\s*[:)]?|자율\s*:)\s*([가-힣]{2,})\)/), sub = r.match(/\((?:알레르기|알러지)?\s?(?:대체식?|제거식)\s*[:-]?\s*([가-힣]{2,})\)/); if (ch) { r = ch[1]; must = true; }
     if (sub && find(sub[1]) && endOf(sub[1])) { const q = line(r.replace(sub[0], '')); return q.concat(mk(sub[1], { opt: 'sub', al: [], inst: (q[0] || {}).name })); }      /* '고등어구이(알레르기대체식 계란부침)' */
+    r = r.replace(/^([^가-힣]*)((?:미니\s?)?)(팥|슈)붕\s*[&/,]\s*(?:미니\s?)?(팥|슈)붕(?!어)/, '$1$2붕어빵($3&$4)').replace(/(붕어빵|국화빵)\s*\(\s*((?:단)?팥|슈크림|슈)붕?\s*[&/,]\s*((?:단)?팥|슈크림|슈)붕?\s*(?:선택)?\s*\)/, (m, a, b, c) => { must = true; const f = x => x === '슈' ? '슈크림' : x; return f(b) + a + '/' + f(c) + a; });
     r = inner(r); let n = clean(r).replace(/(스프|수프)\s?\d?[\s&\/,]*(크루통|버터라?바[쉬게트]*|식빵|빵)$/, '$1'); if (!n || /^(?:후식|간식)$/.test(n)) return [];
     const s0 = n.match(SAUCE), s = s0 && (/^\s/.test(n.slice(s0[1].length)) && !/^\s*[-&/,+.*]/.test(n.slice(s0[1].length)) && (rawish(s0[1]) || /^(?:과일|요구르트|채소)$/.test(endOf(s0[1])))) ? null : s0, f = s && find(s[1]), sauce = f && !/^-(소스|그밖)$/.test(f) || s && !f && /^.+?\s*[&/]\s*[가-힣]+$/.test(n) && !/[&/].*[&/]/.test(n) && s[1].length > 2 && !TASTE.test(s[1]) || s && /쌈$|고추$|상추$|배추$|다시마$|춘권$|전$|구이$|만두$|오이$|빵$|고로케$|[가까][스츠]$|짜조$|롤$|미역$|곰피$|브[로루]콜리$|파프리카$|케일$|양파$/.test(s[1]);   /* '두부구이&양념장', '돈까스 소스'는 음식과 소스 두 줄로 */
     if (sauce) n = clean(s[1]);
