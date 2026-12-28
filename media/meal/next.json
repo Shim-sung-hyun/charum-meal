@@ -10656,6 +10656,38 @@
      "rule": "^(포테토두부스틱|포테이토두부스틱)$"
     }
    ]
+  },
+  {
+   "n": 1331,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-90.txt",
+   "pieces": [
+    {
+     "id": "bossam-kimchi",
+     "name": "보쌈김치",
+     "kind": "side",
+     "rule": "^((수제|간단|배추|친환경|수육|수육엔|매콤)?보쌈김치|보쌈배추김치)$"
+    },
+    {
+     "id": "bossam-mukimchi",
+     "name": "보쌈무김치",
+     "kind": "side",
+     "rule": "^((매실)?보쌈(용)?무(채)?김치|무(말랭이)?보쌈김치|보쌈무말랭이(김치)?)$"
+    },
+    {
+     "id": "naengmyeon-mukimchi",
+     "name": "냉면무김치",
+     "kind": "side",
+     "rule": "^(수제)?냉면무(김치|절임|초절임)?$"
+    },
+    {
+     "id": "mukeunji-muchim",
+     "name": "묵은지무침",
+     "kind": "side",
+     "rule": "^(씻은)?묵은지무침$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -10688,5 +10720,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 1330
+ "last": 1331
 }
