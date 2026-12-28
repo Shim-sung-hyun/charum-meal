@@ -1425,26 +1425,29 @@ const Meal = (() => {
     if (got.length > 4) { my.tray = v; store.set('webapp.meal.school', my); } Meal.seat4(v === '4');      /* 급식 날이 너무 적으면(방학) 저장하지 않고 다음에 다시 봄 */
   }
   /* ── 무상 우유 ── (2026-12-28 선생님) 날마다 나오는 우유는 표시하지 않음: 받아 둔 점심의 열에 여덟 이상 적혀 있거나 무상으로 확인된 학교면 점심의 흰 우유·멸균유(우유를 못 먹는 학생의 대체식)를 뺌. 그 밖에는 적힌 날만 둠. 초코·딸기 우유, 시리얼에 붓는 우유, 아침·저녁 우유는 그날 음식이므로 어디서나 둠.
-     근거를 찾은 곳만 적음(까닭과 해는 README '무상 우유'). 특수학교는 모두(특수교육대상자는 나라 기준으로 무상). [학교급, 교육청, 주소] */
-  const MILK = [[/특수/], [/초등/, /^(B10|T10)$/], [/초등|중학|고등/, /^K10$/, /평창군|정선군|태백시/], [/초등|중학|고등/, /^R10$/, /울진군/], [/초등/, /^R10$/, /성주군/], [/초등/, /^K10$/, /철원군/], [/초등/, /^N10$/, /공주시/]];
-  const known = () => !!school && MILK.some(([k, o, a]) => k.test(school.k || '') && (!o || o.test(school.o)) && (!a || a.test(school.a || '')));
+     근거를 찾은 곳만 적음(까닭과 해는 README '무상 우유'). 특수학교는 모두(특수교육대상자는 나라 기준으로 무상). [학교급, 교육청, 주소, 언제부터]
+     학습과 출력에는 넣음(foods의 둘째 값): 학생은 날마다 실제로 받으므로 급식표에 안 적힌 날에도 우유 하나. 초코우유처럼 다른 우유가 나오는 날은 그것만 */
+  const MILK = [[/특수/], [/초등/, /^(B10|T10)$/], [/초등|중학|고등/, /^K10$/, /평창군|정선군|태백시/], [/초등|중학|고등/, /^R10$/, /울진군/], [/초등/, /^R10$/, /성주군/], [/초등|중학|고등/, /^R10$/, /상주시/, '20270101'], [/초등/, /^K10$/, /철원군/], [/초등/, /^N10$/, /공주시/]];
+  const known = d => !!school && MILK.some(([k, o, a, t]) => (!t || d >= t) && k.test(school.k || '') && (!o || o.test(school.o)) && (!a || a.test(school.a || '')));
   const PLAIN = /^(?:(?:흰|백색?|급식용?|학교|학생|무상|희망|저지방|무지방|일반|강화|고?칼슘|멸균|락토프리|유기농|친환경|국산|서울|아침|자녀사랑|키짱|키가쑥쑥|소화가잘되는|신선한)*우유(?:급식용?)?|멸균유|흰유|백유|급식유)[A-Z①-⑨]?$/;
   const milk = x => { const t = x.replace(/[\d.]+\s*$/, ''), n = t.replace(/\([^)]*\)?/g, '').replace(/[^가-힣A-Z①-⑨]/g, ''); return !PLAIN.test(n) || /초코|딸기|바나나|커피|메론|멜론|보리|두유|\d+원/.test(t) ? '' : /멸균/.test(t) ? '멸균' : '우유'; };
-  const freeMilk = () => {
-    if (known()) return true; if (!school) return false;
+  const freeMilk = d => {
+    if (known(d)) return true; if (!school) return false;
     const L = Object.keys(weeks).filter(k => k.startsWith(school.o + school.s)).flatMap(k => weeks[k]).filter(x => x.c === 2); return L.length > 2 && L.filter(x => x.m.some(milk)).length >= L.length * .8;
   };
-  function noMilk(m) {
-    const free = freeMilk(); if (!free) return m.some(x => milk(x) === '우유') ? m.filter(x => milk(x) !== '멸균') : m;          /* 멸균유와 우유를 함께 적은 날: 멸균유는 우유를 대신하는 것이라 하나만 */
-    return m.map(x => {
+  function noMilk(m, d, put) {
+    const free = freeMilk(d); if (!free) return m.some(x => milk(x) === '우유') ? m.filter(x => milk(x) !== '멸균') : m;          /* 멸균유와 우유를 함께 적은 날: 멸균유는 우유를 대신하는 것이라 하나만 */
+    const L = m.map(x => {
       if (milk(x)) return ''; if (!/우유|멸균유/.test(x) || /시리얼|씨리얼|그래놀라|그라놀라|첵스|푸레이크|후레이크|오즈/.test(x)) return x;
       const p = x.split(/\s*[/,&+*]\s*(?![^(]*\))/), q = p.filter(y => !milk(y)); if (q.length === p.length) return x;      /* '섞박지/급식우유 (2.9)' → '섞박지 (9)' */
       const c = (x.match(/\(([\d.\s]+)\)\s*$/) || [])[1]; return q.map(y => y.replace(/\s*\([\d.\s]+\)\s*$/, '')).filter(Boolean).join('/') + (c && /[^2.\s]|\d\d/.test(c) ? ` (${c.split('.').filter(n => n.trim() && +n !== 2).join('.')})` : '');
     }).filter(Boolean);
+    if (put && L.length && !L.some(x => /(?:우유|밀크)$/.test(x.replace(/\([^)]*\)/g, '').replace(/[^가-힣]/g, '')) || /^\W*우유\s*\([가-힣]/.test(x))) L.push(m.some(x => /\(\s*\d[\d.\s]*\)|\d\.\d/.test(x)) ? '우유 (2)' : '우유');      /* 알레르기 번호를 안 적는 학교에서는 우유에만 번호가 붙어 다른 음식이 안전해 보이지 않게 번호 없이 */
+    return L;
   }
   let picks = store.get('webapp.meal.pick') || {};                           /* 둘 중 고르기에서 고른 것(그날 그 끼니만). 고른 것 하나만 식판에 놓임 */
   const choose = (d, k) => Object.assign({}, d.set[k], { slot: d.set[k].slot || 'side', or: null, set: d.set, key: d.key, nth: k, opt: d.opt, dip: d.dip });
-  const foods = me => { const L = Meal.parse(me.c === 2 ? noMilk(me.m) : me.m).map(d => { if (!d.or) return d; const x = { set: [d, ...d.or], key: school.s + me.d + me.c + d.name, opt: d.opt }; return choose(x, picks[x.key] < x.set.length ? picks[x.key] : 0); }); return Meal.dips(Meal.order(L)); };
+  const foods = (me, put) => { const L = Meal.parse(me.c === 2 ? noMilk(me.m, me.d, put) : me.m).map(d => { if (!d.or) return d; const x = { set: [d, ...d.or], key: school.s + me.d + me.c + d.name, opt: d.opt }; return choose(x, picks[x.key] < x.set.length ? picks[x.key] : 0); }); return Meal.dips(Meal.order(L)); };
 
   /* 처음 보일 끼니: 오늘 점심 → (점심이 지나면) 오늘 저녁 → 다음 급식 날 점심. 평일인데 급식이 없으면 빈 식판에 "없어요" */
   async function first() {
@@ -1597,7 +1600,7 @@ const Meal = (() => {
     if (view === 'day') days().forEach(d => { const b = el('button'), cur = d === day; b.append(el('i', '', cur ? when(d) : d === today() ? '오늘' : ''), wd(d) + (cur ? '요일' : ''), el('small', '', cur ? md(d) : dd(d))); b.setAttribute('aria-label', md(d) + ' ' + wd(d) + '요일'); if (cur) b.setAttribute('aria-current', 'true'); b.onclick = () => go(d); n.append(b); });
     else { const L = days(), a = L[0], z = L[L.length - 1], k = Math.round((D(mon) - D(monOf(t))) / 6048e5), w = el('p', 'wt'); if (Math.abs(k) < 2) w.append(el('b', '', ['지난주', '이번 주', '다음 주'][k + 1])); w.append(md(a) + ' ~ ' + (a.slice(4, 6) === z.slice(4, 6) ? +z.slice(6) + '일' : md(z))); n.append(w); }
     n.append(mv('›', '다음 주', 7));
-    $('#wkPrt').hidden = view === 'week' ? !(weeks[wkey(mon)] || []).length : !on(day, kind); $('#school').textContent = school.n; $('#milkNote').hidden = !freeMilk(); $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
+    $('#wkPrt').hidden = view === 'week' ? !(weeks[wkey(mon)] || []).length : !on(day, kind); $('#school').textContent = school.n; $('#milkNote').hidden = !freeMilk(day); $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
   }
   function draw() {
     show('main'); drawTop(); $('#day').hidden = view !== 'day'; $('#wk').hidden = view !== 'week'; $('#foot').hidden = false;
@@ -1893,7 +1896,7 @@ const Meal = (() => {
   }
   function begin(from) {
     S.keep = ''; enter();
-    S.foods = foods(on(day, kind)); S.face = new Map(); S.plan = opt.acts.slice(from ? Math.max(0, opt.acts.indexOf(from)) : 0); if (from && !opt.acts.includes(from)) S.plan = from === 'care' ? ['care', ...opt.acts.filter(x => x === 'talk')] : [from];
+    S.foods = foods(on(day, kind), true); S.face = new Map(); S.plan = opt.acts.slice(from ? Math.max(0, opt.acts.indexOf(from)) : 0); if (from && !opt.acts.includes(from)) S.plan = from === 'care' ? ['care', ...opt.acts.filter(x => x === 'talk')] : [from];
     if (from !== 'care' && careful(S.foods).length) { const i = S.plan.indexOf('talk'); S.plan.splice(i < 0 ? S.plan.length : i, 0, 'care'); }          /* 조심할 학생이 있는 날에만, 말하기 앞에 */
     next();
   }
@@ -2240,7 +2243,7 @@ const Meal = (() => {
     L.forEach(s => { const b = el('button', '', s.name); if (s.al.length) b.append(el('small', '', s.al.map(n => EASY[n]).join(', '))); b.setAttribute('aria-pressed', s.id === who); b.onclick = () => { who = who === s.id ? '' : s.id; drawAl(); }; W.append(b); });
     const me = L.find(s => s.id === who); P.hidden = !me;
     if (me) EASY.forEach((x, n) => { if (!n) return; const b = el('button', '', x); if (n === 18) b.append(el('small', '', '굴·전복·홍합')); b.setAttribute('aria-pressed', me.al.includes(n)); b.onclick = () => { const a = store.get('webapp.meal.allergy') || {}, v = me.al.includes(n) ? me.al.filter(q => q !== n) : [...me.al, n].sort((x, y) => x - y); if (v.length) a[who] = v; else delete a[who]; store.set('webapp.meal.allergy', a); drawAl(); }; P.append(b); });
-    const m = on(day, kind), ds = m ? foods(m) : [], any = L.some(s => s.al.length), C = careful(ds), N = $('#alNow'); N.textContent = '';
+    const m = on(day, kind), ds = m ? foods(m, true) : [], any = L.some(s => s.al.length), C = careful(ds), N = $('#alNow'); N.textContent = '';
     if (any && !ds.some(d => d.al.length)) N.textContent = '이날 급식표에는 알레르기 번호가 없습니다. 학교에 확인해 주세요.';
     else if (any && !C.length) N.textContent = '이날 급식표에서는 찾지 못했습니다.'; else C.forEach(s => N.append(el('span', '', `${when(day) || md(day)} ${s.name}: ${s.ds.map(d => `${d.name}(${d.al.filter(n => s.al.includes(n)).map(n => EASY[n]).join('·')})`).join(', ')}`)));
     if (!L.length) $('#alEdit').open = true;
@@ -2260,7 +2263,7 @@ const Meal = (() => {
   const lineOf = d => { const e = d && d.pic && LINE && LINE[d.pic]; return e && e.try && (e.state === 'ok' || DRAFT && e.state === 'new') ? `${MEAL}line/${d.pic}.webp?v=${e.try}` : ''; };
   let prAt = { d: '', k: 2 }, prWk = '';                                       /* prWk: 한 주 급식표를 뽑을 때 그 주의 월요일 */
   function prDay(d, k) {
-    prAt = { d, k }; const seen = new Set(); prFoods = foods(on(d, k)).flatMap(x => x.set || [x]).filter(x => { const w = word(x); if (seen.has(w)) return false; seen.add(w); return true; }); prOff = new Set(); $('#prtDay').textContent = `${md(d)} ${wd(d)}요일 ${KIND[k]}`; drawDays(); drawPrint();
+    prAt = { d, k }; const seen = new Set(); prFoods = foods(on(d, k), true).flatMap(x => x.set || [x]).filter(x => { const w = word(x); if (seen.has(w)) return false; seen.add(w); return true; }); prOff = new Set(); $('#prtDay').textContent = `${md(d)} ${wd(d)}요일 ${KIND[k]}`; drawDays(); drawPrint();
   }
   function drawDays() {                                                        /* 수업 앞서 뽑아 둘 수 있게 다음 주까지 */
     const W = $('#pDay'), m = monOf(today()), L = [...new Set([m, add(m, 7)].flatMap(x => weeks[wkey(x)] || []).map(x => x.d).filter(d => d >= today()).concat(prAt.d))].sort(); W.textContent = ''; W.hidden = L.length < 2;
@@ -2281,11 +2284,12 @@ const Meal = (() => {
   function paperWeek() {
     const pg = $('#paper'), waits = [], a = el('div', 'pg wk w-' + PR.wk), L = days7(prWk), gap = 4, w = (277 - gap * (L.length - 1)) / L.length, num = PR.al === '1', h = el('h3', '', span7(prWk) + ' 급식'), g = el('div', 'cols'); pg.textContent = '';
     const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
-    const C = L.map(d => { const c = on(d, 2) ? 2 : kinds(d)[0], ds = c ? foods(on(d, c)) : []; return { d, c, ds, li: ds.filter(x => !x.to && x.slot).map(x => ({ x, t: x.set ? x.set.map(y => y.name).join(' 또는 ') : x.name, s: x.opt === 'sub' ? '대체식' : x.opt ? '자율' : '', n: num ? [...new Set((x.set || [x]).flatMap(y => y.al || []).concat(alAll(x)))].sort((p, q) => p - q).join('.') : '' })) }; });
+    const C = L.map(d => { const c = on(d, 2) ? 2 : kinds(d)[0], ds = c ? foods(on(d, c), true) : []; return { d, c, ds, li: ds.filter(x => !x.to && x.slot).map(x => ({ x, t: x.set ? x.set.map(y => y.name).join(' 또는 ') : x.name, s: x.opt === 'sub' ? '대체식' : x.opt ? '자율' : '', n: num ? [...new Set((x.set || [x]).flatMap(y => y.al || []).concat(alAll(x)))].sort((p, q) => p - q).join('.') : '' })) }; });
     const all = C.flatMap(c => c.li), any = all.some(x => x.n), T = C.map(c => c.c && PR.wk === 'tray' ? tray(c.ds) : null), side = T.some(t => t && t.extra.length);
     /* 글씨 크기: 가장 긴 날도 한 장에 들어가는 가장 큰 크기. 줄 수는 글자 수로 어림(한글 한 자 = 1, 그 밖은 .6) */
     const wide = t => [...t].reduce((n, x) => n + (/[가-힣]/.test(x) ? 1 : .6), 0), room = 189 - 13 - 12 - (num ? 11 : 0) - 2, most = Math.max(1, ...C.map(c => c.li.length)), rowH = Math.min(21, room / most), ph = Math.min(rowH - 1.5, w * .4);
-    const bits = x => x.x.set || !x.x.pre || !x.t.endsWith(x.x.head) ? [x.t] : [x.t.slice(0, x.t.length - x.x.head.length), x.x.head], lines = (x, f, W) => wide(x.t) * f <= W ? 1 : bits(x).reduce((n, t) => n + Math.ceil(wide(t) * f / W), 0);
+    const wrap = (t, m) => { let n = 1, at = 0; t.split(/\s+/).filter(Boolean).forEach(q => { const k = wide(q); if (at && at + .4 + k > m) { n++; at = 0; } at += (at ? .4 : 0) + k; while (at > m) { n++; at -= m; } }); return n; };      /* 띄어 쓴 이름은 낱말째 다음 줄로 넘어감 */
+    const bits = x => x.x.set || !x.x.pre || !x.t.endsWith(x.x.head) ? [x.t] : [x.t.slice(0, x.t.length - x.x.head.length), x.x.head], lines = (x, f, W) => wide(x.t) * f <= W ? 1 : bits(x).reduce((n, t) => n + wrap(t, W / f), 0);
     const high = (x, f, W) => lines(x, f, W) * f * 1.2 + (x.n || x.s ? Math.ceil(((x.s ? 7 : 0) + x.n.length * 1.5) / W) * 3.6 : 0), tall = f => Math.max(...C.map(c => c.li.reduce((s, x) => s + high(x, f, w - 1) + 1.6, 0))); let f = 7.5;
     if (PR.wk === 'tray') while (f > 3.2 && tall(f) > room - w * .75 - (side ? 15 : 0) - 4) f -= .1; else while (f > 3.2 && all.some(x => high(x, f, w - ph - 4.2) > rowH - 1 || wide(x.t) <= 6 && lines(x, f, w - ph - 4.2) > 1)) f -= .1;
     a.style.setProperty('--tw', w + 'mm'); a.style.setProperty('--f', f + 'mm'); a.style.setProperty('--ph', ph + 'mm'); a.style.setProperty('--rh', rowH + 'mm'); g.style.cssText = `grid-template-columns:repeat(${L.length},${w}mm);column-gap:${gap}mm`;
@@ -2330,7 +2334,7 @@ const Meal = (() => {
     g.addEventListener('keydown', e => { if (e.key !== 'Enter' || e.isComposing) return; e.preventDefault(); const { w, n } = e.target.dataset, x = g.querySelector(`input[data-w="${w}"][data-n="${+n + 1}"]`) || g.querySelector(`input[data-w="${'월화수목금'['월화수목금'.indexOf(w) + 1]}"][data-n="0"]`); if (x) x.focus(); }); }
   /* 아침 학습지(2026-12-28, 쓰는 선생님 의견): 아침마다 쓰는 한 장. 날짜 → 오늘 급식 → 음식 이름 쓰기, 오른쪽에 시간표(점심은 4교시 뒤). A4 세로 */
   function paperMorning() {
-    const day = prAt.d, me = on(day, prAt.k); if (!me) return; const ds = foods(me), TW = 116, K = TW / 920, pg = $('#paper'), waits = [], trace = PR.amw === 'trace', cut = PR.amt === 'cut'; pg.textContent = '';
+    const day = prAt.d, me = on(day, prAt.k); if (!me) return; const ds = foods(me, true), TW = 116, K = TW / 920, pg = $('#paper'), waits = [], trace = PR.amw === 'trace', cut = PR.amt === 'cut'; pg.textContent = '';
     const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
     const a = el('div', 'pg wk am'), top = el('div', 'atop'), date = el('div', 'adate'), L = el('div', 'aleft'), R = el('div', 'aright'); a.style.setProperty('--tw', TW + 'mm');
     top.append(el('b', '', '아침 학습'), el('span', '', '이름')); date.append(el('b', '', '오늘은'));
@@ -2356,7 +2360,7 @@ const Meal = (() => {
   }
 
   function paper() {
-    const day = prAt.d, kind = prAt.k, me = on(day, kind); if (!me) return; const L = foods(me), P = seats(L), X = P.extra.concat(P.free), K = 200 / 920, pg = $('#paper'), waits = []; pg.textContent = '';
+    const day = prAt.d, kind = prAt.k, me = on(day, kind); if (!me) return; const L = foods(me, true), P = seats(L), X = P.extra.concat(P.free), K = 200 / 920, pg = $('#paper'), waits = []; pg.textContent = '';
     const head = r => { const h = el('h3', '', `${md(day)} ${wd(day)}요일 ${KIND[kind]}`); h.append(el('span', '', r)); return h; };
     const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
     const both = d => { const w = d.set.map(word); return new Set(w).size < w.length ? d.set.map(x => x.name) : w; }, long = t => Math.max(...t.split('\n').map(x => x.length));          /* 둘 중 고르기: '총각김치 / 또는 깍두기' */
