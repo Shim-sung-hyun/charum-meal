@@ -4687,6 +4687,48 @@ keuraemisigeumchimuchim: 시금치35 어묵20
 rokomoko: 쌀80 소고기40 달걀50 소스10
 minipatbung: 빵45 팥10
 sutbulchikin: 닭고기70 양념5
+saeusalnogakbokeum: 새우20 오이50 풋고추5
+boksungakiwisaelreodeu: 참다래40 상추20 복숭아20 떠먹는요거트20 소스10
+aepeulkiwisaelreodeu: 참다래40 사과25 상추20 드레싱8
+donyukmarabokeum: 돼지앞다리40 배추25 당면12 표고버섯10 소스10
+yeongeunkkomasilchaemuchim: 연근40 진미채15 양념5 깨1
+soborogimchibap: 쌀80 완제품김치30 소고기25 조미김2 깨1
+penneseupagetisoseubokeum: 파스타면45 토마토소스15 양파10 소스10 피망8
+seupagetibokeummaneulppang: 파스타면45 빵45 토마토소스15 마늘4
+yubumuuguk: 무30 쪽파10 유부8
+japchaemalieomukgui: 어묵20 당면12
+tteokkkochitwigim: 떡볶이떡50 식용유5
+kwateurochijeubiennagui: 소시지30 치즈12
+miteubolseupagetisoseujorim: 돼지앞다리40 토마토소스15 양송이버섯15 양파10
+dasimachaeguk: 무30 쪽파10 다시마2
+gochudonkacheubol: 돼지앞다리40 밀가루10 식용유5 풋고추5
+gimtteokmanyangnyeomgangjeong: 만두60 떡볶이떡30 소스10 양념5 조미김2 깨1
+dorajihongjinmimuchim: 도라지35 진미채15 고추장5 양념5 깨1
+yangnyeomjokbaldaepagui: 족발80 양념5 대파4
+poteitogodeungeosalgui: 고등어60 감자40
+gogumamoyangppang: 고구마45 빵45
+gogumadeniswippang: 고구마45 빵45 깨1
+gapojingeoeomukbokeum: 오징어35 어묵20 양파10 양념5 대파4
+daksaltteokderisoseujorim: 닭고기70 떡볶이떡30 소스10 깨1
+totnamulbap: 쌀80 해초25 당근6
+dubusukhoechamchibokeumgimchi: 두부35 완제품김치30 참치캔25 깨1
+sosijialtteokbokeum: 소시지30 떡볶이떡30 소스10 피망8
+hanumakeuntang: 묵60 무30 소고기25 느타리버섯20 대파4
+gochubasasakjanggakobeungui: 닭고기90 밀가루10 식용유5 풋고추5
+gogalbigochujangyangnyeomgui: 고등어60 쪽파10 고추장5 양념5 깨1
+beurokolrissamjangmayomuchim: 브로콜리35 소스10 깨1
+beurokolrikeolripeulrawochojangmuchim: 브로콜리35 소스10 고추장5
+gogumagaraetteokmattang: 고구마45 떡볶이떡30 깨1
+bangultomatorikotasaelreodeu: 포도50 상추20 방울토마토12 치즈12 드레싱8
+yeolmuchikmulnaengmyeon: 국수60 열무50 달걀25
+mukeunjisunsaldakjorim: 닭고기70 완제품김치30
+heonibeoteoalgamjajorim: 감자40 버터6
+gamjabyeongeojorim: 흰살생선60 감자40 양념5 대파4
+eolkeundubuguk: 두부35 대파4 고춧가루1
+daehasaeumujorim: 무30 새우20 양념5
+deulkkaemayoneutaribeoseotbokeum: 느타리버섯20 소스10 들깨4
+ogudak: 닭고기90 방울토마토12
+kkareubodakbokeum: 닭고기70 양파10 생크림10 소스10
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
