@@ -170,6 +170,7 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 #trayPick .on{border-color:var(--math);background:#fbfcfa;color:var(--ink);font-weight:700}#trayPick .on img{opacity:1}
 #find.has{padding-bottom:84px}
 #find.busy #mine,#find.busy .pro{display:none}
+@media (max-height:500px){body #reportBtn{width:36px;height:36px;padding:0;justify-content:center;font-size:17px}body #reportBtn .rbTxt{display:none}body.setup #chCorner{left:8px;bottom:8px}}      /* 눕힌 휴대폰: 식판 고르기를 가리지 않게 동그라미만 */
 #find .pro{margin-top:30px;font-size:16px;line-height:1.5;color:var(--sub);word-break:keep-all}#find .pro a{display:block;width:max-content;font-size:20px;font-weight:700;color:var(--deep);text-decoration:none;border-bottom:2px solid var(--deep);margin-bottom:5px}
 #back{margin-top:22px;font-size:17px;color:var(--sub);border-bottom:1px solid #93a69c;padding:8px 0}
 
@@ -461,6 +462,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
 @media (max-width:400px){.side .kb div:last-child{justify-content:flex-start}}
 @media (max-height:500px) and (min-width:641px){.side .kb{padding-right:50px}}
 @media (max-width:640px) and (max-height:700px){.play:has(.name .kb) .hd span{display:none}.name:has(.kb){gap:9px}.side .kb{--kh:40px;gap:5px}.say:has(.kb){gap:4px}.say:has(.kb) .a{min-height:0}.say .keys{gap:5px 8px}.say .keys .pill{font-size:18px;padding-top:.25em;padding-bottom:.27em}}
+@media (max-width:350px){.who{gap:8px;font-size:15px}.mode{gap:0}.mode button{padding:9px 5px 8px}#learn{font-size:17px;padding:9px 11px 10px}}
 @media (max-width:400px){.week button[aria-current=true] small{font-size:17px}.week .mv{flex-basis:26px;min-width:26px}#dock .lvs button{padding:9px 6px}}
 @media (min-width:600px) and (max-aspect-ratio:1/1){.menu ol{columns:2;column-gap:36px}.menu li{break-inside:avoid}#wk{--tw:210px}#wk section{grid-template-columns:210px 1fr}#wk li{font-size:20px}}
 /* 키가 낮은 휴대폰(주소 줄이 보이는 동안): 말하기 장면은 관리 단추 옆자리까지 씀 */
@@ -471,6 +473,8 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
 @media (max-height:500px) and (min-width:641px){
   .apart{font-size:14px;margin-top:8px}.menu .apart li button{font-size:17px}.apart ul{--eu:max(calc(var(--tw)/920*.22),.17px)}
   :root{--tw:min(52vw,calc((var(--vh) - 130px)*1.3333))}
+  .top{gap:10px}.week{gap:3px}.week .mv{min-width:30px}.week button{min-width:40px;padding:0 4px 6px}.week button[aria-current=true]{padding:0 10px 6px;font-size:24px}.week button[aria-current=true] small{font-size:18px}
+  .who{gap:10px;font-size:16px}.who #school{max-width:7em}.mode{gap:0}.mode button{padding:9px 6px 8px}#learn{font-size:18px;padding:9px 13px 10px}
   #main{padding-top:10px;padding-bottom:6px}
   .menu ol{columns:2;column-gap:18px}.menu li{break-inside:avoid}.kinds{font-size:17px}.menu li small{font-size:max(.6em,13px)}
   .hint1{display:none!important}.bigbtn,.pbar .bigbtn{font-size:21px}
@@ -515,6 +519,19 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   #paper .wk .tray{width:var(--tw);background:none}#paper .wk .tray .bg{position:absolute;inset:0;width:100%;height:100%}
   #paper .by{height:13mm;margin-top:1.5mm;display:flex;gap:2mm;justify-content:center}#paper .by img{height:100%;max-width:23%;object-fit:contain}
   #paper .wk ul{list-style:none;margin-top:2mm;padding:0}#paper .wk li b{display:block;font-size:var(--f);line-height:1.2;font-weight:700;word-break:keep-all;overflow-wrap:anywhere}#paper .wk li small{display:block;font-size:2.9mm;line-height:3.6mm;color:#444}
+  #paper .am{width:190mm;height:276mm;font-family:Jua,"Noto Sans KR",sans-serif}
+  #paper .am h5{font-size:6.6mm;line-height:10mm;font-weight:400}
+  #paper .atop{display:flex;justify-content:space-between;align-items:flex-end;height:14mm;border-bottom:.7mm solid #22404f;padding-bottom:2mm}
+  #paper .atop b{font-size:11mm;line-height:12mm;font-weight:400}#paper .atop span{font-size:6mm;line-height:10mm;width:72mm;border-bottom:.3mm solid #777}
+  #paper .adate{display:flex;align-items:center;gap:3mm;height:28mm;font-size:8mm}#paper .adate b{font-weight:400;margin-right:3mm}#paper .adate span{margin-right:5mm}
+  #paper .adate i{width:24mm;height:19mm;border:.35mm solid #7d8985;border-radius:2mm;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:14mm;line-height:1;color:#c4c9c6}
+  #paper .aleft{position:absolute;left:0;top:44mm;width:116mm}#paper .aright{position:absolute;right:0;top:44mm;width:62mm;height:232mm;display:flex;flex-direction:column}
+  #paper .aby{height:19mm;margin:2mm 0;display:flex;gap:4mm;justify-content:center}#paper .aby i{width:26mm;height:19mm;display:flex;align-items:center;justify-content:center;font-style:normal}#paper .aby img{max-width:100%;max-height:100%;object-fit:contain}#paper .aby b{font-size:4mm;font-weight:400;text-align:center;word-break:keep-all}#paper .aby .box{border:.3mm dashed #777;border-radius:2mm}
+  #paper .aleft h5+.awr{border-top:.3mm solid #9aa5a0}#paper .awr>div{display:flex;align-items:center;gap:5mm;border-bottom:.3mm solid #9aa5a0}
+  #paper .awr i{flex:none;width:17mm;height:88%;display:flex;justify-content:center}#paper .awr img{max-width:100%;height:100%;object-fit:contain}#paper .awr b{font-weight:400;color:#c4c9c6;white-space:nowrap;line-height:1;letter-spacing:.04em}
+  #paper .att{flex:1;display:flex;flex-direction:column;gap:3mm}#paper .att>div{flex:1;display:flex;align-items:center;gap:3mm}#paper .att b{width:8mm;font-size:9mm;font-weight:400;text-align:center}#paper .att i{flex:1;height:100%;border:.35mm solid #7d8985;border-radius:2mm}
+  #paper .att .lunch{flex:none;height:12mm;justify-content:center;font-size:6.6mm;border-top:.35mm solid #7d8985;border-bottom:.35mm solid #7d8985}
+  #paper .am .cards{margin-top:4mm}
   #paper .w-tray li{margin-bottom:1.6mm}
   #paper .w-food ul{margin-top:-1mm}#paper .w-food li{height:var(--rh);display:flex;align-items:center;gap:2.5mm;border-bottom:.2mm solid #c9cfcb}#paper .w-food li i{flex:none;width:var(--ph);height:var(--ph);display:flex}#paper .w-food li i img{width:100%;height:100%;object-fit:contain}#paper .w-food li div{min-width:0}
   #paper .al{position:absolute;left:0;right:0;bottom:0;font-size:3.1mm;line-height:4.4mm;color:#333;word-break:keep-all}
@@ -597,9 +614,14 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <button class="opt" data-v="food">음식마다 그림<span>음식 이름 옆에 그 음식의 그림이 나옵니다.</span></button></div>
     <h2>알레르기 번호</h2><div class="opts" data-p="al"><button class="opt" data-v="1">넣기<span>이름 옆에 번호, 맨 아래에 번호의 뜻이 나옵니다.</span></button><button class="opt" data-v="0">빼기</button></div></div>
   <div class="opts" data-p="what" id="pWhat">
+    <button class="opt" data-v="am">아침 학습지<span>날짜, 오늘 급식, 음식 이름 쓰기, 시간표가 한 장에 나옵니다.</span></button>
     <button class="opt" data-v="cut">오려 붙이기<span>음식 카드를 오려서 빈 식판에 붙입니다. 두 장입니다.</span></button>
     <button class="opt" data-v="tray">식판 색칠하기<span>음식이 담긴 식판을 색칠합니다. 한 장입니다.</span></button>
     <button class="opt" data-v="food">음식 색칠하기<span>고른 음식을 크게 색칠하고 이름을 따라 씁니다.</span></button></div>
+  <div id="pAm"><h2>날짜와 음식 이름</h2><div class="opts" data-p="amw">
+    <button class="opt" data-v="trace">따라 쓰기<span>흐린 글자 위에 씁니다.</span></button><button class="opt" data-v="self">혼자 쓰기<span>빈칸에 씁니다. 음식은 그림을 보고 이름을 씁니다.</span></button></div>
+    <h2>급식 식판</h2><div class="opts" data-p="amt">
+    <button class="opt" data-v="pic">음식 그림<span>오늘 음식이 식판에 담겨 나옵니다.</span></button><button class="opt" data-v="cut">빈 식판<span>오려 붙일 음식 그림이 한 장 더 나옵니다.</span></button></div></div>
   <div id="pCard"><h2>카드 그림</h2><div class="opts" data-p="card">
     <button class="opt" data-v="photo">색 그림</button><button class="opt" data-v="line">색칠 도안<span>색칠한 다음 오려 붙입니다.</span></button></div></div>
   <div id="pFood"><h2>색칠할 음식</h2><div class="pf" id="pPick"></div>
@@ -1534,7 +1556,7 @@ const Meal = (() => {
     if (view === 'day') days().forEach(d => { const b = el('button'), cur = d === day; b.append(el('i', '', cur ? when(d) : d === today() ? '오늘' : ''), wd(d) + (cur ? '요일' : ''), el('small', '', cur ? md(d) : dd(d))); b.setAttribute('aria-label', md(d) + ' ' + wd(d) + '요일'); if (cur) b.setAttribute('aria-current', 'true'); b.onclick = () => go(d); n.append(b); });
     else { const L = days(), a = L[0], z = L[L.length - 1], k = Math.round((D(mon) - D(monOf(t))) / 6048e5), w = el('p', 'wt'); if (Math.abs(k) < 2) w.append(el('b', '', ['지난주', '이번 주', '다음 주'][k + 1])); w.append(md(a) + ' ~ ' + (a.slice(4, 6) === z.slice(4, 6) ? +z.slice(6) + '일' : md(z))); n.append(w); }
     n.append(mv('›', '다음 주', 7));
-    $('#wkPrt').hidden = view !== 'week' || !(weeks[wkey(mon)] || []).length; $('#school').textContent = school.n; $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
+    $('#wkPrt').hidden = view === 'week' ? !(weeks[wkey(mon)] || []).length : !on(day, kind); $('#school').textContent = school.n; $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
   }
   function draw() {
     show('main'); drawTop(); $('#day').hidden = view !== 'day'; $('#wk').hidden = view !== 'week'; $('#foot').hidden = false;
@@ -2181,7 +2203,7 @@ const Meal = (() => {
 
   /* ── 출력: 오려 붙이기(빈 식판 + 칸 크기 그대로인 카드) · 식판 색칠하기 · 음식 색칠하기 ──
      색칠 도안은 선생님이 쓰기로 고른 것(line/list.json의 ok)만. 주소에 ?draft를 붙이면 아직 안 고른 것도 미리 봄 */
-  const PR = Object.assign({ what: 'cut', card: 'photo', per: '1', wk: 'tray', al: '1' }, store.get('webapp.meal.print')), DRAFT = /[?&]draft\b/.test(location.search);
+  const PR = Object.assign({ what: 'am', amw: 'trace', amt: 'pic', card: 'photo', per: '1', wk: 'tray', al: '1' }, store.get('webapp.meal.print')), DRAFT = /[?&]draft\b/.test(location.search);
   let LINE = null, lineBad = false, prFoods = [], prOff = new Set(), prBack = null;
   const lineOf = d => { const e = d && d.pic && LINE && LINE[d.pic]; return e && e.try && (e.state === 'ok' || DRAFT && e.state === 'new') ? `${MEAL}line/${d.pic}.webp?v=${e.try}` : ''; };
   let prAt = { d: '', k: 2 }, prWk = '';                                       /* prWk: 한 주 급식표를 뽑을 때 그 주의 월요일 */
@@ -2203,7 +2225,7 @@ const Meal = (() => {
   }
   const days7 = m => { const v = weeks[wkey(m)] || [], n = v.some(x => x.d === add(m, 6)) ? 7 : v.some(x => x.d === add(m, 5)) ? 6 : 5; return Array.from({ length: n }, (_, i) => add(m, i)); };
   const span7 = m => { const L = days7(m); return md(L[0]) + ' ~ ' + md(L[L.length - 1]); };
-  $('#wkPrt').onclick = askWeek;
+  $('#wkPrt').onclick = () => view === 'week' ? askWeek() : askPrint();
   function paperWeek() {
     const pg = $('#paper'), waits = [], a = el('div', 'pg wk w-' + PR.wk), L = days7(prWk), gap = 4, w = (277 - gap * (L.length - 1)) / L.length, num = PR.al === '1', h = el('h3', '', span7(prWk) + ' 급식'), g = el('div', 'cols'); pg.textContent = '';
     const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
@@ -2237,16 +2259,42 @@ const Meal = (() => {
   const prPick = () => prFoods.filter(d => lineOf(d) && !prOff.has(word(d)));
   function drawPrint() {
     document.querySelectorAll('#prt [data-p] .opt').forEach(b => { const v = PR[b.parentNode.dataset.p] === b.dataset.v; b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); });
-    $('#pWeek').hidden = !prWk; $('#pWhat').hidden = !!prWk; $('#pCard').hidden = !!prWk || PR.what !== 'cut'; $('#pFood').hidden = !!prWk || PR.what !== 'food'; if (prWk) { $('#prtNo').textContent = ''; return goPrint(); }
-    const W = $('#pPick'), have = prFoods.filter(lineOf), none = prFoods.filter(d => !lineOf(d)).map(word), color = PR.what !== 'cut' || PR.card === 'line'; W.textContent = '';
+    $('#pWeek').hidden = !prWk; $('#pWhat').hidden = !!prWk; $('#pAm').hidden = !!prWk || PR.what !== 'am'; $('#pCard').hidden = !!prWk || PR.what !== 'cut'; $('#pFood').hidden = !!prWk || PR.what !== 'food'; if (prWk) { $('#prtNo').textContent = ''; return goPrint(); }
+    const W = $('#pPick'), have = prFoods.filter(lineOf), none = prFoods.filter(d => !lineOf(d)).map(word), color = PR.what !== 'am' && (PR.what !== 'cut' || PR.card === 'line'); W.textContent = '';
     have.forEach(d => { const b = el('button'), i = new Image(), k = word(d); i.src = lineOf(d); i.alt = ''; b.append(i, k); b.setAttribute('aria-pressed', !prOff.has(k)); b.onclick = () => { prOff.has(k) ? prOff.delete(k) : prOff.add(k); b.setAttribute('aria-pressed', !prOff.has(k)); goPrint(); }; W.append(b); });
     $('#prtNo').textContent = !color ? '' : lineBad ? '색칠 도안을 불러오지 못했습니다. 인터넷을 확인하고 다시 열어 주세요.' : !LINE ? '색칠 도안을 불러오는 중입니다.' : !have.length ? '이날 음식에는 아직 색칠 도안이 없습니다. 오려 붙이기의 색 그림은 바로 쓸 수 있습니다.' : none.length ? `아직 색칠 도안이 없는 음식: ${none.join(', ')}. ${PR.what === 'tray' ? '식판에는 흐린 이름만 나옵니다.' : PR.what === 'cut' ? '이 카드는 색 그림으로 나옵니다.' : ''}` : '';
     goPrint();
   }
-  function goPrint() { if (prWk) { $('#prtGo').disabled = false; $('#prtGo').textContent = '출력하기'; return; } const n = prPick().length; $('#prtGo').disabled = PR.what === 'food' ? !n : (PR.what === 'tray' || PR.card === 'line') && !prFoods.some(lineOf); $('#prtGo').textContent = PR.what === 'food' && n ? `${Math.ceil(n / PR.per)}장 출력하기` : '출력하기'; }
+  function goPrint() { if (prWk) { $('#prtGo').disabled = false; $('#prtGo').textContent = '출력하기'; return; } const n = prPick().length; $('#prtGo').disabled = PR.what === 'food' ? !n : (PR.what === 'tray' || PR.what === 'cut' && PR.card === 'line') && !prFoods.some(lineOf); $('#prtGo').textContent = PR.what === 'food' && n ? `${Math.ceil(n / PR.per)}장 출력하기` : '출력하기'; }
   $('#prt').addEventListener('click', e => { const b = e.target.closest('.opt'); if (!b) return; PR[b.parentNode.dataset.p] = b.dataset.v; store.set('webapp.meal.print', PR); drawPrint(); });
   $('#prtX').onclick = shutPrint; $('#prt').addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); shutPrint(); } });
-  $('#prtGo').onclick = () => prWk ? paperWeek() : paper();
+  $('#prtGo').onclick = () => prWk ? paperWeek() : PR.what === 'am' ? paperMorning() : paper();
+
+  /* 아침 학습지(2026-12-28, 쓰는 선생님 의견): 아침마다 쓰는 한 장. 날짜 → 오늘 급식 → 음식 이름 쓰기, 오른쪽에 시간표(점심은 4교시 뒤). A4 세로 */
+  function paperMorning() {
+    const day = prAt.d, me = on(day, prAt.k); if (!me) return; const ds = foods(me), TW = 116, K = TW / 920, pg = $('#paper'), waits = [], trace = PR.amw === 'trace', cut = PR.amt === 'cut'; pg.textContent = '';
+    const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
+    const a = el('div', 'pg wk am'), top = el('div', 'atop'), date = el('div', 'adate'), L = el('div', 'aleft'), R = el('div', 'aright'); a.style.setProperty('--tw', TW + 'mm');
+    top.append(el('b', '', '아침 학습'), el('span', '', '이름')); date.append(el('b', '', '오늘은'));
+    [[+day.slice(4, 6), '월'], [+day.slice(6), '일'], [wd(day), '요일']].forEach(([v, u]) => date.append(el('i', '', trace ? String(v) : ''), el('span', '', u)));
+    /* 급식 */
+    const T = tray(ds), P = seats(ds), four = P.four, X = T.extra.slice(0, 4); L.append(el('h5', '', { 1: '오늘 아침', 2: '오늘 점심', 3: '오늘 저녁' }[prAt.k]));
+    const t = cut ? el('div', 'tray' + (four ? ' four' : '')) : flat(T.t); t.prepend(pic(MEAL + (four ? 'tray/tray4.webp' : 'tray/tray.webp'), 'bg')); t.querySelectorAll('.tag,.no').forEach(x => x.remove()); t.querySelectorAll('img:not(.bg)').forEach(x => waits.push(x.decode().catch(() => {}))); L.append(t);
+    if (X.length) { const b = el('div', 'aby'); X.forEach(d => { const q = el('i', cut ? 'box' : ''); if (!cut) q.append(d.pic ? pic(shot(d)) : el('b', '', word(d))); b.append(q); }); L.append(b); }
+    /* 이름 쓰기: 식판에 놓인 차례대로 일곱까지 */
+    const seen = new Set(), N = ds.filter(d => d.slot && !d.to && !P.sub.includes(d) && !P.free.includes(d)).filter(d => { const w = word(d); if (seen.has(w)) return false; seen.add(w); return true; }).slice(0, 7);
+    L.append(el('h5', '', trace ? '따라 써 보세요' : '이름을 써 보세요')); const g = el('div', 'awr'), rowH = Math.min(17, (277 - 44 - 10 - TW * .75 - (X.length ? 23 : 0) - 13) / N.length), F = Math.min(11.5, rowH * .68);
+    N.forEach(d => { const w = word(d), q = el('div'), i = el('i'), b = el('b', '', trace || !d.pic ? w : ''); q.style.height = rowH + 'mm'; if (d.pic) i.append(pic(shot(d))); b.style.fontSize = Math.min(F, 92 / w.length) + 'mm'; q.append(i, b); g.append(q); }); L.append(g);
+    /* 시간표 */
+    R.append(el('h5', '', '시간표')); const tt = el('div', 'att'); [1, 2, 3, 4, 0, 5, 6].forEach(n => { const q = el('div', n ? '' : 'lunch'); n ? q.append(el('b', '', n), el('i')) : q.append('점심시간'); tt.append(q); }); R.append(tt);
+    a.append(top, date, L, R); pg.append(a);
+    if (cut) {                                                                /* 오려 붙일 그림: 이 식판 칸에 맞는 크기 */
+      const S4 = four ? SLOT4 : { rice: [0, 0, 448, 352], soup: [0, 0, 352, 352], side: [0, 1, 2].map(() => [0, 0, 260, 218]) }, C = [[P.rice, S4.rice], [P.soup, S4.soup, 1], ...P.side.map((d, i) => [d, S4.side[i]])].filter(x => x[0]).map(([d, s, o]) => [d, (s[2] * K - 1) * (o || four && s === S4.rice ? .8 : 1), (s[3] * K - 1) * (o || four && s === S4.rice ? .8 : 1)]).concat(X.map(d => [d, 26, 20]));
+      const b = el('div', 'pg wk am'), cs = el('div', 'cards'); b.append(el('h5', '', '오려서 식판에 붙이세요'), cs);
+      C.forEach(([d, w, h]) => { const c = el('div', 'cd' + (d.pic ? '' : ' tx')), t = word(d), n = el('b', '', t); c.style.cssText = `width:${w}mm;height:${h}mm`; n.style.fontSize = Math.min(4.6, (w - 2) / t.length) + 'mm'; if (d.pic) c.append(pic(shot(d))); c.append(n); cs.append(c); }); pg.append(b);
+    }
+    PrintFit.page('portrait', 10); $('#prtGo').disabled = true; Promise.all(waits).then(() => { goPrint(); window.print(); });
+  }
 
   function paper() {
     const day = prAt.d, kind = prAt.k, me = on(day, kind); if (!me) return; const L = foods(me), P = seats(L), X = P.extra.concat(P.free), K = 200 / 920, pg = $('#paper'), waits = []; pg.textContent = '';
