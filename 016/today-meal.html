@@ -363,6 +363,8 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 .ri{height:46px;padding:0 12px;font-size:17px;background:#fbfcfa;border:1px solid #93a69c;border-radius:6px}
 .goWrap{position:sticky;bottom:0;background:var(--table);padding:10px 0 16px max(0px,477px - 50vw);margin-bottom:8px}     /* 왼쪽 아래 '오류·의견' 단추 자리 */
 #set .bigbtn{width:100%}
+#set .goWrap:has(#setNew:not([hidden])){display:flex;gap:10px}#set .goWrap:has(#setNew:not([hidden])) .bigbtn{flex:1;min-width:0;padding-left:.3em;padding-right:.3em}#setNew{flex:none;padding:0 18px;border-radius:8px;background:#fbfcfa;border:1.5px solid var(--math);color:var(--deep);font-size:17px;white-space:nowrap}
+@media (max-width:350px){#q::placeholder{font-size:.86em}#set .goWrap:has(#setNew:not([hidden])) .bigbtn{font-size:21px}#setNew{padding:0 13px;font-size:16px}}
 
 /* 관리 메뉴 */
 #cover{display:none;position:fixed;inset:0;z-index:70;background:rgba(207,218,211,.5)}
@@ -566,7 +568,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <h1>오늘 뭐먹?</h1>
     <p class="what">우리 학교 급식</p>
     <label for="q">학교 이름을 써 주세요</label>
-    <div class="row"><input id="q" type="text" autocomplete="off" enterkeyhint="search" placeholder="예) 한빛초"><select id="rg" aria-label="지역"></select></div>
+    <div class="row"><input id="q" type="text" autocomplete="off" enterkeyhint="search" placeholder="예) 차름학교"><select id="rg" aria-label="지역"></select></div>
     <p id="msg" role="status"></p>
     <ul id="hits"></ul>
     <div id="mine" hidden><p>지금 학교 <b></b></p>
@@ -605,7 +607,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <p class="tip" style="margin:22px 0 10px">수준 3에서 쓰는 방법</p><div class="opts" data-k="pen">
     <button class="opt" data-v="key">자판으로 치기<span>화면의 자판이나 컴퓨터 자판으로 칩니다.</span></button>
     <button class="opt" data-v="hand">손으로 쓰기<span>손가락이나 펜으로 네모 칸에 씁니다.</span></button></div></details>
-  <div class="goWrap"><button class="bigbtn" id="setGo">시작하기</button></div>
+  <div class="goWrap"><button class="bigbtn" id="setGo">시작하기</button><button id="setNew" hidden>처음부터</button></div>
   <p class="by">함께 만든 사람: 한국경진학교 <span>박혜향, 조영동, 심승현</span></p>
 </section>
 
@@ -642,7 +644,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   <button class="bigbtn" id="prtGo">출력하기</button>
 </div></section>
 <div id="help">
-  <p><b>이어서</b> — 멈춘 곳부터 계속합니다.</p>
+  <p><b>이어서</b> — 멈춘 곳부터 계속합니다. 설정으로 나가거나 뒤로 가기를 눌러도 하던 것이 남아 있어, ‘이어서 하기’를 누르면 그곳부터 이어집니다.</p>
   <p><b>수준</b> — 다음 학생에게 맞는 것을 고르고 ‘이어서’를 누르면, 하던 곳에서 그 수준으로 이어집니다. 이미 담은 음식은 그대로 있습니다.</p>
   <p><b>요일 · 식판 채우기 · 말하기</b> — 그 활동을 처음부터 합니다. 학습은 늘 오늘 날짜와 오늘 급식으로 합니다. 오늘 급식이 없으면 보고 있던 날의 급식으로 합니다.</p>
   <p><b>출력</b> — 다음 주 급식까지 날을 골라 미리 뽑을 수 있습니다. 아침 학습지, 오려 붙이기, 식판 색칠하기, 음식 색칠하기 가운데 골라 종이로 뽑습니다. 흐린 글자는 따라 쓰거나 그 위에 카드를 붙입니다. 손힘이 약한 학생은 음식 하나를 한 장에 크게 뽑아 주세요.</p>
@@ -1860,17 +1862,26 @@ const Meal = (() => {
   /* 고르지 않으면 8초 뒤 한 번 더 말하고, 16초 뒤 테두리 */
   const nudge = (words, els) => { later(() => say(words), 8000); later(() => els().forEach(e => e && e.classList.add('hint')), 16000); };
 
-  function begin(from) {
+  function enter() {                                                         /* 학습 화면을 열고 전체 화면으로 */
     stop(); S.admin = false; show('main'); document.body.classList.remove('admin'); document.body.classList.add('learn'); $('#act').hidden = false; VoiceKit.fsAsk();
     const D = document.documentElement, rq = D.requestFullscreen || D.webkitRequestFullscreen; if (rq && !document.fullscreenElement && !document.webkitFullscreenElement) { try { const q = rq.call(D); if (q && q.catch) q.catch(() => VoiceKit.fsAsk(0)); } catch (e) { VoiceKit.fsAsk(0); } } else VoiceKit.fsAsk(0);
+  }
+  function begin(from) {
+    S.keep = ''; enter();
     S.foods = foods(on(day, kind)); S.face = new Map(); S.plan = opt.acts.slice(from ? Math.max(0, opt.acts.indexOf(from)) : 0); if (from && !opt.acts.includes(from)) S.plan = from === 'care' ? ['care', ...opt.acts.filter(x => x === 'talk')] : [from];
     if (from !== 'care' && careful(S.foods).length) { const i = S.plan.indexOf('talk'); S.plan.splice(i < 0 ? S.plan.length : i, 0, 'care'); }          /* 조심할 학생이 있는 날에만, 말하기 앞에 */
     next();
   }
-  function next() { stop(); const a = S.plan.shift(); S.got = new Set(); S.more = false; if (a === 'care') S.ck = 0; if (a === 'talk') { S.face = new Map(); S.q = 0; } S.step = { day: stepDay, fill: stepFill, care: stepCare, talk: stepTalk }[a] || stepEnd; S.step(); }
+  /* 하던 곳부터(2026-12-28 선생님): 학습 중에 뒤로 가거나 설정으로 나가면 담은 음식까지 그대로 두었다가 '이어서 하기'로 이어 감. '학습 끝내기'·끝 화면·처음부터·다른 학교나 날이면 새로. 그 사이 바꾼 수준과 '오늘 할 것'은 따름 */
+  const spot = () => `${school && school.s} ${day} ${kind}`, kept = () => !!S.keep && S.keep === spot();
+  function goOn() {
+    S.plan = ['day', 'fill', 'care', 'talk'].filter((a, i, L) => i > L.indexOf(S.at) && (a === 'care' ? careful(S.foods).length : opt.acts.includes(a)));
+    const f = { day: stepDay, fill: stepFill, care: stepCare, talk: stepTalk }[S.at]; S.keep = ''; enter(); if (S.at !== 'care' && !opt.acts.includes(S.at)) return next(); S.step = f; S.step();
+  }
+  function next() { stop(); const a = S.plan.shift(); S.at = a || ''; S.got = new Set(); S.more = false; if (a === 'care') S.ck = 0; if (a === 'talk') { S.face = new Map(); S.q = 0; } S.step = { day: stepDay, fill: stepFill, care: stepCare, talk: stepTalk }[a] || stepEnd; S.step(); }
   function small() { const x = document.exitFullscreen || document.webkitExitFullscreen; if (x && (document.fullscreenElement || document.webkitFullscreenElement)) { try { const q = x.call(document); if (q && q.catch) q.catch(() => {}); } catch (e) {} } }          /* 전체 화면에서 나옴 */
-  function leave() { stop(); small(); S.step = null; $('#act').hidden = true; box().textContent = ''; document.body.classList.remove('learn'); }
-  function home() { leave(); draw(); }
+  function leave() { if (S.step && S.at) S.keep = spot(); stop(); small(); S.step = null; $('#act').hidden = true; box().textContent = ''; document.body.classList.remove('learn'); }
+  function home() { leave(); S.keep = ''; draw(); }
 
   /* ── 요일 ── 그날 앞뒤로 사흘씩 일곱 장이 앞뒤로 섬. 답하면 어제 → 오늘 → 내일이 파도처럼 커지며 지나감 */
   function stepDay() {
@@ -2193,7 +2204,7 @@ const Meal = (() => {
   /* 학습은 늘 오늘 급식으로(2026-12-24 선생님). 오늘 급식이 없을 때만 보던 날 급식으로 하고, 요일 활동은 그때도 오늘 */
   function toToday() { const t = today(), k = kinds(t); if (day === t || !k.length) return; day = t; mon = monOf(t); note = ''; kind = k.includes(2) ? 2 : k[0]; }
   function openSet() {
-    toToday(); show('set'); $('#setDay').textContent = `${day === today() ? '' : '오늘은 급식이 없습니다. '}${when(day) ? when(day) + ' ' : ''}${md(day)} ${wd(day)}요일 ${KIND[kind]}`; $('#micTip').hidden = opt.lv !== '3';
+    toToday(); show('set'); const k = kept(); $('#setGo').textContent = k ? '이어서 하기' : '시작하기'; $('#setNew').hidden = !k; $('#setDay').textContent = `${day === today() ? '' : '오늘은 급식이 없습니다. '}${when(day) ? when(day) + ' ' : ''}${md(day)} ${wd(day)}요일 ${KIND[kind]}`; $('#micTip').hidden = opt.lv !== '3';
     $('#micTip').textContent = Ear.can() ? '말하기는 크롬·엣지·사파리에서 됩니다. 처음 한 번은 마이크를 써도 되는지 물으니 허용해 주세요. 말소리는 글자로 바꾸려고 구글이나 애플로 보내지고, 차름에는 남지 않습니다.' : Ear.has ? '지금은 마이크를 쓸 수 없어 쓰기만 나옵니다. 브라우저 설정에서 이 사이트의 마이크를 허용한 뒤 다시 열어 주세요.' : '이 브라우저에서는 쓰기만 나옵니다. 크롬이나 사파리로 열면 말하기도 됩니다.';
     document.querySelectorAll('#set [data-k] .opt,#set [data-m] .opt').forEach(b => { const g = b.parentNode.dataset, v = g.m ? opt.acts.includes(b.dataset.v) : opt[g.k] === b.dataset.v; b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); }); drawAl(); scrollTo(0, 0);
   }
@@ -2215,7 +2226,7 @@ const Meal = (() => {
     const b = e.target.closest('.opt'); if (!b) return; const g = b.parentNode.dataset, v = b.dataset.v;
     if (g.k) opt[g.k] = v; else { const has = opt.acts.includes(v); if (has && opt.acts.length === 1) return; opt.acts = ['day', 'fill', 'talk'].filter(x => x === v ? !has : opt.acts.includes(x)); } saveOpt(); const y = scrollY; openSet(); scrollTo(0, y);
   });
-  $('#learn').onclick = async () => { const my = turn; try { await week(monOf(today())); } catch (e) {} if (my !== turn) return; view = 'day'; roster.refresh(); openSet(); }; $('#setGo').onclick = () => { toToday(); begin(); };
+  $('#learn').onclick = async () => { const my = turn; try { await week(monOf(today())); } catch (e) {} if (my !== turn) return; view = 'day'; roster.refresh(); openSet(); }; $('#setGo').onclick = () => { toToday(); if (kept()) goOn(); else begin(); }; $('#setNew').onclick = () => { toToday(); begin(); };
 
   /* ── 출력: 오려 붙이기(빈 식판 + 칸 크기 그대로인 카드) · 식판 색칠하기 · 음식 색칠하기 ──
      색칠 도안은 선생님이 쓰기로 고른 것(line/list.json의 ok)만. 주소에 ?draft를 붙이면 아직 안 고른 것도 미리 봄 */
@@ -2374,7 +2385,7 @@ const Meal = (() => {
     addEventListener('popstate', e => {
       at = mark(e.state); if (wait) { clearTimeout(wait); wait = 0; sync(); return; }
       if (at && !$('#find').hidden && school) $('#back').onclick();                                       /* 앞으로 가기(→): 학교 찾기에서 보던 급식으로 */
-      while (deep() > at) { if (!$('#prt').hidden) shutPrint(); else if (!$('#act').hidden) { setAdmin(false); if (at === 2) { leave(); openSet(); } else home(); } else if (!$('#set').hidden) { show('main'); draw(); } else openFind(); }
+      while (deep() > at) { if (!$('#prt').hidden) shutPrint(); else if (!$('#act').hidden) { setAdmin(false); leave(); if (at === 2) openSet(); else draw(); } else if (!$('#set').hidden) { show('main'); draw(); } else openFind(); }
       sync();
     });
     const ob = new MutationObserver(sync); ['main', 'find', 'set', 'act', 'prt'].forEach(k => ob.observe($('#' + k), { attributes: true, attributeFilter: ['hidden'] }));
