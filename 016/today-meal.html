@@ -1135,6 +1135,7 @@ const Meal = (() => {
     if (at >= 0 && (name.endsWith(own) || h && h[1].length > at)) h = [name, name.slice(0, at), name.slice(at)];   /* 그림 이름이 그대로 들어 있으면 그 이름을 크게(친환경 + 보리밥), 한가운데서 나누지 않음(숙주나물무침) */
     else if (h && /^(밥|김치)$/.test(h[2]) && !['rice-white', 'rice-mix', 'kimchi'].includes(pic)) h = null;   /* 차조밥·갓김치처럼 그림이 따로 있으면 나누지 않음 */
     if (h && h[2] === '국수' && /.막$/.test(h[1])) h = [name, h[1].slice(0, -1), '막국수'];
+    if (h && h[2] === '장조림' && /(?:고추|된|쌈|춘)$/.test(h[1]) && !/꽈리고추$/.test(h[1])) { const m = h[1].match(/^(.*?)((?:약?고추|된|쌈|춘))$/); h = [name, m[1], m[2] + '장조림']; }      /* 어묵채고추장조림은 장조림이 아니라 고추장조림 */
     const cut = h && h[1].trim().length > 1;                                 /* 한 글자 앞말(무밥·백김치)은 나누지 않음 */
     return { name, pre: cut ? h[1].trim() : '', head: cut ? h[2] : name, pic, kind: k, slot: k === '-면' && SOUPY.test(name.replace(/&.*$/, '')) && !DRY.test(name) ? 'soup' : k ? slotOf(k) : 'side' };
   }
@@ -2294,7 +2295,7 @@ const Meal = (() => {
     [[+day.slice(4, 6), '월'], [+day.slice(6), '일'], [wd(day), '요일']].forEach(([v, u]) => date.append(el('i', '', trace ? String(v) : ''), el('span', '', u)));
     /* 급식 */
     const T = tray(ds), P = seats(ds), four = P.four, X = T.extra.slice(0, 4); L.append(el('h5', '', { 1: '오늘 아침', 2: '오늘 점심', 3: '오늘 저녁' }[prAt.k]));
-    const t = cut ? el('div', 'tray' + (four ? ' four' : '')) : flat(T.t); t.prepend(pic(MEAL + (four ? 'tray/tray4.webp' : 'tray/tray.webp'), 'bg')); t.querySelectorAll('.tag,.no').forEach(x => x.remove()); t.querySelectorAll('img:not(.bg)').forEach(x => waits.push(x.decode().catch(() => {}))); L.append(t);
+    const t = cut ? el('div', 'tray' + (four ? ' four' : '')) : flat(T.t); t.prepend(pic(MEAL + (four ? 'tray/tray4.webp' : 'tray/tray.webp'), 'bg')); t.querySelectorAll('.tag').forEach(x => x.remove()); t.querySelectorAll('img:not(.bg)').forEach(x => waits.push(x.decode().catch(() => {}))); L.append(t);      /* 그림이 아직 없는 음식은 칸에 이름이 나옴 */
     if (X.length) { const b = el('div', 'aby'); X.forEach(d => { const q = el('i', cut ? 'box' : ''); if (!cut) q.append(d.pic ? pic(shot(d)) : el('b', '', word(d))); b.append(q); }); L.append(b); }
     /* 이름 쓰기: 식판에 놓인 차례대로 일곱까지 */
     const seen = new Set(), N = ds.filter(d => d.slot && !d.to && !P.sub.includes(d) && !P.free.includes(d)).filter(d => { const w = word(d); if (seen.has(w)) return false; seen.add(w); return true; }).slice(0, 7);
