@@ -162,8 +162,13 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 #hits b{display:block;font-size:21px;font-weight:700;line-height:1.35}
 #hits span{display:block;font-size:15px;color:var(--sub);line-height:1.4}
 #mine{margin-top:26px}#mine p{font-size:17px;color:var(--sub);margin-bottom:9px}#mine b{color:var(--ink);font-weight:700;margin-left:.2em}
-#mine .mt{margin-top:20px;color:var(--ink);font-weight:700}#mine .mt span{display:block;font-weight:400;color:var(--sub);font-size:16px}
-#trayPick .opt{flex-direction:row;align-items:center;gap:14px}#trayPick img{width:76px;flex:none}#find.has{padding-bottom:84px}@media (max-width:640px){#trayPick .opt{flex-direction:column;align-items:flex-start;gap:8px}}
+#mine .mt{margin:12px 0 6px;font-size:16px}
+#trayPick{display:flex;gap:8px}
+#trayPick button{display:flex;align-items:center;gap:8px;min-height:44px;padding:5px 12px 5px 7px;border:1.5px solid #b4c4bb;border-radius:6px;font-size:15px;color:var(--sub);white-space:nowrap}
+#trayPick img{width:42px;flex:none;opacity:.6}
+@media (max-width:350px){#trayPick button{gap:6px;padding:5px 8px 5px 6px;font-size:14px}#trayPick img{width:36px}}
+#trayPick .on{border-color:var(--math);background:#fbfcfa;color:var(--ink);font-weight:700}#trayPick .on img{opacity:1}
+#find.has{padding-bottom:84px}
 #find.busy #mine,#find.busy .pro{display:none}
 #find .pro{margin-top:30px;font-size:16px;line-height:1.5;color:var(--sub);word-break:keep-all}#find .pro a{display:block;width:max-content;font-size:20px;font-weight:700;color:var(--deep);text-decoration:none;border-bottom:2px solid var(--deep);margin-bottom:5px}
 #back{margin-top:22px;font-size:17px;color:var(--sub);border-bottom:1px solid #93a69c;padding:8px 0}
@@ -539,7 +544,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <p id="msg" role="status"></p>
     <ul id="hits"></ul>
     <div id="mine" hidden><p>지금 학교 <b></b></p>
-      <p class="mt">우리 학교 식판 <span id="trayTip"></span></p><div class="opts" id="trayPick" role="group" aria-label="식판"></div></div>
+      <p class="mt">우리 학교 식판 <span id="trayTip"></span></p><div id="trayPick" role="group" aria-label="식판"></div></div>
     <button id="back" hidden>돌아가기</button>
     <p class="pro"><a id="toPlan" href="https://shim-sung-hyun.github.io/charum-meal/016/meal-plan.html">영양사용</a>한 주 식단을 짜면서 열량·영양소·알레르기를 봅니다.</p>
   </div>
@@ -1589,9 +1594,9 @@ const Meal = (() => {
 
   /* ── 학교 찾기 ── */
   function show(w) { ['main', 'find', 'set'].forEach(k => $('#' + k).hidden = w !== k); document.body.classList.toggle('setup', w !== 'main'); }
-  [['3', '반찬 칸 셋', 'tray'], ['4', '반찬 칸 넷', 'tray4']].forEach(([v, n, f]) => { const b = el('button', 'opt'); b.dataset.v = v; b.append(img('tray/' + f + '.webp'), n); b.onclick = () => { if (!school) return; school.tray = v; store.set('webapp.meal.school', school); useTray(); myTray(); }; $('#trayPick').append(b); });
+  [['3', '반찬 칸 셋', 'tray'], ['4', '반찬 칸 넷', 'tray4']].forEach(([v, n, f]) => { const b = el('button'); b.dataset.v = v; b.append(img('tray/' + f + '.webp'), n); b.onclick = () => { if (!school) return; school.tray = v; store.set('webapp.meal.school', school); useTray(); myTray(); }; $('#trayPick').append(b); });
   function myTray() {
-    document.querySelectorAll('#trayPick .opt').forEach(b => { const v = TRAY() === b.dataset.v; b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); }); $('#trayTip').textContent = TRAY() ? '날마다 이 식판이 나옵니다. 실제와 다르면 바꿔 주세요.' : '실제와 같은 것을 골라 주세요.';
+    document.querySelectorAll('#trayPick button').forEach(b => { const v = TRAY() === b.dataset.v; b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); }); $('#trayTip').textContent = TRAY() ? '' : '— 실제와 같은 것을 골라 주세요';
     $('#mine').hidden = !school; $('#find').classList.toggle('has', !!school); $('#mine b').textContent = school ? school.n : '';
   }
   function openFind() { show('find'); myTray(); $('#back').hidden = !school; $('#q').value = ''; $('#hits').textContent = ''; $('#msg').textContent = ''; $('#find').classList.remove('busy'); scrollTo(0, 0); if (matchMedia('(pointer:fine)').matches) $('#q').focus(); }
