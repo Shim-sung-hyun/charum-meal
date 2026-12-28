@@ -13,6 +13,7 @@
   2) 받은 그림: tools/meal-take.py open → 하나씩 봄 → cut(뒤에서) → look → reg.txt 쓰기 → put. 쓰는 법은 그 도구 맨 위.
   3) 같은 음식 잇기: 이름만 다른 같은 음식을 match.json "same"에. 비슷하지만 다른 음식은 잇지 않음.
   4) 확인: node --max-old-space-size=1200 tools/meal-missing.js --who 새id,새id… 와 --changed 를 한 줄도 빠짐없이 읽기(부탁해 둔 음식은 --changed에 안 나옴 — 2026-12-27에 참치김치찌개 170번이 김치 없는 찌개로 붙을 뻔함) · --blocked · 화면에서 식판 보기 · check-files.py · sync-modules.py --check. · 규칙은 새로 부탁할 때도 --who로 미리 읽기("보쌈김치" 356번, "레몬무쌈"이 새 그림으로 넘어갈 뻔함). · 영양값(nutri.json)은 받아 둔 급식 자료(/tmp/charum-nutri)가 없으면 새로 만들지 말고 비슷한 음식 값(meal-nutri.js에 적은 짝)을 그대로 더함. · 넣은 음식이 제 이름에 제 그림으로 뜨는지 꼭 볼 것(레몬무절임은 규칙을 좁히다 제 이름이 빠졌고, 굴무나물은 옛 잇기가 앞서 있었음). "3종…"처럼 숫자로 시작하거나 "&"가 든 이름은 규칙이 안 먹을 때가 있어 match.json "same"에 적음. 이상한 것을 먼저 새 장으로 옮겼으면 오릴 때 meal-take.py cut --next(옮기기 전 next.json).
+     · 주식으로 나오는 면(파스타·볶음면·우동·쟁반국수)은 index.json의 slot을 "rice"로 두고 meal-food.py --refit(2026-12-28 — "side"면 그날 밥 칸이 빔). 밥이 함께 나온 날은 앱이 알아서 반찬 칸에 놓음.
   5) 이 글의 '살아 있는 글'과 '찬 정도' 두 줄을 고쳐 적고 올림.
 - 그림에서 거르는 것(선생님 말씀 모음): 다른 음식 · 네 귀퉁이와 가운데처럼 규칙적 · X자·꽃잎·줄 · 고명처럼 빙 둘러 얹음 · 빈약하거나 꽉 참 · 글자·그릇·접시 · 칸 밖으로 잘림. 간식은 거의 한 개, 깎은 과일 서너 쪽, 채는 손가락 마디 두 개.
 - 준비물: pip install pillow numpy scipy onnxruntime (바탕 지우개 모델은 저절로 받음). 오리기는 한 장에 1분·메모리 6GB, 둘까지만 함께. 화면 보기는 NODE_PATH=$(npm root -g) node tools/meal-shot.js 폴더 끼니.json. 새 세션에서는 급식 자료(meal-day.js의 폴더)와 --blocked의 앞 결과가 없으니 처음 한 번 새로 받고, --blocked는 고치기 전에 한 번 뽑아 두고 견줌.

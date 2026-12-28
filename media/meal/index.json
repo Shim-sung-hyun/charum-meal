@@ -22714,7 +22714,7 @@
  "sukju-myeon": {
   "file": "food/sukju-myeon.webp",
   "name": "쇠고기숙주볶음면",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    457,
    295
@@ -24884,7 +24884,7 @@
  "galbi-pasta": {
   "file": "food/galbi-pasta.webp",
   "name": "매운갈비파스타",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    440,
    296
@@ -28168,7 +28168,7 @@
  "japchae-pasta": {
   "file": "food/japchae-pasta.webp",
   "name": "잡채파스타",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    460,
    318
@@ -28287,7 +28287,7 @@
  "mara-junghwamyeon": {
   "file": "food/mara-junghwamyeon.webp",
   "name": "마라중화면",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    469,
    436
@@ -29802,7 +29802,7 @@
  "duyu-myeon": {
   "file": "food/duyu-myeon.webp",
   "name": "야채두유면",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    465,
    421
@@ -31096,7 +31096,7 @@
  "oyster-pasta": {
   "file": "food/oyster-pasta.webp",
   "name": "오이스터파스타",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    470,
    317
@@ -33755,7 +33755,7 @@
  "jajang-udong": {
   "file": "food/jajang-udong.webp",
   "name": "자장볶음우동",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    430,
    333
@@ -34571,7 +34571,7 @@
  "jaengbanguksu": {
   "file": "food/jaengbanguksu.webp",
   "name": "쟁반국수",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    418,
    342
@@ -36888,7 +36888,7 @@
  "kungpaochikinpaseuta": {
   "file": "food/kungpaochikinpaseuta.webp",
   "name": "쿵파오치킨파스타",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    366,
    306
@@ -36916,7 +36916,7 @@
  "gesaloiseuteopaseuta": {
   "file": "food/gesaloiseuteopaseuta.webp",
   "name": "게살오이스터파스타",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    386,
    318
@@ -37689,7 +37689,7 @@
  "pusilrinaengpaseuta": {
   "file": "food/pusilrinaengpaseuta.webp",
   "name": "푸실리냉파스타",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    414,
    398
@@ -40127,7 +40127,7 @@
  "haemuljjamppongbokeummyeon": {
   "file": "food/haemuljjamppongbokeummyeon.webp",
   "name": "해물짬뽕볶음면",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    458,
    364
@@ -41634,7 +41634,7 @@
  "kkareubobuldakudong": {
   "file": "food/kkareubobuldakudong.webp",
   "name": "까르보불닭우동",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    450,
    346
@@ -42220,7 +42220,7 @@
  "junghwajeyukbokeummyeon": {
   "file": "food/junghwajeyukbokeummyeon.webp",
   "name": "중화제육볶음면",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    471,
    380
@@ -42462,7 +42462,7 @@
  "majeudong": {
   "file": "food/majeudong.webp",
   "name": "마제우동",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    465,
    340
@@ -42818,7 +42818,7 @@
  "haemuljjajangbokeumudong": {
   "file": "food/haemuljjajangbokeumudong.webp",
   "name": "해물짜장볶음우동",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    478,
    366
@@ -43784,7 +43784,7 @@
  "soegogijjajangudong": {
   "file": "food/soegogijjajangudong.webp",
   "name": "쇠고기짜장우동",
-  "slot": "side",
+  "slot": "rice",
   "size": [
    413,
    401
