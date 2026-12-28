@@ -2530,12 +2530,6 @@
    "note": "PROMPTS-016-food-76.txt",
    "pieces": [
     {
-     "id": "kenteokipeuraideudubu",
-     "name": "켄터키프라이드두부",
-     "kind": "side",
-     "rule": "^(켄터키프라이드두부|프라이드두부)$"
-    },
-    {
      "id": "haemegeukkaseu",
      "name": "햄에그까스",
      "kind": "side",
@@ -2908,12 +2902,6 @@
      "rule": "^(비엔나푸실리조림)$"
     },
     {
-     "id": "chijeuseuteikeu",
-     "name": "치즈스테이크",
-     "kind": "side",
-     "rule": "^(치즈스테이크)$"
-    },
-    {
      "id": "jjamppongmatgunmandu",
      "name": "짬뽕맛군만두",
      "kind": "side",
@@ -2996,12 +2984,6 @@
      "name": "불고기피도그",
      "kind": "side",
      "rule": "^(불고기피도그)$"
-    },
-    {
-     "id": "dwaejigogitwigim",
-     "name": "돼지고기튀김",
-     "kind": "side",
-     "rule": "^(돼지고기튀김)$"
     },
     {
      "id": "maekomjokbalbokeum",
@@ -3215,12 +3197,6 @@
    "kind": "side",
    "note": "PROMPTS-016-food-77.txt",
    "pieces": [
-    {
-     "id": "potetodubuseutik",
-     "name": "포테토두부스틱",
-     "kind": "side",
-     "rule": "^(포테토두부스틱|포테이토두부스틱)$"
-    },
     {
      "id": "rojegamjanyokki",
      "name": "로제감자뇨끼",
@@ -12383,13 +12359,45 @@
      "id": "paesyeonhureucheu",
      "name": "패션후르츠",
      "kind": "snack",
-     "rule": "^패션후르츠$"
+     "rule": "^(패션후르츠)$"
     },
     {
      "id": "aiseukeurimchyureoseu",
      "name": "아이스크림츄러스",
      "kind": "snack",
-     "rule": "^아이스크림츄러스$"
+     "rule": "^(아이스크림츄러스)$"
+    }
+   ]
+  },
+  {
+   "n": 1330,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-89.txt",
+   "pieces": [
+    {
+     "id": "kenteokipeuraideudubu",
+     "name": "켄터키프라이드두부",
+     "kind": "side",
+     "rule": "^(켄터키프라이드두부|프라이드두부)$"
+    },
+    {
+     "id": "chijeuseuteikeu",
+     "name": "치즈스테이크",
+     "kind": "side",
+     "rule": "^(치즈스테이크)$"
+    },
+    {
+     "id": "dwaejigogitwigim",
+     "name": "돼지고기튀김",
+     "kind": "side",
+     "rule": "^(돼지고기튀김)$"
+    },
+    {
+     "id": "potetodubuseutik",
+     "name": "포테토두부스틱",
+     "kind": "side",
+     "rule": "^(포테토두부스틱|포테이토두부스틱)$"
     }
    ]
   }
@@ -12424,5 +12432,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 1329
+ "last": 1330
 }
