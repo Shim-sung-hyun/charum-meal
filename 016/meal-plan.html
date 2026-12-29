@@ -32,7 +32,7 @@ window.MealMove = (function () {
       done = true; setTimeout(function () { root.style.visibility = ''; }, 8000); var h = hashBut(x.length > 6 ? 'moved=' + x : ''); L.replace(NEW + PAGE + '.html' + L.search + (h ? '#' + h : ''));
     }).catch(function () { clearTimeout(late); if (!done) stay(); });
   } else if (L.hostname === 'www.charum.org') {
-    var from = document.referrer.indexOf('https://' + OLD + '/') === 0, m = L.hash.match(/[#&]moved=([^&]*)/), flag = 'webapp.meal.from.' + PAGE;
+    var from = document.referrer.indexOf('https://' + OLD + '/') === 0, m = L.hash.match(/[#&]moved=([^&]*)/), flag = 'webapp.meal.from.' + PAGE; M.beta = from;      /* 베타 주소로 들어온 사람 — 급식 화면에서 설치를 권함(#toInst) */
     if (from && !get(flag)) try {
       var d = m ? JSON.parse(decodeURIComponent(m[1])) : {}; pupils(d); keys.forEach(function (k) { if (typeof d[k] === 'string' && get(k) === null) { JSON.parse(d[k]); localStorage.setItem(k, d[k]); } });
       localStorage.setItem(flag, '1'); M.came = !!m;
