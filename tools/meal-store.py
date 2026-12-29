@@ -31,6 +31,7 @@ def wait(h):
         L = [r for r in (api(f'repos/{REPO}/actions/workflows/r2.yml/runs?head_sha={h}&per_page=10') or {}).get('workflow_runs', []) if r['event'] == 'push']
         if L and L[0]['status'] == 'completed':
             if L[0]['conclusion'] == 'success': print('R2까지 올라감. 이제 charum-meal을 올려도 됩니다.'); return
+            if L[0]['conclusion'] == 'cancelled' and (n := fetch()[0]) != h: h = n; continue   # 뒤에 올린 것이 이어받음
             sys.exit(f"R2에 올리지 못함({L[0]['conclusion']}). 백업에는 있음. charum-meal은 아직 올리지 말고 기록을 볼 것: {L[0]['html_url']}")
         if not L and time.time() - t > 90: sys.exit('R2 당번이 돌지 않음. 백업에는 있음. charum-meal은 아직 올리지 말고 백업 저장소의 Actions를 볼 것.')
         time.sleep(6)
