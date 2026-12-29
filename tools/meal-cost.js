@@ -6675,6 +6675,18 @@ gochujeon: 풋고추25 돼지앞다리25 달걀15 식용유5
 dubusogogibokeum: 두부60 소고기25 양파10
 vita500: 주스100
 cherijyubillesoda: 주스150
+ojingeohaejangguk: 오징어30 콩나물30 무20 대파5
+hunjeoriyeongyangjorim: 오리고기65 견과12 당근10
+eomukmechurialgonyakjorim: 어묵25 메추리알25 곤약20
+haemttangkonggamjajorim: 감자50 햄20 땅콩8
+rajogi: 닭고기75 피망10 표고버섯6 식용유8
+memiljeon: 부침가루25 알배추20 쪽파5 식용유5
+dalgyalpyogobokeum: 달걀45 표고버섯20 쪽파3
+gwanjamakeunguk: 가리비25 무30 대파5
+jjokpamyeolchimuchim: 쪽파35 잔멸치5
+teolregi: 밀가루35 건새우5 감자20 애호박15 된장10
+dakgochujangbulgogi: 닭고기80 양파20 고추장10
+danbaechujijim: 얼갈이배추60 된장8 잔멸치2
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
