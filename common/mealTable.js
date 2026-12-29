@@ -36,7 +36,7 @@ const Meal = (() => {
   const RAW = /^(과일|감자|고구마|소시지|두부|달걀|채류|채소|어묵)$/, TASTE = /^(?:우리밀|미니|한입|통)*(녹차|초코|말차|커피|모카|카라멜|크림|팥|단팥|슈크림|커스터드|생크림|치즈)$/;           /* 앞말이 재료뿐이면('단호박&고구마튀김') 통째로 보고, 요리면('떡갈비&파채무침') 앞 음식만 봄 */
   const twin = x => x.replace(/쇠고기/g, '소고기').replace(/계란/g, '달걀');
   let KNOWN = new Map();                                                 /* 한 번 읽은 이름은 다시 규칙을 훑지 않음 */
-  const find = n => { let k = KNOWN.get(n); if (k === undefined) KNOWN.set(n, k = seek(n)); return k; };
+  const find = n => { let k = KNOWN.get(n); if (k === undefined) { k = seek(n); if (!PICS[k]) { const m = n.replace(/([가-힣])맛\s?(?=[가-힣]{2})(?!살|탕|김|간장)/, '$1'), j = m !== n && seek(m); if (PICS[j]) k = j; } KNOWN.set(n, k); } return k; };          /* 그림을 못 찾은 '불닭맛팽이버섯'은 '맛'을 빼고 한 번 더(2026-12-29) */
   function seek(n) {
     const n0 = n.replace(/[^가-힣a-zA-Z&/,]/g, ''); n = SPELL.reduce((x, [re, to]) => x.replace(re, to), n0); const same = SAME.get(twin(n0)) || SAME.get(twin(n)); if (same && has(same)) return same;   /* 같은 음식인데 이름만 다른 것(match.json의 same)은 규칙보다 먼저 */
     const p = n.split(/[&/,]/).filter(Boolean);   /* 급식표에 다르게 적힌 말(쁘링클·짬봉·모밀)은 그림을 찾을 때만 바로잡음 */
