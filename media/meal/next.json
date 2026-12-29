@@ -2,58 +2,6 @@
  "설명": "받을 급식 그림(프롬프트 media/prompts/PROMPTS-016-food-8.txt의 장 차례). rule은 match.json에 이미 들어 있음(그림이 올 때까지 비슷한 그림이나 글씨(-)로 이어 둠) — 받으면 tools/meal-food.py로 넣고, match.json에서 rule이 같은 줄의 이름만 새 id로 바꾸고 say.json에 한 줄, 그 장을 여기서 지움.",
  "sheets": [
   {
-   "n": 2341,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-142.txt",
-   "pieces": [
-    {
-     "id": "kongdakkongdak",
-     "name": "콩닭콩닭",
-     "kind": "side",
-     "rule": "^콩닭콩닭$"
-    },
-    {
-     "id": "keolrinibokeum",
-     "name": "컬리니볶음",
-     "kind": "side",
-     "rule": "^(?:건)?컬리니(?:들깨)?볶음$"
-    },
-    {
-     "id": "yangbaechukeilssam",
-     "name": "양배추케일쌈",
-     "kind": "side",
-     "rule": "^(?:양배추&?케일|케일&?양배추)(?:쌈|숙쌈|찜|젓장)?$"
-    },
-    {
-     "id": "ppaeppaetteok",
-     "name": "빼빼떡",
-     "kind": "snack",
-     "rule": "^빼빼떡$"
-    }
-   ]
-  },
-  {
-   "n": 2342,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-142.txt",
-   "pieces": [
-    {
-     "id": "dalsasak",
-     "name": "달사삭",
-     "kind": "snack",
-     "rule": "^달사삭(?:단짠)?(?:초코볼)?$"
-    },
-    {
-     "id": "yeongsimipai",
-     "name": "영심이파이",
-     "kind": "snack",
-     "rule": "^(?:수제)?(?:우리학교)?영심이파이(?:&?딸기)?$"
-    }
-   ]
-  },
-  {
    "n": 2343,
    "cells": "2x2",
    "kind": "side",

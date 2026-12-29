@@ -93631,5 +93631,80 @@
   ],
   "names": [],
   "on": "on/kkeulredoreuba.webp"
+ },
+ "kongdakkongdak": {
+  "file": "food/kongdakkongdak.webp",
+  "name": "콩닭콩닭",
+  "slot": "side",
+  "size": [
+   410,
+   364
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kongdakkongdak.webp",
+  "dish": "dish/kongdakkongdak.webp"
+ },
+ "keolrinibokeum": {
+  "file": "food/keolrinibokeum.webp",
+  "name": "컬리니볶음",
+  "slot": "side",
+  "size": [
+   373,
+   338
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/keolrinibokeum.webp",
+  "dish": "dish/keolrinibokeum.webp"
+ },
+ "yangbaechukeilssam": {
+  "file": "food/yangbaechukeilssam.webp",
+  "name": "양배추케일쌈",
+  "slot": "side",
+  "size": [
+   426,
+   370
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/yangbaechukeilssam.webp",
+  "dish": "dish/yangbaechukeilssam.webp"
+ },
+ "ppaeppaetteok": {
+  "file": "food/ppaeppaetteok.webp",
+  "name": "빼빼떡",
+  "slot": "snack",
+  "size": [
+   409,
+   344
+  ],
+  "names": [],
+  "on": "on/ppaeppaetteok.webp"
+ },
+ "dalsasak": {
+  "file": "food/dalsasak.webp",
+  "name": "달사삭",
+  "slot": "snack",
+  "size": [
+   288,
+   367
+  ],
+  "names": [],
+  "on": "on/dalsasak.webp"
+ },
+ "yeongsimipai": {
+  "file": "food/yeongsimipai.webp",
+  "name": "영심이파이",
+  "slot": "snack",
+  "size": [
+   330,
+   332
+  ],
+  "names": [],
+  "on": "on/yeongsimipai.webp"
  }
 }

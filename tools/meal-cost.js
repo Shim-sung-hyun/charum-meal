@@ -6695,6 +6695,12 @@ chamkkaebol: 찹쌀25 팥15 깨4 식용유5
 keuromelro: 빵50 과자8
 chokokeureonchi: 초콜릿15 과자10
 kkeulredoreuba: 아이스크림60 초콜릿12 과자4
+kongdakkongdak: 닭고기80 콩나물30 양파15 대파5 고추장8
+keolrinibokeum: 브로콜리50 식용유2
+yangbaechukeilssam: 양배추40 상추15
+ppaeppaetteok: 떡50 초콜릿10 과자3
+dalsasak: 초콜릿12 과자8
+yeongsimipai: 빵40 생크림12 청포도8 블루베리2
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
