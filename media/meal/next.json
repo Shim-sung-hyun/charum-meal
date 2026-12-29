@@ -1,6 +1,71 @@
 {
  "설명": "받을 급식 그림(프롬프트 media/prompts/PROMPTS-016-food-8.txt의 장 차례). rule은 match.json에 이미 들어 있음(그림이 올 때까지 비슷한 그림이나 글씨(-)로 이어 둠) — 받으면 tools/meal-food.py로 넣고, match.json에서 rule이 같은 줄의 이름만 새 id로 바꾸고 say.json에 한 줄, 그 장을 여기서 지움.",
- "sheets": [],
+ "sheets": [
+  {
+   "n": 2329,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-137.txt",
+   "pieces": [
+    {
+     "id": "gochujeon",
+     "name": "고추전",
+     "kind": "side",
+     "rule": "^(?:풋고추전|청양고추전|고추전|고추동그랑땡|고추고기전)$"
+    },
+    {
+     "id": "dubusogogibokeum",
+     "name": "두부소고기볶음",
+     "kind": "side",
+     "rule": "^(?:두부[소쇠]고기볶음|[소쇠]고기두부볶음)$"
+    },
+    {
+     "id": "vita500",
+     "name": "비타500",
+     "kind": "drink",
+     "rule": "^비타$"
+    },
+    {
+     "id": "cherijyubillesoda",
+     "name": "체리쥬빌레소다",
+     "kind": "drink",
+     "rule": "^체리[쥬주]빌레(?:밀키)?(?:소다|에이드)$"
+    }
+   ]
+  },
+  {
+   "n": 2330,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-137.txt",
+   "pieces": [
+    {
+     "id": "baengeopogui",
+     "name": "뱅어포구이",
+     "kind": "side",
+     "rule": "^뱅어포(?:양념|간장|고추장)?구이$"
+    },
+    {
+     "id": "ssiseunkimchi",
+     "name": "씻은김치",
+     "kind": "side",
+     "rule": "^(?:씻은(?:배추)?김치|씻은묵은지|묵은지씻은김치)$"
+    },
+    {
+     "id": "chogyetang",
+     "name": "초계탕",
+     "kind": "soup",
+     "rule": "^(?:초계탕|초계냉탕)$"
+    },
+    {
+     "id": "kkaennipbuchujeon",
+     "name": "깻잎부추전",
+     "kind": "side",
+     "rule": "^(?:깻잎부추전|부추깻잎전)$"
+    }
+   ]
+  }
+ ],
  "trial": [
   {
    "id": "bomdong",
@@ -31,5 +96,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2328
+ "last": 2330
 }
