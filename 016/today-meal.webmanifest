@@ -9,6 +9,12 @@
   "orientation": "any",
   "background_color": "#CFDAD3",
   "theme_color": "#CFDAD3",
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://shim-sung-hyun.github.io/charum-meal/016/today-meal.webmanifest"
+    }
+  ],
   "icons": [
     {
       "src": "https://shim-sung-hyun.github.io/web_app/media/brand/icons/016-192.png",
