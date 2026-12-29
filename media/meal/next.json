@@ -1184,6 +1184,166 @@
      "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:고기오징어순대전)$"
     }
    ]
+  },
+  {
+   "n": 2323,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-135.txt",
+   "pieces": [
+    {
+     "id": "eolkeunmujorim",
+     "name": "얼큰무조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:얼큰무조림)$"
+    },
+    {
+     "id": "saeusalmiyeokguk",
+     "name": "새우살미역국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:새우살미역국|건새우미역국)$"
+    },
+    {
+     "id": "samsaekkkultteok",
+     "name": "삼색꿀떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:삼색꿀떡)$"
+    },
+    {
+     "id": "danhobakjuk",
+     "name": "단호박죽",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:단호박죽)$"
+    }
+   ]
+  },
+  {
+   "n": 2324,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-135.txt",
+   "pieces": [
+    {
+     "id": "oridoenjangjumulreokmodeumssam",
+     "name": "오리된장주물럭&모듬쌈",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:오리된장주물럭&?모듬쌈)$"
+    },
+    {
+     "id": "yuringidonkkaseusaelreodeu",
+     "name": "유린기돈까스샐러드",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:유린기돈까스샐러드)$"
+    },
+    {
+     "id": "sutbulmatdaksaljorim",
+     "name": "숯불맛닭살조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:숯불맛닭살조림)$"
+    },
+    {
+     "id": "sunsaldaegutang",
+     "name": "순살대구탕",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:순살대구탕|지리순살대구탕)$"
+    }
+   ]
+  },
+  {
+   "n": 2325,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-135.txt",
+   "pieces": [
+    {
+     "id": "ttalgioksusugwaja",
+     "name": "딸기옥수수과자",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:딸기옥수수과자)$"
+    },
+    {
+     "id": "bunhongyeongeunpikeul",
+     "name": "분홍연근피클",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:분홍연근피클)$"
+    },
+    {
+     "id": "konggaruchijeugaraetteok",
+     "name": "콩가루치즈가래떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩가루치즈가래떡)$"
+    },
+    {
+     "id": "guldangmyeonguk",
+     "name": "굴당면국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:굴당면국)$"
+    }
+   ]
+  },
+  {
+   "n": 2326,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-135.txt",
+   "pieces": [
+    {
+     "id": "gulrimonmyeon",
+     "name": "굴림온면",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:굴림온면)$"
+    },
+    {
+     "id": "ttalgisaengkeurimchapssalringtteok",
+     "name": "딸기생크림찹쌀링떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:딸기생크림찹쌀링떡)$"
+    },
+    {
+     "id": "rojechikintendeonyokki",
+     "name": "로제치킨텐더뇨끼",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:로제치킨텐더뇨끼)$"
+    },
+    {
+     "id": "gompimiyeokhoe",
+     "name": "곰피미역회",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:곰피미역회)$"
+    }
+   ]
+  },
+  {
+   "n": 2327,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-135.txt",
+   "pieces": [
+    {
+     "id": "maneulguisangchu",
+     "name": "마늘구이&상추",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:마늘구이&?상추)$"
+    },
+    {
+     "id": "dongjipatyanggaeng",
+     "name": "동지팥양갱",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:동지팥양갱)$"
+    },
+    {
+     "id": "baechumulgimchi",
+     "name": "배추물김치",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:배추물김치)$"
+    },
+    {
+     "id": "sagwachaltteok",
+     "name": "사과찰떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사과찰떡|사과보름달떡)$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -1216,5 +1376,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2322
+ "last": 2327
 }
