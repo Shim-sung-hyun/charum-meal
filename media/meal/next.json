@@ -212,12 +212,6 @@
      "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:낙삼새덮밥)$"
     },
     {
-     "id": "nokchaganasyutteok",
-     "name": "녹차가나슈떡",
-     "kind": "snack",
-     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:녹차가나슈떡)$"
-    },
-    {
      "id": "nunkkotseunouchikin",
      "name": "눈꽃스노우치킨",
      "kind": "side",
@@ -558,12 +552,6 @@
      "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:짬뽕치킨)$"
     },
     {
-     "id": "chijeujjondeukbol",
-     "name": "치즈쫀득볼",
-     "kind": "snack",
-     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈쫀득볼)$"
-    },
-    {
      "id": "karekeurimtteokudong",
      "name": "카레크림떡우동",
      "kind": "side",
@@ -583,12 +571,6 @@
    "kind": "side",
    "note": "PROMPTS-016-food-134.txt",
    "pieces": [
-    {
-     "id": "kongnamulyeongyangjuk",
-     "name": "콩나물영양죽",
-     "kind": "rice",
-     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩나물영양죽)$"
-    },
     {
      "id": "keuraepmayodeopbap",
      "name": "크랩마요덮밥",
@@ -1102,12 +1084,6 @@
      "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:구워먹는치즈떡|구워먹는 치즈떡|치즈떡)$"
     },
     {
-     "id": "seutebiabangto",
-     "name": "스테비아방토",
-     "kind": "snack",
-     "rule": "^(스테비아방토|스테비아대추방울토마토)$"
-    },
-    {
      "id": "angbeoteohodugwaja",
      "name": "앙버터호두과자",
      "kind": "snack",
@@ -1344,6 +1320,38 @@
      "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:사과찰떡|사과보름달떡)$"
     }
    ]
+  },
+  {
+   "n": 2328,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-136.txt",
+   "pieces": [
+    {
+     "id": "seutebiabangto",
+     "name": "스테비아방토",
+     "kind": "snack",
+     "rule": "^(스테비아방토|스테비아대추방울토마토)$"
+    },
+    {
+     "id": "chijeujjondeukbol",
+     "name": "치즈쫀득볼",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:치즈쫀득볼)$"
+    },
+    {
+     "id": "nokchaganasyutteok",
+     "name": "녹차가나슈떡",
+     "kind": "snack",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:녹차가나슈떡)$"
+    },
+    {
+     "id": "kongnamulyeongyangjuk",
+     "name": "콩나물영양죽",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|한돈|순살|국산|직접담근)*(?:콩나물영양죽)$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -1376,5 +1384,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2327
+ "last": 2328
 }
