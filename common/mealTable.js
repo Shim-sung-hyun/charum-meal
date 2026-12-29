@@ -20,7 +20,8 @@ const Meal = (() => {
   const HEAD = /^(.+?)[&·,\s]*((?:잡곡|비빔|볶음|주먹|덮|김|초|콩나물|흑미)?밥|카레라이스|(?:미역|된장|콩나물|뭇|무|떡|만둣|만두|어묵|김치|김칫|장|북엇|북어|배추|시금치)국|(?:김치|된장|순두부|부대|고추장|비지|청국장)찌개|육개장|(?:갈비|설렁|삼계|감자|매운|곰|해물)탕|칼국수|쌀국수|국수|우동|스파게티|파스타|떡볶이|잡채|불고기|떡갈비|(?:함박)?스테이크|돈가스|돈까스|닭갈비|찜닭|닭강정|탕수육|치킨|(?:계란|달걀)(?:말이|찜)|(?:두부|감자|메추리알|장|연근|우엉|데리야끼)조림|(?:멸치|어묵|제육|오징어|감자|진미채)볶음|나물(?:무침)?|김치|깍두기|겉절이|샐러드|만두|피자|케이크|케익|요구르트|요거트|우유|주스|쥬스|아이스크림)$/;
   const SAUCE = /^(.+?)(?:\s*[-&/,+.* ]\s*|[과와]\s+)([가-힣]*(?:소스|드레싱|양념장?|쌈장|고추장|초장|간장|잼|케찹|케첩|머스터드|머스타드|시럽|데라그라|데미(?:글라|그라)?스?))$/;
   const DAY = /[/\-*~\s]*[가-힣\s]*(?:(?:^|[^투가-힣]|[가-힣]*[^투])데이|국\s?없는\s?날|(?:문화|재료|급식|채식|채소|곡물|여행|생일)의\s?날)(?![가-힣]*(?:지|넛|터디))["'’)\]-]*\s*[-:~]?\s*/g;   /* '채밌데이', '전통식문화의 날' 같은 알림 */
-  function clean(x) {
+  const clean = x => /비타\s?500/.test(x) ? clean1(x.replace(/비타\s?500(?:\s?\([가-힣]\))?/g, '비타오백')).replace(/비타오백/g, '비타500') : clean1(x);   /* 끝 숫자를 지울 때 제품 이름의 숫자는 남김 */
+  function clean1(x) {
     x = x.replace(/<[^>]*>/g, '').replace(/일회용(?=\s*(?:\(|$))/, '').replace(/\s*⮡.*$/, '').replace(/\*\s?(?:혜송|송|중식|석식|조식|일식|H|K)[\s*]*(?=\(|$)/, '').replace(/[-_(\s]*\d{1,2}월\s*$/, '').replace(/[\s(-]*\d{2,4}년(?:산|도)?\)?\s*$/, '').replace(/(?:\s|-)*\d\/\d+\s*(?:조각|쪽|개)?\s*(?=\(|$)/, '').replace(/^[^가-힣]*(?:알레르기\s?대체식?|(?:자율\/)?대체식|선택\s?\d?)\s*[):]\s*/, '').replace(/^[^가-힣]*추가\s*[:/]\s*/, '').replace(/^[^가-힣]*(?:오전|오후|아침|점심|저녁)\s*-\s*/, '').replace(/_[A-Za-z]{1,2}(?=\s*(\(|$))/, '').replace(/\)\s*[가-힣]?(?:자율|선택|택\s?1)\s*$/, ')').replace(/(\((?:자율|셀프|선택)\))[가-힣]$/, '$1').replace(/\s*-\s*난류.*$/, '').replace(/^[^가-힣]*선택\s+(?=[가-힣])/, '').replace(/^\s*(?:[가-힣]{1,3}\)|[a-z](?=[가-힣]))\s*/, '').replace(/\([^)]*\)|\[[^\]]*\]|\{[^}]*\}/g, '').trim().replace(/^(초|중|고|유|초등|중등|고등)\s?-\s?(?=[가-힣])/, '').replace(/\s?-\s?(초|중|고|유|예|남고|여고|남중|여중|[A-Z]{1,2})$/, '').replace(/^\s*1\/2/, '').replace(/[-:]?\s*(\d+\s*(g|G|ml|개)|[\d.\s]+)$/, '');
     x = x.replace(/^(.{2,}?)\s*[(\[{][^()\[\]{}]*$/, '$1').replace(DAY, '').replace(/^\s*(?:지역|제철|오늘의)?\s*과일\s*[_:!]+\s*(?=[가-힣])/, '').replace(/^[^가-힣a-zA-Z0-9]+|[^가-힣a-zA-Z0-9]+$/g, '').replace(/([가-힣])\s?[a-zA-Z]{1,2}$/, '$1').replace(/^자율(?:선택)?\s*[-:]\s*/, '').replace(/[-:\s/]*(자율배식|자율|희망자만|세종지원)$/, '').replace(/(?:\s+(?:선택|택\s?1?)|\s*-\s*감)$/, '').replace(/([가-힣]{2}죽)보조$/, '$1').replace(/^세종지원\s*/, '').replace(/[*★☆♥♡#@+~^]/g, ' ');
     x = x.replace(/([가-힣]{2})\s?한\s?그릇$/, '$1').replace(/(김밥|주먹밥)\s?(?:반\s?줄|한\s?줄|셀프\s?부식|\d?\s?-\s?석식|개화)$/, '$1').replace(/((?:김치|깍두기|겉절이|[석섞]박지))\s*[-&]?\s*(?:영양량?|완성?품?|완제품?|제조|배식용?|숙성)$/, '$1');
@@ -36,7 +37,45 @@ const Meal = (() => {
   const RAW = /^(과일|감자|고구마|소시지|두부|달걀|채류|채소|어묵)$/, TASTE = /^(?:우리밀|미니|한입|통)*(녹차|초코|말차|커피|모카|카라멜|크림|팥|단팥|슈크림|커스터드|생크림|치즈)$/;           /* 앞말이 재료뿐이면('단호박&고구마튀김') 통째로 보고, 요리면('떡갈비&파채무침') 앞 음식만 봄 */
   const twin = x => x.replace(/쇠고기/g, '소고기').replace(/계란/g, '달걀');
   let KNOWN = new Map();                                                 /* 한 번 읽은 이름은 다시 규칙을 훑지 않음 */
-  const find = n => { let k = KNOWN.get(n); if (k === undefined) { k = seek(n); if (!PICS[k]) { const m = n.replace(/([가-힣])맛\s?(?=[가-힣]{2})(?!살|탕|김|간장)/, '$1'), j = m !== n && seek(m); if (PICS[j]) k = j; } KNOWN.set(n, k); } return k; };          /* 그림을 못 찾은 '불닭맛팽이버섯'은 '맛'을 빼고 한 번 더(2026-12-29) */
+  const find = n => { let k = KNOWN.get(n); if (k === undefined) { k = seek(n); if (!PICS[k]) { const m = n.replace(/([가-힣])맛\s?(?=[가-힣]{2})(?!살|탕|김|간장)/, '$1'), j = m !== n && seek(m); if (PICS[j]) k = j; else k = again(n) || k; } KNOWN.set(n, k); } return k; };          /* 그림을 못 찾은 '불닭맛팽이버섯'은 '맛'을 빼고 한 번 더(2026-12-29) */
+  /* 그림을 못 찾은 이름만 한 번 더(2026-12-29 선생님: 하나씩 잇지 말고 근원을 고치기). 말 목록은 match.json의 alike
+     ① 달리 적은 말(vary: 웻지 → 웨지, 떡볶음 → 떡볶이) ② 앞뒤에 붙은 꾸밈말(pre·suf: 바삭오븐구이·조식·미니) ③ 소리가 같은 철자(sound) ④ 재료 차례(foods + tails: 두부소고기볶음 = 소고기두부볶음)
+     ③④는 이미 그림이 이어진 이름(BOOK)과 견주어 똑같을 때만 붙이고, 그 이름들의 그림이 서로 다르면 글씨로 둠 */
+  let ALIKE = null, BOOK = null;
+  const letters = x => twin(x.replace(/[^가-힣]/g, '')).replace(/채소/g, '야채').replace(/모둠/g, '모듬');
+  const sound = x => letters(x).replace(/[가-힣]/g, c => { const n = c.charCodeAt(0) - 44032, i = n / 588 | 0; let m = (n % 588) / 28 | 0, t = n % 28;
+    m = { 5: 1, 7: 3, 10: 11, 15: 11 }[m] || m; if (i === 12 || i === 14) m = { 2: 0, 6: 4, 12: 8, 17: 13 }[m] ?? m; t = { 2: 1, 24: 1, 19: 7, 20: 7, 22: 7, 23: 7, 25: 7, 26: 17 }[t] || t; return String.fromCharCode(44032 + i * 588 + m * 28 + t); });
+  function split(x) {                                                      /* '두부소고기볶음' → [볶음, 두부, 소고기]. 재료로 다 나뉘지 않으면 null */
+    const t = (x.match(ALIKE.tail) || [])[0]; if (!t) return null; const o = [t]; let r = x.slice(0, -t.length);
+    while (r) { const m = r.match(ALIKE.food); if (!m) return null; o.push(m[0]); r = r.slice(m[0].length); }
+    return o.length > 2 ? o : null;
+  }
+  const foods = x => { const o = split(letters(x)); return o ? o[0] + ':' + o.slice(1).map(y => ALIKE.one[y] || y).sort().join() : ''; };
+  function turn(x) {                                                       /* 재료 둘인 국·찌개는 차례만 바꿔 규칙에도 물어봄(감자돈육찌개 = 돈육감자찌개). 다른 요리는 헐거워져서 안 함 */
+    const o = split(x.replace(/[^가-힣]/g, '')); if (!o || o.length !== 3 || !/^(?:국|찌개)$/.test(o[0])) return null; const k = seek(o[2] + o[1] + o[0]); return PICS[k] ? k : null;
+  }
+  function book() {
+    BOOK = new Map(); const seen = new Set(), put = (k, x) => { if (k) BOOK.set(k, (BOOK.get(k) || []).concat(x)); }, add = x => { const y = letters(x); if (y.length < 3 || seen.has(y)) return; seen.add(y); put(sound(y), x); put(foods(y), x); };
+    for (const k in PICS) add(PICS[k].name || ''); for (const [x, k] of SAME) if (PICS[k] && !/[&/,]/.test(x)) add(x);
+    for (const [k, re] of RULES) { const m = PICS[k] && re.source.match(/^\^(?:\(\?:[^()]*\)[*?]?)?\((?:\?:)?([가-힣|]+)\)\$$/); if (m) m[1].split('|').forEach(add); }
+    ALIKE.words.forEach(add);      /* 규칙 속에만 있는 이름(초코볼). 여기서 뽑으면 휴대폰이 오래 멈춰서 tools/meal-why.js --words가 미리 적어 둠 */
+  }
+  /* 처음 보는 꾸밈말('쫀득구름두부탕수', '부산식촉바삭…'): 뒤쪽이 이미 아는 음식이고, 앞에 남은 말에 재료·맛·빛깔(taste)이 하나도 없으면 그 음식으로 봄. 제품 꾸밈말은 날마다 새로 생겨 목록으로 못 따라감 */
+  function stem(x) {
+    x = letters(x); for (let i = 1; i <= x.length - 3; i++) { const p = x.slice(0, i), k = same1(sound(x.slice(i))); if (!k) continue; if (i < 2 || ALIKE.edge.test(p)) return null; for (let j = 0; j < i; j++) if (ALIKE.taste.test(x.slice(j))) return null; return k; } return null;   /* 재료 이름을 가로질러 끊지 않음(얼갈이열|무나물, 콩나|물김치) */
+  }
+  const same1 = k => { const L = k && BOOK.get(k); if (!L) return null; const s = new Set(L.map(seek).filter(x => PICS[x])); return s.size === 1 ? [...s][0] : null; };
+  function again(n) {
+    if (!ALIKE) return null; if (!BOOK) book();
+    if (/[&/,]/.test(n)) { const a = n.split(/[&/,]/)[0], e = end(bare(a)); return e && !RAW.test(e.name) && !TASTE.test(a) && PICS[find(a)] ? find(a) : null; }      /* '닭윙봉튀김&파채'는 앞 음식으로 */
+    const L = [n.replace(/[^가-힣a-zA-Z]/g, '')], add = x => { if (x.length > 1 && !L.includes(x)) L.push(x); };
+    for (let i = 0; i < L.length && i < 12; i++) {
+      const x = L[i], k = i && seek(x); if (PICS[k]) return k; const j = same1(sound(x)) || same1(foods(x)) || turn(x); if (j) return j;
+      add(x.replace(/[^가-힣]/g, ''));
+      add(ALIKE.vary.reduce((y, [re, to]) => y.replace(re, to), x)); const p = x.replace(ALIKE.pre, ''); if (p.length > 2 || x.length - p.length > 1 && /^(?:김치|만두|피자|수육|족발|푸딩|사과|딸기|수박|참외|포도|떡|밥|흰밥|쌀밥|잡채|식혜)$/.test(p)) add(p); add(x.replace(ALIKE.suf, ''));
+    }
+    for (const x of L) { const k = stem(x); if (k) return k; } return null;
+  }
   function seek(n) {
     const n0 = n.replace(/[^가-힣a-zA-Z&/,]/g, ''); n = SPELL.reduce((x, [re, to]) => x.replace(re, to), n0); const same = SAME.get(twin(n0)) || SAME.get(twin(n)); if (same && has(same)) return same;   /* 같은 음식인데 이름만 다른 것(match.json의 same)은 규칙보다 먼저 */
     const p = n.split(/[&/,]/).filter(Boolean);   /* 급식표에 다르게 적힌 말(쁘링클·짬봉·모밀)은 그림을 찾을 때만 바로잡음 */
@@ -147,7 +186,7 @@ const Meal = (() => {
   }
   function line1(raw) {
     let r = raw.replace(/<[^>]*>/g, '').replace(/[（［]/g, '(').replace(/[）］]/g, ')').replace(/＆/g, '&').replace(/／/g, '/'), must = /택\s?1|선택급식|^[^가-힣]*(?:\(?(?:자율\s?)?선택(?:식단?)?\s*[)\]:-]|선택\s(?=.*[/&]))/.test(raw);
-    r = r.replace(/\(([^()[\]]*)\]/g, '($1)').replace(/([가-힣)])\s*\*\s*(?!혜송|중식|석식|조식|일식)(?=[가-힣]{2})/g, '$1&').replace(/([가-힣)])\s*\+\s*(?=[가-힣(])/g, '$1&').replace(/([가-힣)])\s*(?:or|vs\.?|또는)\s*(?=[가-힣(])/gi, (m, a) => { must = true; return a + '/'; }).replace(/([&/*]\s*[가-힣]+)\s?D(?=[^a-zA-Z가-힣]|$)/, '$1드레싱').replace(/([&/*]\s*[가-힣]+)\s?S(?=[^a-zA-Z가-힣]|$)/, '$1소스');
+    r = r.replace(/\(([^()[\]]*)\]/g, '($1)').replace(/([가-힣)])\s*\*\s*(?!혜송|중식|석식|조식|일식)(?=[가-힣]{2}|난(?:[^가-힣]|$))/g, '$1&').replace(/([가-힣)])\s*\+\s*(?=[가-힣(])/g, '$1&').replace(/([가-힣)])\s*(?:or|vs\.?|또는)\s*(?=[가-힣(])/gi, (m, a) => { must = true; return a + '/'; }).replace(/([&/*]\s*[가-힣]+)\s?D(?=[^a-zA-Z가-힣]|$)/, '$1드레싱').replace(/([&/*]\s*[가-힣]+)\s?S(?=[^a-zA-Z가-힣]|$)/, '$1소스');
     const mk = (x, o) => Object.assign(dish(x), { al: codes(raw), more: SMALL.test(r) && /밥/.test(x) }, o);
     if (EVENT.test(clean(r)) || /\(\s*(?:담[는그][^)]*날|담금)[^)]*\)/.test(r)) { const m = r.match(/^[^가-힣]*(?:셀프|자율)\s?(?:코너|배식)\s*\(([^)]*[가-힣][^)]*)\)/); return m ? m[1].split(/[/,]/).map(clean).filter(find).map(x => mk(x, { opt: 'free' })) : []; }
     const part = r.match(/^[^가-힣]*\(([가-힣]*(?:국수|우동|면))\)\s*(장국|육수|국물|고명|양념장|면)$/); if (part) return part[2] === '장국' || part[2] === '육수' ? [mk(part[1])] : [];      /* '(온국수)장국'·'(온국수)고명'은 온국수 한 그릇 */
@@ -269,7 +308,9 @@ const Meal = (() => {
   }
   const rx = p => { try { return new RegExp(p); } catch (e) { return /^$a/; } };   /* 옛 기기가 모르는 규칙은 건너뜀 */
   function set(M, pics) {
-    PICS = pics; KNOWN = new Map(); SAME = new Map((M.same || []).flatMap(([k, v]) => v.split(' ').map(x => [twin(x), k]))); RULES = M.rules.map(([k, p]) => [k, rx(p)]); PAIRS = (M.pairs || []).map(([k, p]) => [k, rx(p)]); SPELL = (M.spell || []).map(([p, to]) => [new RegExp(rx(p).source, 'g'), to]);
+    PICS = pics; KNOWN = new Map(); BOOK = null; SAME = new Map((M.same || []).flatMap(([k, v]) => v.split(' ').map(x => [twin(x), k]))); RULES = M.rules.map(([k, p]) => [k, rx(p)]); PAIRS = (M.pairs || []).map(([k, p]) => [k, rx(p)]); SPELL = (M.spell || []).map(([p, to]) => [new RegExp(rx(p).source, 'g'), to]);
+    const long = t => t.split(' ').filter(x => x.length > 1).join('|'), one = t => t.split(' ').filter(x => x.length === 1).join('|');
+    const A = M.alike, or = x => x.trim().split(/\s+/).sort((a, b) => b.length - a.length).join('|'); ALIKE = A ? { vary: A.vary.map(([p, to]) => [rx(p), to]), pre: rx('^(?:' + or(A.pre) + ')'), suf: rx('(?:' + or(A.suf) + ')$'), food: rx('^(?:' + or(A.foods + ' ' + Object.keys(A.one).join(' ')) + ')'), words: (A.words || '').split(' ').filter(Boolean), tail: rx('(?:' + or(A.tails) + ')$'), one: A.one, taste: rx('^(?:' + long(A.taste) + ')'), edge: rx('(?:' + one(A.taste) + ')$|^(?:' + one(A.taste).replace(/[무알살배]\|/g, '') + ')') } : null;
     ENDS = (M.ends || []).map(([name, kind, re, ok]) => ({ name, kind, re: rx(re), ok: new Set((ok || '').split(' ')) }));
     for (const k in pics) { const e = end((pics[k].name || '').replace(/[^가-힣a-zA-Z]/g, '')); if (e) e.ok.add(k); (pics[k].ends || '').split(' ').forEach(n => ENDS.forEach(x => { if (x.name === n) x.ok.add(k); })); }      /* 그림은 제 이름의 끝말에 저절로 들어가고, 다른 끝말에도 쓰려면 ends에 적음 */
   }
