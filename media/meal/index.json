@@ -93537,5 +93537,99 @@
   "nat": 1,
   "on": "on/danbaechujijim.webp",
   "dish": "dish/danbaechujijim.webp"
+ },
+ "gosu": {
+  "file": "food/gosu.webp",
+  "name": "고수",
+  "slot": "side",
+  "size": [
+   349,
+   332
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gosu.webp",
+  "dish": "dish/gosu.webp"
+ },
+ "yangpasupeu": {
+  "file": "food/yangpasupeu.webp",
+  "name": "양파수프",
+  "slot": "soup",
+  "size": [
+   287,
+   287
+  ],
+  "names": [],
+  "on": "on/yangpasupeu.webp"
+ },
+ "galbimatdakbokeum": {
+  "file": "food/galbimatdakbokeum.webp",
+  "name": "갈비맛닭볶음",
+  "slot": "side",
+  "size": [
+   362,
+   345
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/galbimatdakbokeum.webp",
+  "dish": "dish/galbimatdakbokeum.webp"
+ },
+ "danyanggangjeong": {
+  "file": "food/danyanggangjeong.webp",
+  "name": "견과강정",
+  "slot": "snack",
+  "size": [
+   322,
+   272
+  ],
+  "names": [],
+  "on": "on/danyanggangjeong.webp"
+ },
+ "chamkkaebol": {
+  "file": "food/chamkkaebol.webp",
+  "name": "참깨볼",
+  "slot": "snack",
+  "size": [
+   319,
+   304
+  ],
+  "names": [],
+  "on": "on/chamkkaebol.webp"
+ },
+ "keuromelro": {
+  "file": "food/keuromelro.webp",
+  "name": "크로멜로",
+  "slot": "snack",
+  "size": [
+   355,
+   273
+  ],
+  "names": [],
+  "on": "on/keuromelro.webp"
+ },
+ "chokokeureonchi": {
+  "file": "food/chokokeureonchi.webp",
+  "name": "초코크런치",
+  "slot": "snack",
+  "size": [
+   302,
+   288
+  ],
+  "names": [],
+  "on": "on/chokokeureonchi.webp"
+ },
+ "kkeulredoreuba": {
+  "file": "food/kkeulredoreuba.webp",
+  "name": "끌레도르바 쿠앤크",
+  "slot": "snack",
+  "size": [
+   267,
+   352
+  ],
+  "names": [],
+  "on": "on/kkeulredoreuba.webp"
  }
 }

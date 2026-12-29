@@ -6687,6 +6687,14 @@ jjokpamyeolchimuchim: 쪽파35 잔멸치5
 teolregi: 밀가루35 건새우5 감자20 애호박15 된장10
 dakgochujangbulgogi: 닭고기80 양파20 고추장10
 danbaechujijim: 얼갈이배추60 된장8 잔멸치2
+gosu: 미나리10
+yangpasupeu: 양파60 빵15 치즈5 버터3
+galbimatdakbokeum: 닭고기75 양파20 당근8 대파5
+danyanggangjeong: 쌀12 땅콩6 견과6
+chamkkaebol: 찹쌀25 팥15 깨4 식용유5
+keuromelro: 빵50 과자8
+chokokeureonchi: 초콜릿15 과자10
+kkeulredoreuba: 아이스크림60 초콜릿12 과자4
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4
