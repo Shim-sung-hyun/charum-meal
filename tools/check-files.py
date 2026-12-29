@@ -17,6 +17,7 @@ for f in glob.glob(R + '/**/*.html', recursive=True) + glob.glob(R + '/016/*.web
     for u in re.findall(re.escape(H) + r'([^\s\'"`<>()\\]+)', t):
         if u.startswith('charum-meal/'): need(R, u[12:], w)
         elif u.startswith('web_app/') and os.path.isdir(W): need(W, u[8:], w)
+    for u in re.findall(r'https://img\.charum\.org/meal/([\w./-]+\.\w+)', t) + re.findall(r"\b(?:img|pic|make)\(+[^()'\n]*'([\w-]+/[\w-]+\.webp)'", t): need(R, 'media/meal/' + u, w)   # R2(img.charum.org)에서 받는 그림도 이 저장소에 있는지
     for u in re.findall(r"MEAL \+ '([\w./-]+\.\w+)'", t): need(R, 'media/meal/' + u, w)
 for k, e in json.load(open(R + '/media/meal/index.json', encoding='utf-8')).items():
     if e.get('slot'):

@@ -40,6 +40,31 @@
 <div id="list"></div>
 </main>
 <footer><div><span id="say" role="status">불러오는 중입니다.</span><button id="copy" disabled>고른 것 복사</button></div></footer>
+<script id="mealPic">
+/* 차름 공통 모듈: 급식 그림 주소(mealPic) — 원본은 common/mealPic.js. 앱 안의 <script id="mealPic">는 tools/sync-modules.py가 복사해 넣은 것이라 손으로 고치지 않는다.
+   쓰는 곳: 016/today-meal.html, 016/meal-plan.html, tools/meal-line.html, tools/meal-count.html
+   그림은 R2(img.charum.org)에서, 목록(json)은 GitHub에서 받음(2026-12-29). R2에서 못 받으면 그 그림만 GitHub 것으로 바꿈.
+   MealPic.set(ver)      판 번호표(media/meal/ver.json) — 이름은 같고 내용이 바뀐 그림에만 번호가 있음. 그림은 기기에 30일 남으므로 번호가 달라야 새 그림이 보임
+   MealPic.url(이름, 번호)  'food/kimchi.webp' → 주소. 번호는 색칠 도안처럼 따로 매긴 것이 있을 때만
+   MealPic.make(이름, 번호)  그림 하나(못 받으면 저절로 바뀜)
+   MealPic.ready(그림)   다 읽힐 때까지 기다림(출력 앞에). R2가 안 되면 GitHub 것까지 기다리고, 둘 다 안 되면 실패 */
+const MealPic = (() => {
+  const R2 = 'https://img.charum.org/meal/', GH = 'https://shim-sung-hyun.github.io/charum-meal/media/meal/', WAIT = 8000;
+  let V = {}, good = false, bad = 0;      /* 한 장도 못 받고 두 번 막히면(학교에서 주소를 막은 때) 그 뒤로는 곧바로 GitHub */
+  const url = (f, n) => { const v = [n, V[f]].filter(Boolean).join('-'); return (!good && bad > 1 ? GH : R2) + f + (v ? '?v=' + v : ''); };
+  const ours = i => (i.getAttribute('src') || '').indexOf(R2) === 0;
+  const back = i => { const alt = i.getAttribute('data-alt'), s = i.getAttribute('src') || ''; if (alt) { i.removeAttribute('data-alt'); i.src = alt; return true; } if (!ours(i)) return false; bad++; i.src = GH + s.slice(R2.length); return true; };
+  const watch = i => { i.addEventListener('error', () => back(i)); i.addEventListener('load', () => { if (ours(i)) good = true; }); if (i.loading !== 'lazy') setTimeout(() => { if (!good && !i.complete && ours(i)) back(i); }, WAIT); return i; };
+  const make = (f, n) => { const i = watch(new Image()); i.alt = ''; i.src = url(f, n); return i; };
+  const ready = i => i.decode().catch(() => { back(i); return i.decode(); });
+  const TR = ['tray', 'tray4', 'bowl', 'plate', 'dish'];      /* 식판·그릇은 CSS 바탕으로도 씀: var(--mp-이름) */
+  const trays = () => { const T = document.querySelectorAll('[data-mealtray]'); if (!T.length) return; T.forEach(watch); TR.forEach(n => { const i = make('tray/' + n + '.webp'), put = () => document.documentElement.style.setProperty('--mp-' + n, 'url("' + i.src + '")'); i.addEventListener('load', put); }); };
+  /* 화면에 놓인 그림(복사해 놓은 것까지) 가운데 못 받은 것 */
+  document.addEventListener('error', e => { const t = e.target; if (t && t.tagName === 'IMG') back(t); }, true);
+  const set = v => { V = v || {}; trays(); document.querySelectorAll('img').forEach(i => { if (!ours(i)) return; const f = i.getAttribute('src').slice(R2.length); if (V[f]) i.src = url(f); }); };
+  return { set, url, make, watch, ready };
+})();
+</script>
 <script>
 const M='../media/meal/',KEY='charum.mealCount2',$=s=>document.querySelector(s),NUM=['','한','두','세','네','다섯','여섯','일곱','여덟','아홉','열'];
 let X={},C={},pick={};
@@ -50,7 +75,7 @@ const base=i=>fit(i,C.pick[i.id]||i.guess),now=i=>fit(i,pick[i.id]||base(i)),cnt
 const app=i=>{const d=X[i.id].dam||'';return /^(one|img:1)/.test(d)?'하나':/^(pick|less|img:3)/.test(d)?'서넛':cnt(i)};
 const opt=i=>[['one','하나',`count/${i.id}-1.webp`],some(i)?['few',`서넛 (기존 ${cnt(i)})`,X[i.id].file]:['few','서넛',`count/${i.id}-3.webp`],...some(i)?[]:[['keep',`기존 ${cnt(i)}`,X[i.id].file]]];
 const foot=()=>{const n=C.items.filter(i=>now(i)!==base(i)).length;$('#say').textContent=`${C.items.length}가지 · 바꾼 것 ${n}`;$('#copy').disabled=false;$('#copy').textContent='고른 것 복사'};
-const card=i=>`<div class="c${now(i)!==base(i)?' new':''}" data-k="${i.id}"><h3>${X[i.id].name}<small>지금 앱: ${app(i)}</small></h3><div class="row" role="group" aria-label="${X[i.id].name}">${opt(i).map(([w,t,f])=>`<button data-w="${w}" class="${w}" aria-pressed="${w===now(i)}"><span><img loading="lazy" src="${M+f}" alt=""></span>${t}</button>`).join('')}</div></div>`;
+const card=i=>`<div class="c${now(i)!==base(i)?' new':''}" data-k="${i.id}"><h3>${X[i.id].name}<small>지금 앱: ${app(i)}</small></h3><div class="row" role="group" aria-label="${X[i.id].name}">${opt(i).map(([w,t,f])=>`<button data-w="${w}" class="${w}" aria-pressed="${w===now(i)}"><span><img loading="lazy" src="${MealPic.url(f)}" alt=""></span>${t}</button>`).join('')}</div></div>`;
 function draw(){
   C.items=C.items.filter(i=>X[i.id]);
   $('#list').innerHTML=[...new Set(C.items.map(i=>i.g))].map(g=>`<h2>${g}</h2><div class="g">${C.items.filter(i=>i.g===g).map(card).join('')}</div>`).join('');foot();
@@ -64,7 +89,7 @@ $('#copy').onclick=async()=>{
   try{await navigator.clipboard.writeText(t);$('#copy').textContent='복사했습니다';$('#say').textContent='Claude에게 붙여 넣어 주세요.'}
   catch(e){$('#say').innerHTML='<textarea readonly></textarea>';const x=$('#say textarea');x.value=t;x.select()}
 };
-Promise.all(['index.json','count.json'].map(f=>fetch(M+f+'?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b])=>{X=a;C=b;draw()}).catch(()=>{$('#say').textContent='불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.'});
+Promise.all(['index.json','count.json','ver.json'].map(f=>fetch(M+f+'?'+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}))).then(([a,b,v])=>{MealPic.set(v);X=a;C=b;draw()}).catch(()=>{$('#say').textContent='불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.'});
 </script>
 </body>
 </html>

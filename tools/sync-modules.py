@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHECK = '--check' in sys.argv
 SRC = os.path.join(ROOT, 'common')
 
-# 이 저장소의 원본은 common/mealTable.js 하나. 여러 앱이 함께 쓰는 나머지는 web_app/common이 원본이라, 옆 폴더에 web_app을 함께 받아 두어야 맞춰짐.
+# 이 저장소의 원본은 common/mealTable.js와 common/mealPic.js. 여러 앱이 함께 쓰는 나머지는 web_app/common이 원본이라, 옆 폴더에 web_app을 함께 받아 두어야 맞춰짐.
 NEAR = os.path.join(ROOT, '..', 'web_app', 'common')
 if not os.path.isdir(NEAR): print('※ 옆에 web_app이 없어 mealTable만 봄 — 세션에 web_app도 함께 고를 것')
 mods = {}

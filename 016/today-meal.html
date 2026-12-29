@@ -47,9 +47,9 @@ button{background:none;border:0;cursor:pointer;text-align:left;touch-action:mani
 .who button:hover{color:var(--ink);border-color:var(--ink)}
 
 #day{flex:1;display:grid;grid-template-columns:var(--tw) calc(var(--tw)*.272) minmax(0,1fr);column-gap:clamp(12px,1.5vw,28px);align-content:center;align-items:center;padding:20px 0 10px}
-.tray{position:relative;width:var(--tw);aspect-ratio:920/690;background:url(https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/tray.webp) center/100% 100% no-repeat;filter:drop-shadow(0 3px 2px rgba(30,45,40,.26)) drop-shadow(0 16px 18px rgba(30,45,40,.2))}
+.tray{position:relative;width:var(--tw);aspect-ratio:920/690;background:var(--mp-tray,url(https://img.charum.org/meal/tray/tray.webp)) center/100% 100% no-repeat;filter:drop-shadow(0 3px 2px rgba(30,45,40,.26)) drop-shadow(0 16px 18px rgba(30,45,40,.2))}
 .tray.unk{visibility:hidden}
-.tray.four{background-image:url(https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/tray4.webp)}
+.tray.four{background-image:var(--mp-tray4,url(https://img.charum.org/meal/tray/tray4.webp))}
 .fd{display:block;position:relative;line-height:0;border-radius:18px}
 .fd img{display:block;width:100%;height:auto;pointer-events:none;-webkit-user-drag:none;user-select:none}
 .tray>.fd{position:absolute;transform:translate(-50%,-50%)}
@@ -232,9 +232,9 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 .play.l3{--tw:min(43vw,calc((var(--vh) - 84px - var(--hd))*1.3333),940px)}
 .fd.wait>*{opacity:0}
 .fd.wait{background:center/100% 100% no-repeat}
-.fd.wait.bowl{background-image:url(https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/bowl.webp);background-size:contain}
-.fd.wait.plate{background-image:url(https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/plate.webp)}
-.fd.wait.dishy{background-image:url(https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/dish.webp)}
+.fd.wait.bowl{background-image:var(--mp-bowl,url(https://img.charum.org/meal/tray/bowl.webp));background-size:contain}
+.fd.wait.plate{background-image:var(--mp-plate,url(https://img.charum.org/meal/tray/plate.webp))}
+.fd.wait.dishy{background-image:var(--mp-dish,url(https://img.charum.org/meal/tray/dish.webp))}
 .fd.aim::after{content:"";position:absolute;inset:3%;border-radius:20px;background:rgba(255,255,255,.42);box-shadow:0 0 0 4px rgba(23,118,111,.75)}
 .fd.aim.bowl::after,.fd.aim.dishy::after{border-radius:50%;inset:7%}
 .side{min-width:0;height:100%;display:flex;flex-direction:column;justify-content:center}
@@ -566,7 +566,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
 </main>
 
 <section id="find" hidden>
-  <img class="bg" src="https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/tray.webp" alt="">
+  <img class="bg" data-mealtray src="https://img.charum.org/meal/tray/tray.webp" alt="" onerror="this.onerror=null;this.src='https://shim-sung-hyun.github.io/charum-meal/media/meal/tray/tray.webp'">
   <div class="in">
     <h1>오늘 뭐먹?</h1>
     <p class="what">우리 학교 급식</p>
@@ -1085,6 +1085,31 @@ window.ProgBar = (function () {
 })();
 </script>
 
+<script id="mealPic">
+/* 차름 공통 모듈: 급식 그림 주소(mealPic) — 원본은 common/mealPic.js. 앱 안의 <script id="mealPic">는 tools/sync-modules.py가 복사해 넣은 것이라 손으로 고치지 않는다.
+   쓰는 곳: 016/today-meal.html, 016/meal-plan.html, tools/meal-line.html, tools/meal-count.html
+   그림은 R2(img.charum.org)에서, 목록(json)은 GitHub에서 받음(2026-12-29). R2에서 못 받으면 그 그림만 GitHub 것으로 바꿈.
+   MealPic.set(ver)      판 번호표(media/meal/ver.json) — 이름은 같고 내용이 바뀐 그림에만 번호가 있음. 그림은 기기에 30일 남으므로 번호가 달라야 새 그림이 보임
+   MealPic.url(이름, 번호)  'food/kimchi.webp' → 주소. 번호는 색칠 도안처럼 따로 매긴 것이 있을 때만
+   MealPic.make(이름, 번호)  그림 하나(못 받으면 저절로 바뀜)
+   MealPic.ready(그림)   다 읽힐 때까지 기다림(출력 앞에). R2가 안 되면 GitHub 것까지 기다리고, 둘 다 안 되면 실패 */
+const MealPic = (() => {
+  const R2 = 'https://img.charum.org/meal/', GH = 'https://shim-sung-hyun.github.io/charum-meal/media/meal/', WAIT = 8000;
+  let V = {}, good = false, bad = 0;      /* 한 장도 못 받고 두 번 막히면(학교에서 주소를 막은 때) 그 뒤로는 곧바로 GitHub */
+  const url = (f, n) => { const v = [n, V[f]].filter(Boolean).join('-'); return (!good && bad > 1 ? GH : R2) + f + (v ? '?v=' + v : ''); };
+  const ours = i => (i.getAttribute('src') || '').indexOf(R2) === 0;
+  const back = i => { const alt = i.getAttribute('data-alt'), s = i.getAttribute('src') || ''; if (alt) { i.removeAttribute('data-alt'); i.src = alt; return true; } if (!ours(i)) return false; bad++; i.src = GH + s.slice(R2.length); return true; };
+  const watch = i => { i.addEventListener('error', () => back(i)); i.addEventListener('load', () => { if (ours(i)) good = true; }); if (i.loading !== 'lazy') setTimeout(() => { if (!good && !i.complete && ours(i)) back(i); }, WAIT); return i; };
+  const make = (f, n) => { const i = watch(new Image()); i.alt = ''; i.src = url(f, n); return i; };
+  const ready = i => i.decode().catch(() => { back(i); return i.decode(); });
+  const TR = ['tray', 'tray4', 'bowl', 'plate', 'dish'];      /* 식판·그릇은 CSS 바탕으로도 씀: var(--mp-이름) */
+  const trays = () => { const T = document.querySelectorAll('[data-mealtray]'); if (!T.length) return; T.forEach(watch); TR.forEach(n => { const i = make('tray/' + n + '.webp'), put = () => document.documentElement.style.setProperty('--mp-' + n, 'url("' + i.src + '")'); i.addEventListener('load', put); }); };
+  /* 화면에 놓인 그림(복사해 놓은 것까지) 가운데 못 받은 것 */
+  document.addEventListener('error', e => { const t = e.target; if (t && t.tagName === 'IMG') back(t); }, true);
+  const set = v => { V = v || {}; trays(); document.querySelectorAll('img').forEach(i => { if (!ours(i)) return; const f = i.getAttribute('src').slice(R2.length); if (V[f]) i.src = url(f); }); };
+  return { set, url, make, watch, ready };
+})();
+</script>
 <script id="mealTable">
 /* 차름 공통 모듈: 급식표 읽기(mealTable) — 원본은 common/mealTable.js. 앱 안의 <script id="mealTable">는 tools/sync-modules.py가 복사해 넣은 것이라 손으로 고치지 않는다.
    쓰는 곳: 016/today-meal.html(오늘 뭐먹?), 016/meal-plan.html(영양사용). tools/meal-*.js도 today-meal.html 안의 이 칸을 읽음 */
@@ -1488,7 +1513,7 @@ const Meal = (() => {
 
   /* ── 그리기 ── */
   const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.textContent = h; return e; };
-  const img = src => { const i = new Image(); i.alt = ''; i.draggable = false; i.decoding = 'async'; i.src = MEAL + src; return i; };
+  const img = src => { const i = MealPic.make(src); i.draggable = false; i.decoding = 'async'; return i; };
   const whole = d => { const s = el('span', 'nm'), k = d.pre && d.name.endsWith(d.head) ? d.name.length - d.head.length : 0; if (k) s.append(d.name.slice(0, k), el('wbr')); s.append(d.name.slice(k)); return s; };   /* 이름은 모두 같은 크기. 길면 쇠고기 · 불고기처럼 뜻이 나뉘는 데서 줄을 바꿈 */
   /* 소스 그림. 이미 양념이 그려진 음식(NODAB)에는 얹지 않음 */
   const DABS = [['ssamjang', /쌈장/], ['cho-gochujang', /초고추장|초장/], ['yangnyeom-ganjang', /간장|양념장/], ['ketchup', /케[첩찹]/], ['mustard', /머스[터타]드/], ['tartar', /타르(타르)?소스/]];
@@ -1971,7 +1996,7 @@ const Meal = (() => {
   /* 고른 것이 바뀌거나 더 담을 것이 생기면 식판과 옆자리만 다시 놓음. 그림을 다 읽은 뒤에 바꿔 깜빡이지 않게 */
   async function reseat(B) {
     const run = S.run, t = tray(S.foods), n = t.extra.length, bs = el('div', 'beside n' + (n > 4 ? 5 : n)); t.extra.forEach(d => bs.append(food(d, 'beside', t.id(d))));
-    await Promise.race([Promise.all([t.t, bs].flatMap(x => [...x.querySelectorAll('img')]).map(i => i.decode().catch(() => {}))), new Promise(r => setTimeout(r, 700))]); if (!live(run)) return false;
+    await Promise.race([Promise.all([t.t, bs].flatMap(x => [...x.querySelectorAll('img')]).map(i => MealPic.ready(i).catch(() => {}))), new Promise(r => setTimeout(r, 700))]); if (!live(run)) return false;
     B.tr.replaceWith(t.t); B.bs.remove(); if (n) t.t.after(bs); B.s.classList.toggle('lots', n > 3); t.t.parentNode.classList.toggle('x0', !n); B.tr = t.t; B.bs = bs; B.order = spots(B.s, true); return true;
   }
   const title = (B, big, small) => { const [a, b] = B.s.querySelector('.hd').children; a.textContent = big; b.textContent = small; };
@@ -1982,10 +2007,10 @@ const Meal = (() => {
       if (wait && !S.got.has(d)) e.classList.add('wait'); else if (!wait && S.face.has(d)) stick(d, S.face.get(d)); });
     return order;
   }
-  const shot = d => { const p = PICS[d.pic]; return MEAL + (p.slot === 'soup' ? p.on : p.file); };
+  const shot = d => { const p = PICS[d.pic]; return p.slot === 'soup' ? p.on : p.file; };
   function card(d, label) {
     const c = el('button', 'item'); c.setAttribute('aria-label', word(d));
-    if (d.pic) { const i = new Image(); i.src = shot(d); i.alt = ''; i.draggable = false; c.append(i); if (label) { const w = label === true ? word(d) : label; c.append(el('span', w.length > 6 ? 'lo' : '', w)); } } else { const p = el('div', 'paper'); p.append(el('b', '', d.name)); c.append(p); }
+    if (d.pic) { const i = MealPic.make(shot(d)); i.draggable = false; c.append(i); if (label) { const w = label === true ? word(d) : label; c.append(el('span', w.length > 6 ? 'lo' : '', w)); } } else { const p = el('div', 'paper'); p.append(el('b', '', d.name)); c.append(p); }
     return c;
   }
   const inner = c => c.querySelector('img,b');
@@ -2267,7 +2292,7 @@ const Meal = (() => {
      색칠 도안은 선생님이 쓰기로 고른 것(line/list.json의 ok)만. 주소에 ?draft를 붙이면 아직 안 고른 것도 미리 봄 */
   const PR = Object.assign({ what: 'am', amw: 'trace', amt: 'pic', amh: 'trace', card: 'photo', per: '1', wk: 'tray', al: '1' }, store.get('webapp.meal.print')), DRAFT = /[?&]draft\b/.test(location.search);
   let LINE = null, lineBad = false, prFoods = [], prOff = new Set(), prBack = null;
-  const lineOf = d => { const e = d && d.pic && LINE && LINE[d.pic]; return e && e.try && (e.state === 'ok' || DRAFT && e.state === 'new') ? `${MEAL}line/${d.pic}.webp?v=${e.try}` : ''; };
+  const lineOf = d => { const e = d && d.pic && LINE && LINE[d.pic]; return e && e.try && (e.state === 'ok' || DRAFT && e.state === 'new') ? `line/${d.pic}.webp?${e.try}` : ''; };
   let prAt = { d: '', k: 2 }, prWk = '';                                       /* prWk: 한 주 급식표를 뽑을 때 그 주의 월요일 */
   function prDay(d, k) {
     prAt = { d, k }; const seen = new Set(); prFoods = foods(on(d, k), true).flatMap(x => x.set || [x]).filter(x => { const w = word(x); if (seen.has(w)) return false; seen.add(w); return true; }); prOff = new Set(); $('#prtDay').textContent = `${md(d)} ${wd(d)}요일 ${KIND[k]}`; drawDays(); drawPrint();
@@ -2288,9 +2313,10 @@ const Meal = (() => {
   const days7 = m => { const v = weeks[wkey(m)] || [], n = v.some(x => x.d === add(m, 6)) ? 7 : v.some(x => x.d === add(m, 5)) ? 6 : 5; return Array.from({ length: n }, (_, i) => add(m, i)); };
   const span7 = m => { const L = days7(m); return md(L[0]) + ' ~ ' + md(L[L.length - 1]); };
   $('#wkPrt').onclick = () => view === 'week' ? askWeek() : askPrint();
+  const paperPic = src => MealPic.make(...src.split('?'));      /* 'line/kimchi.webp?2' = 색칠 도안 두 번째 판 */
   function paperWeek() {
     const pg = $('#paper'), waits = [], a = el('div', 'pg wk w-' + PR.wk), L = days7(prWk), gap = 4, w = (277 - gap * (L.length - 1)) / L.length, num = PR.al === '1', h = el('h3', '', span7(prWk) + ' 급식'), g = el('div', 'cols'); pg.textContent = '';
-    const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
+    const pic = (src, c) => { const i = paperPic(src); if (c) i.className = c; waits.push(MealPic.ready(i).catch(() => i.remove())); return i; };
     const C = L.map(d => { const c = on(d, 2) ? 2 : kinds(d)[0], ds = c ? foods(on(d, c), true) : []; return { d, c, ds, li: ds.filter(x => !x.to && x.slot).map(x => ({ x, t: x.set ? x.set.map(y => y.name).join(' 또는 ') : x.name, s: x.opt === 'sub' ? '대체식' : x.opt ? '자율' : '', n: num ? [...new Set((x.set || [x]).flatMap(y => y.al || []).concat(alAll(x)))].sort((p, q) => p - q).join('.') : '' })) }; });
     const all = C.flatMap(c => c.li), any = all.some(x => x.n), T = C.map(c => c.c && PR.wk === 'tray' ? tray(c.ds) : null), side = T.some(t => t && t.extra.length);
     /* 글씨 크기: 가장 긴 날도 한 장에 들어가는 가장 큰 크기. 줄 수는 글자 수로 어림(한글 한 자 = 1, 그 밖은 .6) */
@@ -2304,11 +2330,11 @@ const Meal = (() => {
     C.forEach((c, i) => {
       const s = el('section'), top = el('h4', '', wd(c.d) + '요일'); top.append(el('small', '', dd(c.d) + (c.c && c.c !== 2 ? ' ' + KIND[c.c] : ''))); s.append(top); g.append(s); if (!c.c) { s.append(el('p', '', '급식이 없어요.')); return; }
       if (T[i]) {
-        const t = flat(T[i].t); t.prepend(pic(MEAL + (t.classList.contains('four') ? 'tray/tray4.webp' : 'tray/tray.webp'), 'bg')); t.querySelectorAll('.tag,.no').forEach(x => x.remove()); s.append(t);
-        if (side) { const b = el('div', 'by'); T[i].extra.slice(0, 4).forEach(d => { const p = d.pic && PICS[d.pic]; if (p) b.append(pic(MEAL + (p.slot === 'soup' ? p.on : p.file))); }); s.append(b); }
-        t.querySelectorAll('img:not(.bg)').forEach(x => waits.push(x.decode().catch(() => {})));
+        const t = flat(T[i].t); t.prepend(pic((t.classList.contains('four') ? 'tray/tray4.webp' : 'tray/tray.webp'), 'bg')); t.querySelectorAll('.tag,.no').forEach(x => x.remove()); s.append(t);
+        if (side) { const b = el('div', 'by'); T[i].extra.slice(0, 4).forEach(d => { const p = d.pic && PICS[d.pic]; if (p) b.append(pic((p.slot === 'soup' ? p.on : p.file))); }); s.append(b); }
+        t.querySelectorAll('img:not(.bg)').forEach(x => waits.push(MealPic.ready(x).catch(() => {})));
       }
-      const u = el('ul'); c.li.forEach(x => { const li = el('li'), r = el('div'); if (PR.wk === 'food') { const p = el('i'); const q = x.x.opt !== 'sub' && x.x.pic && PICS[x.x.pic]; if (q) p.append(pic(MEAL + (q.slot === 'soup' ? q.on : q.file))); li.append(p); } const nm = el('b'); bits(x).forEach((t, i) => nm.append(...i ? [el('wbr'), t] : [t])); r.append(nm); if (x.s || x.n) r.append(el('small', '', [x.s, x.n.replace(/\./g, '.\u200b')].filter(Boolean).join(' '))); li.append(r); u.append(li); }); s.append(u);
+      const u = el('ul'); c.li.forEach(x => { const li = el('li'), r = el('div'); if (PR.wk === 'food') { const p = el('i'); const q = x.x.opt !== 'sub' && x.x.pic && PICS[x.x.pic]; if (q) p.append(pic((q.slot === 'soup' ? q.on : q.file))); li.append(p); } const nm = el('b'); bits(x).forEach((t, i) => nm.append(...i ? [el('wbr'), t] : [t])); r.append(nm); if (x.s || x.n) r.append(el('small', '', [x.s, x.n.replace(/\./g, '.\u200b')].filter(Boolean).join(' '))); li.append(r); u.append(li); }); s.append(u);
     });
     if (num) a.append(el('p', 'al', any ? '알레르기 번호  ' + AL.map((n, i) => i ? i + ' ' + n : '').filter(Boolean).join('  ') + '. 급식표에 적힌 대로이니, 정확한 것은 학교에 확인해 주세요.' : '이 급식표에는 알레르기 표시가 없습니다. 학교에 확인해 주세요.'));
     pg.append(a); PrintFit.page('landscape', 10); $('#prtGo').disabled = true; Promise.all(waits).then(() => { goPrint(); window.print(); });
@@ -2324,7 +2350,7 @@ const Meal = (() => {
     document.querySelectorAll('#prt [data-p] .opt').forEach(b => { const v = PR[b.parentNode.dataset.p] === b.dataset.v; b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); });
     $('#pWeek').hidden = !prWk; $('#pWhat').hidden = !!prWk; $('#pAm').hidden = !!prWk || PR.what !== 'am'; $('#ttBox').hidden = PR.amh === 'none'; if (prAt.d) document.querySelectorAll('#ttGrid [data-w]').forEach(x => x.classList.toggle('on', x.dataset.w === wd(prAt.d))); $('#pCard').hidden = !!prWk || PR.what !== 'cut'; $('#pFood').hidden = !!prWk || PR.what !== 'food'; if (prWk) { $('#prtNo').textContent = ''; return goPrint(); }
     const W = $('#pPick'), have = prFoods.filter(lineOf), none = prFoods.filter(d => !lineOf(d)).map(word), color = PR.what !== 'am' && (PR.what !== 'cut' || PR.card === 'line'); W.textContent = '';
-    have.forEach(d => { const b = el('button'), i = new Image(), k = word(d); i.src = lineOf(d); i.alt = ''; b.append(i, k); b.setAttribute('aria-pressed', !prOff.has(k)); b.onclick = () => { prOff.has(k) ? prOff.delete(k) : prOff.add(k); b.setAttribute('aria-pressed', !prOff.has(k)); goPrint(); }; W.append(b); });
+    have.forEach(d => { const b = el('button'), i = paperPic(lineOf(d)), k = word(d); b.append(i, k); b.setAttribute('aria-pressed', !prOff.has(k)); b.onclick = () => { prOff.has(k) ? prOff.delete(k) : prOff.add(k); b.setAttribute('aria-pressed', !prOff.has(k)); goPrint(); }; W.append(b); });
     $('#prtNo').textContent = !color ? '' : lineBad ? '색칠 도안을 불러오지 못했습니다. 인터넷을 확인하고 다시 열어 주세요.' : !LINE ? '색칠 도안을 불러오는 중입니다.' : !have.length ? '이날 음식에는 아직 색칠 도안이 없습니다. 오려 붙이기의 색 그림은 바로 쓸 수 있습니다.' : none.length ? `아직 색칠 도안이 없는 음식: ${none.join(', ')}. ${PR.what === 'tray' ? '식판에는 흐린 이름만 나옵니다.' : PR.what === 'cut' ? '이 카드는 색 그림으로 나옵니다.' : ''}` : '';
     goPrint();
   }
@@ -2342,13 +2368,13 @@ const Meal = (() => {
   /* 아침 학습지(2026-12-28, 쓰는 선생님 의견): 아침마다 쓰는 한 장. 날짜 → 오늘 급식 → 음식 이름 쓰기, 오른쪽에 시간표(점심은 4교시 뒤). A4 세로 */
   function paperMorning() {
     const day = prAt.d, me = on(day, prAt.k); if (!me) return; const ds = foods(me, true), TW = 116, K = TW / 920, pg = $('#paper'), waits = [], trace = PR.amw === 'trace', cut = PR.amt === 'cut'; pg.textContent = '';
-    const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
+    const pic = (src, c) => { const i = paperPic(src); if (c) i.className = c; waits.push(MealPic.ready(i).catch(() => i.remove())); return i; };
     const a = el('div', 'pg wk am'), top = el('div', 'atop'), date = el('div', 'adate'), L = el('div', 'aleft'), R = el('div', 'aright'); a.style.setProperty('--tw', TW + 'mm');
     top.append(el('b', '', '아침 학습'), el('span', '', '이름')); date.append(el('b', '', '오늘은'));
     [[+day.slice(4, 6), '월'], [+day.slice(6), '일'], [wd(day), '요일']].forEach(([v, u]) => date.append(el('i', '', trace ? String(v) : ''), el('span', '', u)));
     /* 급식 */
     const T = tray(ds), P = seats(ds), four = P.four, X = T.extra.slice(0, 4); L.append(el('h5', '', { 1: '오늘 아침', 2: '오늘 점심', 3: '오늘 저녁' }[prAt.k]));
-    const t = cut ? el('div', 'tray' + (four ? ' four' : '')) : flat(T.t); t.prepend(pic(MEAL + (four ? 'tray/tray4.webp' : 'tray/tray.webp'), 'bg')); t.querySelectorAll('.tag').forEach(x => x.remove()); t.querySelectorAll('img:not(.bg)').forEach(x => waits.push(x.decode().catch(() => {}))); L.append(t);      /* 그림이 아직 없는 음식은 칸에 이름이 나옴 */
+    const t = cut ? el('div', 'tray' + (four ? ' four' : '')) : flat(T.t); t.prepend(pic((four ? 'tray/tray4.webp' : 'tray/tray.webp'), 'bg')); t.querySelectorAll('.tag').forEach(x => x.remove()); t.querySelectorAll('img:not(.bg)').forEach(x => waits.push(MealPic.ready(x).catch(() => {}))); L.append(t);      /* 그림이 아직 없는 음식은 칸에 이름이 나옴 */
     if (X.length) { const b = el('div', 'aby'); X.forEach(d => { const q = el('i', cut ? 'box' : ''); if (!cut) q.append(d.pic ? pic(shot(d)) : el('b', '', word(d))); b.append(q); }); L.append(b); }
     /* 이름 쓰기: 식판에 놓인 차례대로 일곱까지 */
     const seen = new Set(), N = ds.filter(d => d.slot && !d.to && !P.sub.includes(d) && !P.free.includes(d)).filter(d => { const w = word(d); if (seen.has(w)) return false; seen.add(w); return true; }).slice(0, 7);
@@ -2369,7 +2395,7 @@ const Meal = (() => {
   function paper() {
     const day = prAt.d, kind = prAt.k, me = on(day, kind); if (!me) return; const L = foods(me, true), P = seats(L), X = P.extra.concat(P.free), K = 200 / 920, pg = $('#paper'), waits = []; pg.textContent = '';
     const head = r => { const h = el('h3', '', `${md(day)} ${wd(day)}요일 ${KIND[kind]}`); h.append(el('span', '', r)); return h; };
-    const pic = (src, c) => { const i = new Image(); i.alt = ''; if (c) i.className = c; i.src = src; waits.push(i.decode().catch(() => i.remove())); return i; };
+    const pic = (src, c) => { const i = paperPic(src); if (c) i.className = c; waits.push(MealPic.ready(i).catch(() => i.remove())); return i; };
     const both = d => { const w = d.set.map(word); return new Set(w).size < w.length ? d.set.map(x => x.name) : w; }, long = t => Math.max(...t.split('\n').map(x => x.length));          /* 둘 중 고르기: '총각김치 / 또는 깍두기' */
     const n = X.length, cols = n > 3 ? 2 : 1, rows = Math.ceil(n / cols), ew = cols === 2 ? 34 : 56, eh = Math.min(47, 150 / Math.max(rows, 1) - 4), ex = i => 206 + ew / 2 + (i % cols) * (ew + 3), ey = i => 75 + ((i / cols | 0) - (rows - 1) / 2) * (eh + 4);
     const c4 = (d, [x, y, w, h], k) => [d, x * K, y * K, w * K, h * K, k], spots = [...(P.four ? [c4(P.rice, SLOT4.rice, 'c'), c4(P.soup, SLOT4.soup, 'c'), ...SLOT4.side.map((s, i) => c4(P.side[i], s, 'o'))] : [[P.rice, 274 * K, 464 * K, 448 * K, 352 * K, 'r'], [P.soup, 694 * K, 464 * K, 352 * K, 352 * K, 'c'], ...[180, 460, 740].map((x, i) => [P.side[i], x * K, 159 * K, 260 * K, 218 * K, 'r'])]), ...X.map((d, i) => [d, ex(i), ey(i), ew, eh, P.free.includes(d) ? 'd' : 'r'])];
@@ -2432,7 +2458,7 @@ const Meal = (() => {
     school = store.get('webapp.meal.school'); if (!school || !school.s) school = null;
     if (!school) openFind();
     const load = async f => { try { const j = await getJ(MEAL + f, 12000); store.set('webapp.meal.' + f, j); return j; } catch (e) { return store.get('webapp.meal.' + f); } };
-    const [ix, ru] = await Promise.all([load('index.json'), load('match.json')]); load('say.json').then(j => { SAY = j || {}; }); PICS = ix || {}; Object.values(PICS).forEach(p => { if (p.part) p.file = p.part; });      /* part: 한 사람 몫만 덜어 담은 그림 */
+    const [ix, ru, ver] = await Promise.all([load('index.json'), load('match.json'), load('ver.json')]); MealPic.set(ver); load('say.json').then(j => { SAY = j || {}; }); PICS = ix || {}; Object.values(PICS).forEach(p => { if (p.part) p.file = p.part; });      /* part: 한 사람 몫만 덜어 담은 그림 */
     Meal.set(ru || { rules: [] }, PICS);
     img('tray/tray4.webp');                                                  /* 넷째 반찬이 있는 날 식판이 늦게 뜨지 않게 미리 받음 */
     if (school) start();

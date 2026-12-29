@@ -160,6 +160,31 @@ dialog h2{font-size:20px;margin-bottom:12px}
   <div class="end"><button class="go" id="fill" hidden>이 식단으로 채우기</button><button class="no" id="close">닫기</button></div>
 </dialog>
 <div id="paper"></div>
+<script id="mealPic">
+/* 차름 공통 모듈: 급식 그림 주소(mealPic) — 원본은 common/mealPic.js. 앱 안의 <script id="mealPic">는 tools/sync-modules.py가 복사해 넣은 것이라 손으로 고치지 않는다.
+   쓰는 곳: 016/today-meal.html, 016/meal-plan.html, tools/meal-line.html, tools/meal-count.html
+   그림은 R2(img.charum.org)에서, 목록(json)은 GitHub에서 받음(2026-12-29). R2에서 못 받으면 그 그림만 GitHub 것으로 바꿈.
+   MealPic.set(ver)      판 번호표(media/meal/ver.json) — 이름은 같고 내용이 바뀐 그림에만 번호가 있음. 그림은 기기에 30일 남으므로 번호가 달라야 새 그림이 보임
+   MealPic.url(이름, 번호)  'food/kimchi.webp' → 주소. 번호는 색칠 도안처럼 따로 매긴 것이 있을 때만
+   MealPic.make(이름, 번호)  그림 하나(못 받으면 저절로 바뀜)
+   MealPic.ready(그림)   다 읽힐 때까지 기다림(출력 앞에). R2가 안 되면 GitHub 것까지 기다리고, 둘 다 안 되면 실패 */
+const MealPic = (() => {
+  const R2 = 'https://img.charum.org/meal/', GH = 'https://shim-sung-hyun.github.io/charum-meal/media/meal/', WAIT = 8000;
+  let V = {}, good = false, bad = 0;      /* 한 장도 못 받고 두 번 막히면(학교에서 주소를 막은 때) 그 뒤로는 곧바로 GitHub */
+  const url = (f, n) => { const v = [n, V[f]].filter(Boolean).join('-'); return (!good && bad > 1 ? GH : R2) + f + (v ? '?v=' + v : ''); };
+  const ours = i => (i.getAttribute('src') || '').indexOf(R2) === 0;
+  const back = i => { const alt = i.getAttribute('data-alt'), s = i.getAttribute('src') || ''; if (alt) { i.removeAttribute('data-alt'); i.src = alt; return true; } if (!ours(i)) return false; bad++; i.src = GH + s.slice(R2.length); return true; };
+  const watch = i => { i.addEventListener('error', () => back(i)); i.addEventListener('load', () => { if (ours(i)) good = true; }); if (i.loading !== 'lazy') setTimeout(() => { if (!good && !i.complete && ours(i)) back(i); }, WAIT); return i; };
+  const make = (f, n) => { const i = watch(new Image()); i.alt = ''; i.src = url(f, n); return i; };
+  const ready = i => i.decode().catch(() => { back(i); return i.decode(); });
+  const TR = ['tray', 'tray4', 'bowl', 'plate', 'dish'];      /* 식판·그릇은 CSS 바탕으로도 씀: var(--mp-이름) */
+  const trays = () => { const T = document.querySelectorAll('[data-mealtray]'); if (!T.length) return; T.forEach(watch); TR.forEach(n => { const i = make('tray/' + n + '.webp'), put = () => document.documentElement.style.setProperty('--mp-' + n, 'url("' + i.src + '")'); i.addEventListener('load', put); }); };
+  /* 화면에 놓인 그림(복사해 놓은 것까지) 가운데 못 받은 것 */
+  document.addEventListener('error', e => { const t = e.target; if (t && t.tagName === 'IMG') back(t); }, true);
+  const set = v => { V = v || {}; trays(); document.querySelectorAll('img').forEach(i => { if (!ours(i)) return; const f = i.getAttribute('src').slice(R2.length); if (V[f]) i.src = url(f); }); };
+  return { set, url, make, watch, ready };
+})();
+</script>
 <script id="mealTable">
 /* 차름 공통 모듈: 급식표 읽기(mealTable) — 원본은 common/mealTable.js. 앱 안의 <script id="mealTable">는 tools/sync-modules.py가 복사해 넣은 것이라 손으로 고치지 않는다.
    쓰는 곳: 016/today-meal.html(오늘 뭐먹?), 016/meal-plan.html(영양사용). tools/meal-*.js도 today-meal.html 안의 이 칸을 읽음 */
@@ -556,7 +581,7 @@ const Meal = (() => {
   }
   const alNo = (n, u) => { const w = cfg.watch.includes(n), s = el(w ? 'b' : 'span', '', n + (w ? ' ' + AL[n] : '') + (u ? '?' : '')); return s; };
   function item(d, i, k) {
-    const li = el('li', d.o ? 'sub' : ''), b = btn('', () => openDish(i, k, b), 'it'); b.setAttribute('aria-expanded', 'false'); const pic = el('span', 'pic'); if (X[d.p]) { const im = new Image(); im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; im.src = MEAL + X[d.p].file; pic.append(im); }
+    const li = el('li', d.o ? 'sub' : ''), b = btn('', () => openDish(i, k, b), 'it'); b.setAttribute('aria-expanded', 'false'); const pic = el('span', 'pic'); if (X[d.p]) { const im = new Image(); im.alt = ''; im.loading = 'lazy'; im.decoding = 'async'; MealPic.watch(im); im.src = MealPic.url(X[d.p].file); pic.append(im); }
     const nm = el('span', 'nm', d.n), sm = el('small'); if (d.o) sm.append(d.o === 'sub' ? '대체식 ' : '자율 '); d.a.forEach((n, x) => { if (x) sm.append(' '); sm.append(alNo(n, d.u)); }); if (d.q !== 1) sm.append(` 양 ${Math.round(d.q * 100)}%`); if (sm.childNodes.length) nm.append(sm);
     b.append(pic, nm, el('span', 'kc', d.o === 'sub' ? '' : Math.round(one(d, cfg.lv)[0]))); li.append(b); return li;
   }
@@ -748,7 +773,7 @@ const Meal = (() => {
   /* ── 시작 ── 첫 화면에서 넘어온 학교(#o=…&s=…&n=…&k=…)를 우리 학교로 */
   (async () => {
     const h = new URLSearchParams(location.hash.slice(1)); if (h.get('s') && (!cfg.school || cfg.school.s !== h.get('s'))) { cfg.school = { o: h.get('o'), s: h.get('s'), n: h.get('n') || '', k: h.get('k') || '' }; cfg.lv = lvOf(cfg.school); saveCfg(); } if (h.get('back')) { try { const u = new URL(h.get('back')); if (/^(www\.charum\.org|shim-sung-hyun\.github\.io)$/.test(u.hostname) && u.protocol === 'https:') $('#toApp').href = u.href; } catch (e) {} }
-    say('불러오고 있습니다…'); try { const j = await Promise.all([...['match.json', 'index.json', 'nutri.json', 'names.json'].map(f => getJ(MEAL + f, 20000)), getJ(MEAL + 'cost.json', 20000).catch(() => null)]); Meal.set(j[0], j[1]); X = j[1]; N = j[2]; NAMES = j[3]; C = j[4]; if (C) C.재료.forEach((c, i) => { CI[c[0]] = i; }); } catch (e) { say('자료를 받지 못했습니다. 인터넷 연결을 확인하고 새로 고침해 주세요.'); return; }
+    say('불러오고 있습니다…'); try { const j = await Promise.all([...['match.json', 'index.json', 'nutri.json', 'names.json'].map(f => getJ(MEAL + f, 20000)), getJ(MEAL + 'cost.json', 20000).catch(() => null), getJ(MEAL + 'ver.json', 20000).catch(() => null)]); MealPic.set(j[5]); Meal.set(j[0], j[1]); X = j[1]; N = j[2]; NAMES = j[3]; C = j[4]; if (C) C.재료.forEach((c, i) => { CI[c[0]] = i; }); } catch (e) { say('자료를 받지 못했습니다. 인터넷 연결을 확인하고 새로 고침해 주세요.'); return; }
     const t = new Date(); if (t.getDay() === 6 || !t.getDay()) t.setDate(t.getDate() + 2); go(monOf(Y(t)));
   })();
 })();
