@@ -1165,15 +1165,22 @@ const Meal = (() => {
      ① 달리 적은 말(vary: 웻지 → 웨지, 떡볶음 → 떡볶이) ② 앞뒤에 붙은 꾸밈말(pre·suf: 바삭오븐구이·조식·미니) ③ 소리가 같은 철자(sound) ④ 재료 차례(foods + tails: 두부소고기볶음 = 소고기두부볶음)
      ③④는 이미 그림이 이어진 이름(BOOK)과 견주어 똑같을 때만 붙이고, 그 이름들의 그림이 서로 다르면 글씨로 둠 */
   let ALIKE = null, BOOK = null;
-  const letters = x => twin(x.replace(/[^가-힣]/g, '')).replace(/채소/g, '야채').replace(/모둠/g, '모듬');
+  const letters = x => twin(x.replace(/[^가-힣]/g, '')).replace(/채소/g, '야채').replace(/모둠/g, '모듬').replace(/뭇국/g, '무국').replace(/춧국/g, '추국').replace(/찻국/g, '차국');
   const sound = x => letters(x).replace(/[가-힣]/g, c => { const n = c.charCodeAt(0) - 44032, i = n / 588 | 0; let m = (n % 588) / 28 | 0, t = n % 28;
     m = { 5: 1, 7: 3, 10: 11, 15: 11 }[m] || m; if (i === 12 || i === 14) m = { 2: 0, 6: 4, 12: 8, 17: 13 }[m] ?? m; t = { 2: 1, 24: 1, 19: 7, 20: 7, 22: 7, 23: 7, 25: 7, 26: 17 }[t] || t; return String.fromCharCode(44032 + i * 588 + m * 28 + t); });
-  function split(x) {                                                      /* '두부소고기볶음' → [볶음, 두부, 소고기]. 재료로 다 나뉘지 않으면 null */
+  function split(x, few) {                                                      /* '두부소고기볶음' → [볶음, 두부, 소고기]. 재료로 다 나뉘지 않으면 null */
     const t = (x.match(ALIKE.tail) || [])[0]; if (!t) return null; const o = [t]; let r = x.slice(0, -t.length);
     while (r) { const m = r.match(ALIKE.food); if (!m) return null; o.push(m[0]); r = r.slice(m[0].length); }
-    return o.length > 2 ? o : null;
+    return o.length > (few ? 1 : 2) ? o : null;
   }
-  const foods = x => { const o = split(letters(x)); return o ? o[0] + ':' + o.slice(1).map(y => ALIKE.one[y] || y).sort().join() : ''; };
+  const key = (t, L) => t + ':' + L.slice().sort().join(), items = o => [...new Set(o.slice(1).map(y => ALIKE.one[y] ?? y).filter(Boolean))];
+  const foods = x => { const o = split(letters(x)), L = o && items(o); return L && L.length > 1 ? key(o[0], L) : ''; };
+  function near(x) {                                                       /* '배추콩가루뭇국' → 콩가루배추국. 곁들인 재료(minor: 무·파·당근…) 하나만 빼면 아는 음식일 때. 주된 재료는 빼지 않고, 그림에 다른 주재료가 있으면 안 씀(새송이무국 ≠ 소고기무국) */
+    const o = split(letters(x)); if (!o) return null; const L = items(o);
+    for (const m of L) if (L.length > 1 && (ALIKE.minor.includes(m) || /^(?:밥|국|탕|찌개)$/.test(o[0]) && /버섯$/.test(m))) { const r = L.filter(y => y !== m), k = ALIKE.mild.test(r.join()) ? null : r.length > 1 ? same1(key(o[0], r)) : seek(r[0] + o[0]); if (!PICS[k]) continue;
+      if (m === '굴소스' && /돼지|삼겹/.test(r)) continue; const q = split(letters(PICS[k].name || ''), 1); if (!q || items(q).every(y => L.includes(y) || ALIKE.minor.includes(y))) return k; }
+    return null;
+  }
   function turn(x) {                                                       /* 재료 둘인 국·찌개는 차례만 바꿔 규칙에도 물어봄(감자돈육찌개 = 돈육감자찌개). 다른 요리는 헐거워져서 안 함 */
     const o = split(x.replace(/[^가-힣]/g, '')); if (!o || o.length !== 3 || !/^(?:국|찌개)$/.test(o[0])) return null; const k = seek(o[2] + o[1] + o[0]); return PICS[k] ? k : null;
   }
@@ -1187,7 +1194,7 @@ const Meal = (() => {
   function stem(x) {
     x = letters(x); for (let i = 1; i <= x.length - 3; i++) { const p = x.slice(0, i), k = same1(sound(x.slice(i))); if (!k) continue; if (i < 2 || ALIKE.edge.test(p)) return null; for (let j = 0; j < i; j++) if (ALIKE.taste.test(x.slice(j))) return null; return k; } return null;   /* 재료 이름을 가로질러 끊지 않음(얼갈이열|무나물, 콩나|물김치) */
   }
-  const same1 = k => { const L = k && BOOK.get(k); if (!L) return null; const s = new Set(L.map(seek).filter(x => PICS[x])); return s.size === 1 ? [...s][0] : null; };
+  const same1 = k => { const L = k && BOOK.get(k); if (!L) return null; const s = new Set(L.map(seek).filter(x => PICS[x])); return s.size === 1 ? [...s][0] : [...s].find(x => { const y = PICS[x].name || ''; return sound(y) === k || foods(y) === k; }) || null; };      /* 같은 음식 그림이 여럿이면(콩가루배추국·콩가루배춧국) 그 이름을 가진 그림 */
   function again(n) {
     if (!ALIKE) return null; if (!BOOK) book();
     if (/[&/,]/.test(n)) { const a = n.split(/[&/,]/)[0], e = end(bare(a)); return e && !RAW.test(e.name) && !TASTE.test(a) && PICS[find(a)] ? find(a) : null; }      /* '닭윙봉튀김&파채'는 앞 음식으로 */
@@ -1197,7 +1204,7 @@ const Meal = (() => {
       add(x.replace(/[^가-힣]/g, ''));
       add(ALIKE.vary.reduce((y, [re, to]) => y.replace(re, to), x)); const p = x.replace(ALIKE.pre, ''); if (p.length > 2 || x.length - p.length > 1 && /^(?:김치|만두|피자|수육|족발|푸딩|사과|딸기|수박|참외|포도|떡|밥|흰밥|쌀밥|잡채|식혜)$/.test(p)) add(p); add(x.replace(ALIKE.suf, ''));
     }
-    for (const x of L) { const k = stem(x); if (k) return k; } return null;
+    for (const x of L) { const k = stem(x) || near(x); if (k) return k; } return null;
   }
   function seek(n) {
     const n0 = n.replace(/[^가-힣a-zA-Z&/,]/g, ''); n = SPELL.reduce((x, [re, to]) => x.replace(re, to), n0); const same = SAME.get(twin(n0)) || SAME.get(twin(n)); if (same && has(same)) return same;   /* 같은 음식인데 이름만 다른 것(match.json의 same)은 규칙보다 먼저 */
@@ -1433,7 +1440,7 @@ const Meal = (() => {
   function set(M, pics) {
     PICS = pics; KNOWN = new Map(); BOOK = null; SAME = new Map((M.same || []).flatMap(([k, v]) => v.split(' ').map(x => [twin(x), k]))); RULES = M.rules.map(([k, p]) => [k, rx(p)]); PAIRS = (M.pairs || []).map(([k, p]) => [k, rx(p)]); SPELL = (M.spell || []).map(([p, to]) => [new RegExp(rx(p).source, 'g'), to]);
     const long = t => t.split(' ').filter(x => x.length > 1).join('|'), one = t => t.split(' ').filter(x => x.length === 1).join('|');
-    const A = M.alike, or = x => x.trim().split(/\s+/).sort((a, b) => b.length - a.length).join('|'); ALIKE = A ? { vary: A.vary.map(([p, to]) => [rx(p), to]), pre: rx('^(?:' + or(A.pre) + ')'), suf: rx('(?:' + or(A.suf) + ')$'), food: rx('^(?:' + or(A.foods + ' ' + Object.keys(A.one).join(' ')) + ')'), words: (A.words || '').split(' ').filter(Boolean), tail: rx('(?:' + or(A.tails) + ')$'), one: A.one, taste: rx('^(?:' + long(A.taste) + ')'), edge: rx('(?:' + one(A.taste) + ')$|^(?:' + one(A.taste).replace(/[무알살배]\|/g, '') + ')') } : null;
+    const A = M.alike, or = x => x.trim().split(/\s+/).sort((a, b) => b.length - a.length).join('|'); ALIKE = A ? { vary: A.vary.map(([p, to]) => [rx(p), to]), pre: rx('^(?:' + or(A.pre) + ')'), suf: rx('(?:' + or(A.suf) + ')$'), food: rx('^(?:' + or(A.foods + ' ' + Object.keys(A.one).join(' ')) + ')'), words: (A.words || '').split(' ').filter(Boolean), tail: rx('(?:' + or(A.tails) + ')$'), one: A.one, minor: (A.minor || '').split(' '), mild: /^(?:맑은|매운|양념|간장|고추장|된장|들깨|초|소스|칠리|카레|짜장|크림|로제|마라|무|양파|대파|마늘)$/, taste: rx('^(?:' + long(A.taste) + ')'), edge: rx('(?:' + one(A.taste) + ')$|^(?:' + one(A.taste).replace(/[무알살배]\|/g, '') + ')') } : null;
     ENDS = (M.ends || []).map(([name, kind, re, ok]) => ({ name, kind, re: rx(re), ok: new Set((ok || '').split(' ')) }));
     for (const k in pics) { const e = end((pics[k].name || '').replace(/[^가-힣a-zA-Z]/g, '')); if (e) e.ok.add(k); (pics[k].ends || '').split(' ').forEach(n => ENDS.forEach(x => { if (x.name === n) x.ok.add(k); })); }      /* 그림은 제 이름의 끝말에 저절로 들어가고, 다른 끝말에도 쓰려면 ends에 적음 */
   }
