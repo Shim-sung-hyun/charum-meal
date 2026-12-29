@@ -39,11 +39,14 @@ def keep(rel, why, kind):
         kind = 'cartoon' if re.search(r'만화풍|연필풍', why) else 'replaced' if re.search(r'다시|바꿈|바꿔|바꾸|고침', why) else 'unused'
     sub = rel[len('media/'):] if rel.startswith('media/') else rel
     dst = os.path.join(ARCH, kind, sub); base, ext = os.path.splitext(dst); n = 2
-    while os.path.exists(dst): dst = f'{base}-{n}{ext}'; n += 1
+    L = json.load(open(ALIST, encoding='utf-8')) if os.path.exists(ALIST) else []; used = {e['file'] for e in L}      # 옛 그림은 이 컴퓨터에 없을 수 있어 목록도 봄
+    while os.path.exists(dst) or os.path.relpath(dst, ARCH) in used: dst = f'{base}-{n}{ext}'; n += 1
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     h = hashlib.sha1(open(os.path.join(ROOT, rel), 'rb').read()).hexdigest()
-    git('mv', rel, os.path.relpath(dst, ROOT))
-    L = json.load(open(ALIST, encoding='utf-8')) if os.path.exists(ALIST) else []
+    if rel.startswith('media/meal/'):      # 급식 그림은 git에 올리지 않음(2026-12-29) — 파일만 옮기고 목록에 적음. meal-store.py가 백업에 올림
+        import meal_pics as MP
+        os.replace(os.path.join(ROOT, rel), dst); MP.drop(rel[11:]); MP.hide()
+    else: git('mv', rel, os.path.relpath(dst, ROOT))
     L.append({'file': os.path.relpath(dst, ARCH), 'from': rel, 'kind': kind, 'date': today.isoformat(), 'why': why, 'source': 'trash.py', 'sha': h})
     open(ALIST, 'w', encoding='utf-8').write('[\n' + ',\n'.join(json.dumps(e, ensure_ascii=False) for e in L) + '\n]\n')   # 한 줄에 하나
     git('add', os.path.relpath(ALIST, ROOT))

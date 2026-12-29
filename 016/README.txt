@@ -42,9 +42,10 @@
 - 이름 글씨 크기(fit)는 이름 때문에 넘친 것만 봄 — 다른 것이 2점 넘쳐 글씨가 끝까지 작아지던 것 고침(1905×911).
 
 - **그림은 R2에서**(2026-12-29 선생님): 그림(webp)은 https://img.charum.org/meal/ , 목록(json)은 전처럼 GitHub(MEAL). R2에서 못 받은 그림은 그 그림만 GitHub 것으로 바뀌고, 한 장도 못 받고 두 번 막히면 그 뒤로는 바로 GitHub, 8초 멈춰 있어도 GitHub.
+  · **새 그림과 바꾼 그림은 GitHub에 없음**(2026-12-29 선생님, 앱 주소 1GB 한도. 목록은 media/meal/pics.json) → R2에서 못 받으면 음식 이름 글씨. 새로 그림을 놓는 데에는 MealPic.miss(img, 할 일)로 글씨를 넣을 것. 화면 시험 앞에는 python3 tools/meal_pics.py.
   · 공통 모듈 common/mealPic.js(원본은 여기) 하나가 맡음. 화면에서 그림을 새로 넣을 때는 주소를 손으로 쓰지 말고 MealPic.url('food/이름.webp') + MealPic.watch(img), 또는 MealPic.make. 인쇄 앞에는 MealPic.ready. CSS 바탕은 var(--mp-tray …).
   · 판 번호: R2 그림은 기기에 30일 남으므로, 이름이 같고 내용이 바뀐 그림은 media/meal/ver.json의 번호가 주소 뒤에 붙음(?v=). 번호는 tools/meal-store.py가 적음. 색칠 도안은 line/list.json의 try를 씀.
-  · GitHub의 그림(media/meal)은 못 받을 때 쓰는 것이라 지우지 않음. 빼는 것은 한 달쯤 뒤 선생님 허락을 받고.
+  · GitHub에 전부터 있던 그림(media/meal)은 못 받을 때 쓰는 것이라 지우지 않음. 빼는 것은 한 달쯤 뒤 선생님 허락을 받고.
   · 백업은 비공개 저장소 charum-meal-backup(README에 당번 셋: r2 · pull · month). 정한 모양은 media/prompts/PROMPTS-016-r2-move.txt.
 
 ■ 영양사용 (016/meal-plan.html, 2026-12-26 선생님) — 한 주 식단을 짜면서 열량·영양소·알레르기·겹치는 것을 봄

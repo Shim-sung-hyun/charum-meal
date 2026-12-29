@@ -292,6 +292,7 @@ def look(keys, idx, out='/tmp/charum-meal.jpg'):
     b = Image.new('RGBA', t.size, (207, 218, 211, 255)); b.alpha_composite(t); b.convert('RGB').save(out, quality=92); print(out)
 
 if __name__ == '__main__':
+    import meal_pics; meal_pics.get()      # GitHub에 없는 그림을 먼저 받아 놓음(2026-12-29)
     ap = argparse.ArgumentParser(); a = ap.add_argument
     a('src', nargs='?'); a('--cells', default='2x2'); a('--kind', default='side', choices=['side', 'rice', 'soup', 'snack', 'drink']); a('--names', default=''); a('--pale', type=float, default=44); a('--film', type=float, default=0); a('--box', default='')
     a('--refit', nargs='?', const='all', default=''); a('--later', action='store_true'); a('--rim', default=''); a('--look', default=''); q = ap.parse_args(); ip = os.path.join(M, 'index.json'); idx = json.load(open(ip, encoding='utf-8'))

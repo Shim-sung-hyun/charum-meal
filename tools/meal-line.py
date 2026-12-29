@@ -5,6 +5,7 @@ media/meal/food의 음식 그림을 Cloudflare Workers AI(FLUX.2 klein)로 검�
 → media/meal/line/<id>.webp (흰 바탕 검은 선), 기록 media/meal/line/list.json {id: {state, try, ink, date}}
   state  new = 선생님이 아직 안 봄 · ok = 써도 됨 · redo = 다시 그리기 · no = 안 씀(다시 안 그림)
   src    그 도안을 그릴 때 쓴 음식 사진(food/)의 지문. 사진이 바뀌면 저절로 다시 그림(2026-12-25 선생님: 음식 그림을 바꾸는 대로 도안도 전부 다시)
+  out    당번이 갓 그려 가지 pic-out에 있는 것(고르기 화면이 거기서 먼저 봄). 선생님이 고르시면 없어짐
   next   {try, ink, src, date} 새 사진으로 다시 그린 도안(line/next/<id>.webp). 선생님이 고르실 때까지 앱은 쓰던 도안(ok)을 임시로 씀.
          --mark ok=이면 새것이 그 자리로 가고 옛 도안은 보관함(media/archive), redo=면 새것만 다시 그림, no=면 둘 다 안 씀
 아직 가지런한 옛 사진(반찬·밥 가운데 index.json "nat" 없음)과 "stiff"인 것, 새 그림을 부탁해 둔 것(next.json)은 새 사진이 올 때까지 그리지 않음 — 곧 다시 그려야 하므로.
@@ -21,6 +22,7 @@ media/meal/food의 음식 그림을 Cloudflare Workers AI(FLUX.2 klein)로 검�
 import argparse, base64, hashlib, io, json, os, subprocess, sys, time, urllib.request, urllib.error, uuid
 from concurrent.futures import ThreadPoolExecutor
 
+import meal_pics as MP      # GitHub에 없는 그림은 R2에서 받아 씀(2026-12-29)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 M = os.path.join(ROOT, 'media', 'meal'); D = os.path.join(M, 'line'); LOG = os.path.join(D, 'list.json')
 MODEL = '@cf/black-forest-labs/flux-2-klein-4b'
@@ -61,11 +63,14 @@ def J(p, d=None):
 
 def shot(e):
     """도안의 본이 되는 사진. 한 개만 남긴 간식(index.json dam "one:번호")은 그 한 개"""
-    return os.path.join(M, e['part'] if e.get('dam', '').startswith(('one', 'img')) and e.get('part') else e['file'])
+    return e['part'] if e.get('dam', '').startswith(('one', 'img')) and e.get('part') else e['file']
+
+
+PICS = MP.listed()
 
 
 def src(e):
-    return hashlib.sha1(open(shot(e), 'rb').read()).hexdigest()[:10]
+    return PICS.get(shot(e)) or MP.sha(MP.data(shot(e)))      # GitHub에 없는 사진은 목록의 지문(같은 셈)
 
 
 ASKED = {p['id'] for s in J(os.path.join(M, 'next.json'), {'sheets': []})['sheets'] for p in s['pieces']}
@@ -125,7 +130,7 @@ def put(im, f):
 
 def one(acc, tok, k, e, again=False):
     from PIL import Image, ImageFilter
-    m = Image.open(shot(e)).convert('RGBA')
+    m = Image.open(MP.local(shot(e))).convert('RGBA')
     z = min(650 / m.width, 650 / m.height); m = m.resize((round(m.width * z), round(m.height * z)), Image.LANCZOS)
     s = Image.new('RGB', (768, 768), 'white'); s.paste(m, (384 - m.width // 2, 384 - m.height // 2), m)
     r = Image.open(REF).convert('RGB'); w, h = r.width // 3, r.height // 2
@@ -180,6 +185,7 @@ def main():
     X = {k: v for k, v in J(os.path.join(M, 'index.json')).items() if v.get('slot')}; L = J(LOG, {})
     save = lambda: open(LOG, 'w', encoding='utf-8').write(json.dumps({k: L[k] for k in sorted(L)}, ensure_ascii=False, indent=0) + '\n')
     if a.mark:
+        MP.get([f'line/{d}{k}.webp' for s in a.mark for k in s.split('=', 1)[-1].split(',') for d in ('', 'next/')])
         for s in a.mark:
             st, ids = s.split('=', 1)
             if st not in ('ok', 'redo', 'no', 'new'): sys.exit('ok·redo·no·new 가운데 하나: ' + s)
@@ -189,18 +195,19 @@ def main():
                 if n and st == 'redo': n.update(state='redo', fail=0); continue
                 if n and st == 'ok':
                     subprocess.run([sys.executable, os.path.join(ROOT, 'tools', 'trash.py'), os.path.relpath(f, ROOT), '--kind', 'replaced', '--why', '새 사진으로 다시 그린 도안으로 바꿈(016)'], check=True, stdout=subprocess.DEVNULL)
-                    os.replace(g, f); e.update({x: n[x] for x in ('try', 'ink', 'src', 'date')}); e.pop('next'); e.pop('fail', None)
+                    os.replace(g, f); MP.drop(f'line/next/{k}.webp'); e.update({x: n[x] for x in ('try', 'ink', 'src', 'date')}); e.pop('next'); e.pop('fail', None)
                 elif st == 'no': n and (os.remove(g), e.update(src=n['src'], **{'try': n['try']})); e.pop('next', None)
-                e.update(state=st)
+                e.update(state=st); st == 'redo' or e.pop('out', None)
                 if st == 'redo': L[k]['fail'] = 0
         save(); print('적음'); return
     if a.unframe:
         import numpy as np
         from PIL import Image
+        MP.get([f'line/{d}{s.split(":")[0]}.webp' for s in a.unframe.split(',') for d in ('', 'next/')])
         for s in a.unframe.split(','):
             k, _, n = s.partition(':'); o = L[k]['next'] if L[k].get('next', {}).get('try') else L[k]; f = os.path.join(D, '' if o is L[k] else 'next', k + '.webp'); g = np.array(Image.open(f).convert('L'))
             for _ in range(int(n or 1)): g = unframe(g)
-            im, ink = tidy(Image.fromarray(g)); put(im, f); o.update(ink=ink, state='new'); o['try'] += 1; print('테두리 지움', k, ink)
+            im, ink = tidy(Image.fromarray(g)); put(im, f); o.update(ink=ink, state='new'); o.pop('out', None); o['try'] += 1; print('테두리 지움', k, ink)
         save(); return
     U = used(); order = sorted((k for k in X if U.get(k)), key=lambda k: -U[k])      # 식판에 올라오는 것만, 많이 나온 차례
     now = {k: src(X[k]) for k in order}
@@ -238,7 +245,7 @@ def main():
             o.update(state='redo', src=now[k], fail=o.get('fail', 0) + 1) if old else (e.setdefault('state', 'redo'), e.update(fail=e.get('fail', 0) + 1, src=now[k]))
             print('실패', k, str(x)[:200]); return 0
         os.makedirs(os.path.join(D, 'next'), exist_ok=True); put(im, os.path.join(D, 'next' if old else '', k + '.webp'))
-        o.update(state='new', ink=ink, src=now[k], date=time.strftime('%Y-%m-%d')); o['try'] = max(o.get('try', 0), e.get('try', 0)) + 1; o.pop('fail', None)
+        o.update(state='new', out=1, ink=ink, src=now[k], date=time.strftime('%Y-%m-%d')); o['try'] = max(o.get('try', 0), e.get('try', 0)) + 1; o.pop('fail', None)
         print('그림', k, X[k]['name'], ink, '(쓰던 것은 그대로 둠)' if old else ''); return 1
     with ThreadPoolExecutor(3) as ex: n = sum(ex.map(run, todo[:a.max]))
     save(); print(f'{n}가지 그림')

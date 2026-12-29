@@ -48,6 +48,7 @@ elif cmd == 'cut':
 elif cmd == 'look':
     I = [(os.path.basename(f)[:-5], f) for l in '12' for f in sorted(glob.glob(lane(l) + '/media/meal/food/*.webp'))]; print(len(I)); board(I, 196, 180, 9, 6, 'c')
 elif cmd == 'put':
+    import meal_pics; meal_pics.get()      # GitHub에 없는 그림을 먼저 받아 놓음(2026-12-29)
     m = J(D + '/map.json'); skip |= set(m['skip']); drop = set(open(D + '/drop.txt').read().split()) if os.path.exists(D + '/drop.txt') else set(); X = J(M('index.json')); old = set(X)
     PC = {p['id']: p for s in J(D + '/next-old.json')['sheets'] if s['n'] in m['map'].values() for p in s['pieces'] if p['id'] not in skip | drop}
     G = [[y.strip() for y in x.split('¦')] for x in open(A[1], encoding='utf-8').read().split('\n') if x.strip() and not x.startswith('#')]; G = [g for g in G if g[0] in PC]; new = {g[0] for g in G}
@@ -72,7 +73,7 @@ elif cmd == 'put':
         l, f = F[k]
         if k in old and os.path.exists(M('food', k + '.webp')):   # 바꾸는 그림은 보관함으로
             o = open(M('food', k + '.webp'), 'rb').read(); q = 1; g = P(f'media/archive/replaced/meal/food/{k}.webp'); os.makedirs(os.path.dirname(g), exist_ok=True)
-            while os.path.exists(g): q += 1; g = P(f'media/archive/replaced/meal/food/{k}-{q}.webp')
+            while os.path.exists(g) or f'"{os.path.relpath(g, P("media/archive"))}"' in at: q += 1; g = P(f'media/archive/replaced/meal/food/{k}-{q}.webp')
             open(g, 'wb').write(o); n += 1; ar.append(json.dumps({'file': os.path.relpath(g, P('media/archive')), 'from': f'media/meal/food/{k}.webp', 'kind': 'replaced', 'date': day, 'why': '이상하던 그림을 새 그림으로 다시 받음', 'source': 'meal-take.py', 'sha': hashlib.sha1(o).hexdigest()}, ensure_ascii=False))
         shutil.copy(f, M('food', k + '.webp')); X[k] = {**{a: b for a, b in Y[l][k].items() if a not in ('stiff', 'part', 'on')}}
     if ar: at = at.rstrip()[:-1].rstrip() + ',\n' + ',\n'.join(ar) + '\n]\n'; json.loads(at); open(lst, 'w', encoding='utf-8').write(at)

@@ -17,13 +17,13 @@ Q = ' Match the photo style, lighting and camera angle of image 1, but draw the 
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); a.add_argument('--ids', default=''); a.add_argument('--max', type=int, default=4); q = a.parse_args()
     N = json.load(open(os.path.join(M, 'next.json'), encoding='utf-8')); ps = [p for p in [x for sh in N['sheets'] for x in sh['pieces']] + N.get('trial', []) if p.get('en')]
-    ids = [x for x in q.ids.split(',') if x]; ps = [p for p in ps if (p['id'] in ids if ids else not os.path.exists(os.path.join(D, p['id'] + '-a.webp')))][:q.max]
+    ids = [x for x in q.ids.split(',') if x]; ps = [p for p in ps if (p['id'] in ids if ids else not os.path.exists(os.path.join(D, p['id'] + '-a.webp')) and f"draft/{p['id']}-a.webp" not in L.PICS)][:q.max]
     acc, tok = os.environ['CF_ACCOUNT_ID'], os.environ['CF_API_TOKEN']; os.makedirs(D, exist_ok=True)
     for p in ps:
         for k in 'ab':
             ims = []
             if k == 'b':
-                r = Image.open(os.path.join(M, 'food', p.get('like', 'kimchi') + '.webp')).convert('RGBA'); w = Image.new('RGBA', r.size, 'white'); w.alpha_composite(r); ims = [w.convert('RGB')]
+                r = Image.open(L.MP.local('food/' + p.get('like', 'kimchi') + '.webp')).convert('RGBA'); w = Image.new('RGBA', r.size, 'white'); w.alpha_composite(r); ims = [w.convert('RGB')]
             try: L.ask(acc, tok, P.format(en=p['en']) + (Q if ims else ''), ims).convert('RGB').save(os.path.join(D, f"{p['id']}-{k}.webp"), quality=90); print(p['id'], k, '그림')
             except L.Limit as e: print('오늘 몫이 참:', str(e)[:120]); raise SystemExit(0)
             except Exception as e: print(p['id'], k, '못 그림', str(e)[:200])

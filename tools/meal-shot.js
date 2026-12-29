@@ -2,7 +2,7 @@
 /* 앱 화면 시험(016, 2026-12-27): 급식 다섯 끼를 차려 식판 화면과 영양사용·복사 화면을 띄워 봄. 두 저장소(charum-meal, web_app)를 옆 폴더에 두고, 파일은 컴퓨터에 있는 것으로 물려 줌.
    NODE_PATH=$(npm root -g) node tools/meal-shot.js 폴더 [끼니.json]    끼니.json = [["밥","국","반찬",…], … 다섯 끼]. 없으면 아래 보기
    폴더/shot_d0~4.png(식판), shot_n0.png(영양사용). 끝에 '오류 []', '없는 파일 []'이어야 함. 새로 넣은 음식을 끼니에 적어 그림이 제 이름에 뜨는지 눈으로 볼 것. */
-const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');const R=path.join(__dirname,'..'),RR={web_app:path.join(R,'../web_app'),'charum-meal':R},from={},S=path.join(path.resolve(process.argv[2]||'/tmp'),'shot_');
+require('child_process').spawnSync('python3',[__dirname+'/meal_pics.py'],{stdio:'inherit'});const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');const R=path.join(__dirname,'..'),RR={web_app:path.join(R,'../web_app'),'charum-meal':R},from={},S=path.join(path.resolve(process.argv[2]||'/tmp'),'shot_');
 /* 그림은 R2(img.charum.org)에서 부르므로 그 주소도 이 컴퓨터의 media/meal로 물려 줌 */
 const at=u=>u.replace(/^https:\/\/img\.charum\.org\//,'https://x.github.io/charum-meal/media/').match(/github\.io\/(web_app|charum-meal)\/(.*?)(\?|$)/);
 const D=['20261228','20261229','20261230','20261231','20270101'],MN=process.argv[3]?JSON.parse(fs.readFileSync(process.argv[3],"utf8")):[['깻잎순밥','오리고기무국','레몬닭고기','오이부추겉절이','달걀부추볶음','하트설기'],['단호박나물밥','버섯감자국','돌돌고기튀김','우엉유부조림','쑥갓나물','사과타르트'],['짬짜면','대하장국','시저샐러드','오징어스테이크','고구마채볶음','파인애플에이드'],['김치치즈리조또','버섯스튜','단호박돈육조림','시리얼샐러드','부추장떡','아몬드음료'],['비빔칼국수','소고기들깨국','땡초소고기볶음','브로콜리김무침','진미양배추무침','티코']];

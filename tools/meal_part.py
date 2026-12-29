@@ -182,6 +182,7 @@ def seg(im, grid=15, t=4, lo=.0035, hi=.34, boxes=None):
     lab[np.asarray(im)[..., 3] < 128] = 0; return lab, len(out)
 
 if __name__ == '__main__':
+    import meal_pics; meal_pics.get()      # GitHub에 없는 그림을 먼저 받아 놓음(2026-12-29)
     A = sys.argv[1:]; ip = os.path.join(M, 'index.json'); X = json.load(open(ip, encoding='utf-8')); os.makedirs(CA, exist_ok=True); im = lambda k: Image.open(os.path.join(M, X[k]['file'])).convert('RGBA')
     if A[:1] == ['--seg']:   # 이름 또는 이름@x0,y0,x1,y1;x0,…(0~1, 그 네모의 조각만)
         for z in A[1:]:
