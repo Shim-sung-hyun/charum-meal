@@ -3,6 +3,12 @@
 <head>
 <meta charset="utf-8">
 <title>오늘 뭐먹?</title>
+<!-- 설치(tools/app-install.js) -->
+<link rel="manifest" href="https://shim-sung-hyun.github.io/charum-meal/016/today-meal.webmanifest">
+<link rel="apple-touch-icon" href="https://shim-sung-hyun.github.io/web_app/media/brand/icons/016-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="뭐먹">
+<!-- /설치 -->
 <script id="mealMove">
 /* 베타 주소 → 정식 주소(2026-12-29 선생님: 베타를 열면 정식으로 넘어오고, 그 뒤로는 정식만 열리게) — 원본은 common/mealMove.js
    쓰는 곳: 016/today-meal.html, 016/meal-plan.html의 <head>(화면을 그리기 전에 먼저 돌아야 함)
@@ -42,12 +48,6 @@ window.MealMove = (function () {
   return M;
 })();
 </script>
-<!-- 설치(tools/app-install.js) -->
-<link rel="manifest" href="https://shim-sung-hyun.github.io/charum-meal/016/today-meal.webmanifest">
-<link rel="apple-touch-icon" href="https://shim-sung-hyun.github.io/web_app/media/brand/icons/016-180.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="뭐먹">
-<!-- /설치 -->
 <meta name="application-name" content="뭐먹">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#cfdad3">
@@ -1742,7 +1742,7 @@ const Meal = (() => {
     box.append(T.t, side, menu); fit();
   }
   /* 빠지거나 잘못된 메뉴 알리기(2026-12-29 선생님): 메뉴를 고르면 게시판 댓글로 남길 글이 만들어짐. 글씨만 나온 메뉴는 미리 골라 둠. 누구나 보는 댓글이라 학교 이름은 넣지 않음 */
-  const BOARD = 'https://www.charum.org/webapp', LINK = BOARD + (/\/\d+$/.test(BOARD) ? '#cmts' : '');      /* 게시판에 급식 앱 글을 올리면 글 번호까지 적음. 맨 아래 ReportLink의 board도 함께 */
+  const BOARD = 'https://www.charum.org/webapp/100001', LINK = BOARD + '#cmts';      /* 이 앱의 게시판 글. 맨 아래 ReportLink의 board와 같게 */
   function tell() {
     const d = $('#tell'), ul = d.querySelector('ul'), T = d.querySelector('textarea'), [go, no] = d.querySelectorAll('.go button'), L = [], seen = new Set();
     if (!d.showModal) return window.open(LINK, '_blank', 'noopener');
@@ -2675,7 +2675,7 @@ window.ReportLink = (function () {
   };
 })();
 </script>
-<script>ReportLink.set({ board: 'https://www.charum.org/webapp', color: '#17766F' });</script>
+<script>ReportLink.set({ board: 'https://www.charum.org/webapp/100001', color: '#17766F' });</script>
 <script id="usage">
 /* 차름 공통 모듈: 사용 횟수(usage) — 원본은 common/usage.js. 앱 안에서 고치지 말고 고친 뒤 python3 tools/sync-modules.py (2026-11-23)
    앱 번호와 '열림'·'다 함' 횟수만 charum.org/charum-api/usage.php로 보냄. 학생 이름·기록·기기 정보는 보내지 않음.

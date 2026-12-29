@@ -31,7 +31,7 @@
 - 식판에는 모두가 받는 한 끼만(2026-12-25 선생님: 보통 밥·국·3찬 다섯 가지, 간식이 나오면 여섯. 그보다 많으면 정말 그런지 볼 것). 전국 5,621끼를 세어 보니 일곱 가지가 넘는 끼니가 2,774(49%) → 자율·대체식·둘 중 하나·한 접시에 담는 짝을 나눠 읽어 2,224(40%). 남은 것은 거의 '밥·국·반찬 셋·김치·간식'으로 학교가 정말 그렇게 적은 날.
 - **빠지거나 잘못된 메뉴 알리기**(2026-12-29 선생님: 글씨만 나오는 메뉴를 다 찾아 고치는 일은 끝이 없으니 정식으로 열고 알림을 받기로): 하루 보기 맨 아래 단추(#tellBtn → tell). 메뉴를 누르면 댓글로 남길 글이 만들어지고, 복사한 뒤 게시판이 새 탭으로 열림. 글씨만 나온 메뉴는 미리 골라 둠. 누구나 보는 댓글이라 학교 이름은 넣지 않음.
   · **정식으로 열기**(2026-12-29): 정식 주소 https://www.charum.org/study/016/today-meal.html (새 홈의 study.js가 저절로 열어 줌, 서버에 올릴 파일 없음). 게시판 본문 today-meal_manual.html, 설명서 today-meal_guide.html(https://www.charum.org/study/doc.html?016/today-meal_guide), 캡처 today-meal01~08.jpg, 홍보 그림 today-meal-promo.jpg를 만들어 둠.
-    남은 것: 선생님이 게시판(webapp)에 글을 올리시면 글 번호를 today-meal.html의 BOARD와 맨 아래 ReportLink.set의 board 두 곳에 적고(새 홈의 댓글 자리는 #cmts), web_app/tools/app-install.js의 016 줄에서 hide를 지우고 --all.
+    **게시판 글: https://www.charum.org/webapp/100001** (2026-12-29 선생님이 올리심). 알리기 단추와 오류 알리기가 이 글로 감(today-meal.html의 BOARD, ReportLink.set). 설치 QR 한 장에도 실음. 본문을 고치면 today-meal_manual.html도 같게.
   · **베타 → 정식 저절로 넘어가기**(2026-12-29 선생님, common/mealMove.js): github.io 주소로 열면 정식 주소로 넘어가고 학교·식판·설정·시간표·학생 명단·알레르기·영양사용 식단을 주소의 # 뒤에 실어 보냄(# 뒤는 서버로 가지 않음). 정식은 비어 있는 칸만 채움. 홈이 2.5초 안에 답하지 않으면 베타 그대로 씀. **베타 주소에서 시험할 때는 주소 끝에 ?stay.**
   · 검색에 잘 나오게(2026-12-29 선생님): 새 홈은 본문 첫 120자를 검색 요약으로, 첫 그림을 대표 그림으로 씀 → 본문 첫 문장과 글 제목에 '오늘 급식 메뉴·급식 앱·우리 학교 급식'을 넣음. 글 제목: 오늘 뭐먹? 우리 학교 오늘 급식 메뉴를 그림으로 보는 급식 앱. 고칠 때 첫 문장을 지킬 것.
 - '불닭맛팽이버섯'처럼 '○○맛' 때문에 그림을 못 찾은 이름은 '맛'을 빼고 한 번 더 찾음(2026-12-29, mealTable의 find. 맛살·맛탕·맛김은 그대로).
@@ -236,5 +236,5 @@
 
 ■ 앱으로 설치 (2026-12-23 선생님: 이 앱도 설치해서 쓰게)
 - 공통 모듈 installApp·아이콘(media/brand/icons/016.png)·today-meal.webmanifest는 넣어 둠. 다만 지금 여는 GitHub 주소에서는 설치 단추가 나오지 않음 — 아이콘과 기록이 주소에 묶여, 지금 설치하면 나중에 옛 주소에 남기 때문.
-- 정식 주소 https://www.charum.org/study/016/today-meal.html 에서만 '설치하기'가 나옴(새 홈에서는 서버에 올릴 파일이 없음). 정식으로 열면 tools/app-install.js의 016 줄에서 hide를 지우고 --all로 돌려 설치 QR 한 장(install-qr_guide.html)에 실음.
+- 정식 주소 https://www.charum.org/study/016/today-meal.html 에서만 '설치하기'가 나옴(새 홈에서는 서버에 올릴 파일이 없음). 설치 QR 한 장(web_app/install-qr_guide.html)에 실음(2026-12-29).
 - 이름·아이콘을 바꾸면 tools/app-install.js의 APPS를 고치고 돌림(머리 줄·webmanifest를 손으로 고치지 않음).
