@@ -58,7 +58,7 @@ for go in range(4):
     for f in (VER, LST):
         h = git('hash-object', '--no-filters', f).strip()
         if T.get(f) != h: D[f] = h
-    done = lambda: (MP.got_add({f: h for f, h in L.items() if f.lower().endswith(PIC) and G.get(f) != h and f not in O}), MP.hide(), print('그림은 커밋에 들어가지 않음. 목록(json)과 글만 올리면 됨.'))
+    done = lambda: (MP.got_add({f: h for f, h in L.items() if f.lower().endswith(PIC) and G.get(f) != h and f not in O}), MP.hide(), MP.spare(), print('그림은 커밋에 들어가지 않음. 목록(json)과 글만 올리면 됨.'))
     if not D: print('백업은 이미 같음'); wait(head); done(); break
     f0 = sorted(D); git('--git-dir', B, 'hash-object', '-w', '--no-filters', '--stdin-paths', inp='\n'.join(f0) + '\n')
     env = os.path.join(B, 'index'); os.path.exists(env) and os.remove(env); git('read-tree', BR, d=B)

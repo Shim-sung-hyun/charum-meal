@@ -31,7 +31,7 @@ def hide():
     if F: git('update-index', '--skip-worktree', '--stdin', inp='\n'.join(F) + '\n')
 def sneaked():
     """목록만 올라가야 하는데 커밋에 들어 있는 그림"""
-    base = next((b for b in ('FETCH_HEAD', 'origin/main') if git('rev-parse', '-q', '--verify', b, ok=True)), None); a = git('diff', '--cached', '--name-only', ok=True) + (git('diff', '--name-only', base + '...HEAD', ok=True) if base else '')
+    base = next((b for b in ('FETCH_HEAD', 'origin/main') if git('rev-parse', '-q', '--verify', b, ok=True)), None); a = git('diff', '--cached', '--name-only', '--diff-filter=d', ok=True) + (git('diff', '--name-only', '--diff-filter=d', base + '...HEAD', ok=True) if base else '')
     return sorted({f for f in a.splitlines() if f.startswith(('media/meal/', 'media/archive/')) and f.lower().endswith(PIC)})
 def _load(f, s):
     for u in FROM:
@@ -52,7 +52,7 @@ def get(F=None, quiet=False):
     if not L: return []
     if not quiet: print(f'GitHub에 없는 그림 {len(L)}장을 받음', flush=True)
     D, bad = {}, []
-    with ThreadPoolExecutor(16) as x:
+    with ThreadPoolExecutor(48) as x:
         for f, b in zip(L, x.map(lambda f: _load(f, P[f]), L)):
             if b is None: bad.append(f); continue
             p = os.path.join(M, f); os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'wb').write(b); D['media/meal/' + f] = blob(b)
@@ -63,6 +63,13 @@ def local(f):
     """그림 하나의 자리. 없으면 받아서"""
     if get([f], True): raise FileNotFoundError('R2에서 못 받음: ' + f)
     return os.path.join(M, f)
+def spare():
+    """바꾼 그림이 예비(media/spare/)에도 있으면 예비도 새것으로"""
+    n = 0; P = listed()
+    for f, s in P.items():
+        a, b = os.path.join(M, f), os.path.join(R, 'media/spare', f)
+        if os.path.exists(b) and os.path.exists(a) and sha(d := data(f)) == s and open(b, 'rb').read() != d: open(b, 'wb').write(d); n += 1
+    if n: print('예비 그림도 새것으로', n)
 def out(dirs, msg):
     """당번: 새로 그린 그림을 가지 pic-out에 올리고 pics.json에 적음"""
     D = ['media/meal/' + d for d in dirs]; F = sorted({f for a in (['-m'], ['-o']) for f in git('ls-files', *a, '--', *D).splitlines() if f.lower().endswith(PIC) and os.path.exists(os.path.join(R, f))})

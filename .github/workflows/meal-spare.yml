@@ -1,0 +1,37 @@
+# 예비 그림 맞추기 — 앞뒤 한 달 급식에 자주 나온 음식만 media/spare/에(016, 2026-12-29 선생님). tools/meal-spare.py
+# 일요일 아침 7시 41분(한국). 백업의 drive 당번(새벽 5시 13분)이 끝난 뒤. 받은 급식은 셈에만 쓰고 올리지 않음(그림 세션의 menu-names.json과 부딪치지 않게)
+name: meal-spare
+on:
+  schedule:
+    - cron: '41 22 * * 6'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: meal-spare
+  cancel-in-progress: false
+jobs:
+  spare:
+    if: github.repository_owner == 'Shim-sung-hyun'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: 급식 받기
+        run: |
+          W=$(python3 -c "import datetime as d; t=(d.datetime.now(d.timezone.utc)+d.timedelta(hours=9)).date(); m=t-d.timedelta(t.weekday()); print(*[(m+d.timedelta(7*i)).strftime('%Y%m%d') for i in range(-4,5)])")
+          timeout 900 node --max-old-space-size=1500 tools/meal-missing.js --fetch 25 $W || echo "::warning::급식을 다 받지 못함 — 모아 둔 것으로 맞춤"
+      - run: python3 tools/meal-spare.py
+      - name: save
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -- media/meal/menu-names.json
+          git add media/spare media/meal/pics.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "예비 그림 맞추기 - 앞뒤 한 달 급식"
+          for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done
+          exit 1
