@@ -202,8 +202,8 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 #find{position:relative;min-height:var(--vh);overflow:hidden;padding:clamp(60px,8vh,116px) clamp(20px,6.4vw,120px) 84px}
 #find .bg{position:absolute;right:-13vw;top:calc(var(--vh)*.54);width:min(62vw,1120px);transform:translateY(-50%);filter:drop-shadow(0 18px 20px rgba(30,45,40,.22));pointer-events:none}
 #find .in{position:relative;width:min(480px,100%)}
-.by{font-size:15px;line-height:1.6;color:#54675e;word-break:keep-all}.by span{white-space:nowrap}.by i{font-style:normal}
-#find .by{position:absolute;right:clamp(20px,2.4vw,40px);bottom:20px}#set .by{margin-top:30px}
+.by{font-size:15px;line-height:1.6;color:#54675e;word-break:keep-all}.by span{white-space:nowrap;display:block}.by b{display:block;font-weight:700}.by a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:2px 4px;margin:-2px -4px}
+#find .by{position:absolute;left:178px;bottom:12px}#set .by{margin-top:30px}
 #find h1{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(42px,4.4vw,64px);line-height:1.2}
 #find .what{font-size:20px;font-weight:500;color:var(--sub);margin:2px 0 20px}
 #find label{display:block;font-size:19px;font-weight:500;margin-bottom:8px}
@@ -491,7 +491,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   #find{padding:76px 20px 70px}
   #find .bg{right:auto;left:50%;top:auto;bottom:70px;width:min(118vw,calc((var(--vh) - 465px)*1.3333));transform:translateX(-50%);opacity:.9}
   #set{padding-bottom:86px}
-  #find .by i{display:none}#find .by span{display:block}#find .by{right:20px;bottom:13px;max-width:calc(100vw - 92px);font-size:14px;line-height:1.5;text-align:right}
+  #find .by{left:auto;right:20px;bottom:13px;max-width:calc(100vw - 92px);font-size:14px;line-height:1.5;text-align:right}
   /* 학교를 고른 뒤나 찾는 동안에는 아래가 차므로 제목 오른쪽에 걸쳐 둠. 식판 그림은 어느 크기에서나 보임(2026-12-28 선생님) */
   #find.busy .bg,#find.has .bg{left:max(246px,58vw);right:auto;top:26px;bottom:auto;width:clamp(176px,50vw,222px);transform:rotate(-7deg);opacity:1;filter:drop-shadow(0 8px 9px rgba(30,45,40,.22))}
   @media (min-width:600px) and (min-height:860px){#find.has:not(.busy) .bg{left:50%;top:auto;bottom:70px;width:min(92vw,calc((var(--vh) - 660px)*1.3333));transform:translateX(-50%)}}
@@ -548,7 +548,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   .menu ol{columns:2;column-gap:18px}.menu li{break-inside:avoid}.kinds{font-size:17px}.menu li small{font-size:max(.6em,13px)}
   .hint1{display:none!important}.bigbtn,.pbar .bigbtn{font-size:21px}
   .kb{--kh:36px;gap:4px}.keys .pill{font-size:17px;padding:.25em .9em .27em .6em}.pbar.keys{min-height:0;gap:5px 10px}
-  #find .by i{display:none}#find .by span{display:block}#find .by{right:auto;left:172px;bottom:11px;width:200px;font-size:14px;line-height:1.45}
+  #find .by{right:auto;left:172px;bottom:11px;width:200px;font-size:14px;line-height:1.45}
   #dock{padding:4px}#dock button,#dock .lvs button{padding:8px 7px;font-size:15px}#dock .lvs{margin:0 3px;padding:0 3px 0 6px;font-size:14px}
   #act{padding:32px 16px 8px;--hd:34px;--tw:min(47vw,calc((var(--vh) - 48px - var(--hd))*1.3333))}
   #prog{top:13px}
@@ -645,7 +645,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <button id="back" hidden>돌아가기</button>
     <p class="pro"><a id="toPlan" href="https://shim-sung-hyun.github.io/charum-meal/016/meal-plan.html">영양사용</a>한 주 식단을 짜면서 열량·영양소·알레르기를 봅니다.</p>
   </div>
-  <p class="by"><span>제안 및 피드백: 박혜향, 조영동</span><i> · </i><span>만든 사람: 심승현</span></p>
+  <p class="by"><b>함께한 이들</b><span>아이디어 및 피드백: 박혜향, 조영동</span><span>만든 사람: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#98;&#111;&#110;&#103;&#100;&#97;&#110;&#64;&#99;&#104;&#97;&#114;&#117;&#109;&#46;&#111;&#114;&#103;" title="메일 보내기">심승현</a></span></p>
 </section>
 
 <section id="set" hidden>
@@ -677,7 +677,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <button class="opt" data-v="key">자판으로 치기<span>화면의 자판이나 컴퓨터 자판으로 칩니다.</span></button>
     <button class="opt" data-v="hand">손으로 쓰기<span>손가락이나 펜으로 네모 칸에 씁니다.</span></button></div></details>
   <div class="goWrap"><button class="bigbtn" id="setGo">시작하기</button><button id="setNew" hidden>처음부터</button></div>
-  <p class="by"><span>제안 및 피드백: 박혜향, 조영동</span><i> · </i><span>만든 사람: 심승현</span></p>
+  <p class="by"><b>함께한 이들</b><span>아이디어 및 피드백: 박혜향, 조영동</span><span>만든 사람: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#98;&#111;&#110;&#103;&#100;&#97;&#110;&#64;&#99;&#104;&#97;&#114;&#117;&#109;&#46;&#111;&#114;&#103;" title="메일 보내기">심승현</a></span></p>
 </section>
 
 <section id="act" hidden><div id="prog"></div><div id="box" style="height:100%"></div></section>
