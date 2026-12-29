@@ -50,6 +50,20 @@
      "name": "영심이파이",
      "kind": "snack",
      "rule": "^(?:수제)?(?:우리학교)?영심이파이(?:&?딸기)?$"
+    }
+   ]
+  },
+  {
+   "n": 2343,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-143.txt",
+   "pieces": [
+    {
+     "id": "mukjjippang",
+     "name": "묵찌빵",
+     "kind": "snack",
+     "rule": "^(?:슈크림|슈팥|팥)?묵찌(?:빠|빵|빠빵)$"
     },
     {
      "id": "wakppu",
@@ -58,10 +72,16 @@
      "rule": "^(?:졸업축하)?왁뿌(?:볼|초코볼|초코행운볼|행운볼)?$"
     },
     {
-     "id": "mukjjippang",
-     "name": "묵찌빵",
-     "kind": "snack",
-     "rule": "^(?:슈크림|슈팥|팥)?묵찌(?:빠|빵|빠빵)$"
+     "id": "deunggalbibabekyutteokjorim",
+     "name": "등갈비바베큐떡조림",
+     "kind": "side",
+     "rule": "^등갈비(?:바베큐|바비큐)?떡(?:조림|볶음|찜)$"
+    },
+    {
+     "id": "gosumuchim",
+     "name": "고수무침",
+     "kind": "side",
+     "rule": "^고수(?:나물)?(?:무침|겉절이|생채)$"
     }
    ]
   }
@@ -96,5 +116,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2342
+ "last": 2343
 }
