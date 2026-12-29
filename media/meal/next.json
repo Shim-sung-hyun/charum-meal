@@ -64,6 +64,134 @@
      "rule": "^(?:깻잎부추전|부추깻잎전)$"
     }
    ]
+  },
+  {
+   "n": 2331,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-138.txt",
+   "pieces": [
+    {
+     "id": "bammanju",
+     "name": "밤만쥬",
+     "kind": "snack",
+     "rule": "^밤만[쥬주]$"
+    },
+    {
+     "id": "naakbulsaedeopbap",
+     "name": "낙불새덮밥",
+     "kind": "rice",
+     "rule": "^낙불새(?:덮밥|볶음덮밥)$"
+    },
+    {
+     "id": "yusanseuldeopbap",
+     "name": "유산슬덮밥",
+     "kind": "rice",
+     "rule": "^유산슬(?:덮)?밥$"
+    },
+    {
+     "id": "jjolmyeonjjamppongguk",
+     "name": "쫄면짬뽕국",
+     "kind": "soup",
+     "rule": "^(?:쫄면짬뽕국|짬뽕쫄면국)$"
+    }
+   ]
+  },
+  {
+   "n": 2332,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-138.txt",
+   "pieces": [
+    {
+     "id": "blueberrytomatochicory",
+     "name": "블루베리토마토치커리무침",
+     "kind": "side",
+     "rule": "^(?:블루베리토마토|토마토블루베리)치커리(?:무침|샐러드)$"
+    },
+    {
+     "id": "keurimkeurokansyu",
+     "name": "크림크로칸슈",
+     "kind": "snack",
+     "rule": "^(?:우유|생)?크림크로칸슈$"
+    },
+    {
+     "id": "chijeukeuriseupirol",
+     "name": "치즈크리스피롤",
+     "kind": "snack",
+     "rule": "^치즈크리스피롤$"
+    },
+    {
+     "id": "jjontteokgunghappai",
+     "name": "쫀떡궁합파이",
+     "kind": "snack",
+     "rule": "^(?:배스킨라빈스|베스킨라빈스|배라|BR)?(?:쫀떡궁합|쫀떡|인절미)파이$"
+    }
+   ]
+  },
+  {
+   "n": 2333,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-138.txt",
+   "pieces": [
+    {
+     "id": "heungmidanhobakdanja",
+     "name": "흑미단호박단자",
+     "kind": "snack",
+     "rule": "^흑미단호박단자$"
+    },
+    {
+     "id": "danhobakkaseuteratteok",
+     "name": "단호박카스테라떡",
+     "kind": "snack",
+     "rule": "^단호박카스[테텔]라(?:떡|경단)$"
+    },
+    {
+     "id": "chokoraiseuchip",
+     "name": "초코라이스칩",
+     "kind": "snack",
+     "rule": "^초코라이스칩$"
+    },
+    {
+     "id": "danggeunoksusujeon",
+     "name": "당근옥수수전",
+     "kind": "side",
+     "rule": "^(?:당근옥수수|옥수수당근)전$"
+    }
+   ]
+  },
+  {
+   "n": 2334,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-138.txt",
+   "pieces": [
+    {
+     "id": "amondeupaundeukeikeu",
+     "name": "아몬드파운드케이크",
+     "kind": "snack",
+     "rule": "^아몬드파운드(?:케이크|케익)?$"
+    },
+    {
+     "id": "uyugugelhopeu",
+     "name": "우유구겔호프",
+     "kind": "snack",
+     "rule": "구겔호프$"
+    },
+    {
+     "id": "ssammandu",
+     "name": "갈비만두&고기만두",
+     "kind": "side",
+     "rule": "^갈비만?두?&고기만두$"
+    },
+    {
+     "id": "gungogumatteok",
+     "name": "군고구마떡",
+     "kind": "snack",
+     "rule": "^군고구마(?:찰)?떡$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -96,5 +224,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2330
+ "last": 2334
 }
