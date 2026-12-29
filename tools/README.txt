@@ -4,6 +4,7 @@
   meal-food.py     016 급식 음식(2026-12-22): 여러 조각 한 장(--cells 2x2)을 오려 식판 칸에 꼭 맞게 담음(벽에 닿게 채우고 닿은 자리에만 그늘, 국물은 국그릇에, 과일은 접시에). 투명 바탕의 제미나이 로고도 저절로 지움. 음식이 칸 경계를 넘으면 --box 왼쪽,위,오른쪽,아래로 그 자리만
                    · 빙처럼 바둑판·흰 바탕·접시가 그려져 와도 사진 바탕 지우개로 음식만 떼어 냄 — pip install onnxruntime 한 번(모델은 저절로 받음, 없으면 예전 방법, 2026-12-23)
                    · --kind side|rice|soup · --film 국물 번짐 · --pale 흰 테 · --refit 식판이 바뀌면 모두 다시 · --look 식판에 올린 모습 한 장
+  meal-store.py    급식 그림 올리기(2026-12-29) — 새 그림·바뀐 그림을 비공개 백업(charum-meal-backup)에 먼저, 그다음 R2로. charum-meal을 올리기 전에 돌림. --dry 보기만.
   meal-sauce.py    016 소스 한 숟가락(2026-12-23): 투명 바탕 여섯 조각 한 장 → media/meal/sauce/(로고 지움·닿은 그늘·폭 240).
   meal-price.py    가격 당번(2026-12-26) — 급식 식재료의 소매가격(한국농수산식품유통공사, 공공데이터포털) → media/meal/price.json. GitHub Actions meal-price.yml이 날마다. 인증키는 저장소 Secrets의 DATA_GO_KR_KEY(없으면 아무 일도 안 함).
   meal-cost.js     한 끼 재료비 자료 만들기(2026-12-26, 016 영양사용) — 가격 당번이 받은 값 + 음식마다 재료·1인분 양 → media/meal/cost.json. --check 실제 급식 1만 끼로 한 끼 값 견주기
