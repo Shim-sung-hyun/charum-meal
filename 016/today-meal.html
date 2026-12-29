@@ -3,6 +3,45 @@
 <head>
 <meta charset="utf-8">
 <title>오늘 뭐먹?</title>
+<script id="mealMove">
+/* 베타 주소 → 정식 주소(2026-12-29 선생님: 베타를 열면 정식으로 넘어오고, 그 뒤로는 정식만 열리게) — 원본은 common/mealMove.js
+   쓰는 곳: 016/today-meal.html, 016/meal-plan.html의 <head>(화면을 그리기 전에 먼저 돌아야 함)
+   · 베타(shim-sung-hyun.github.io)로 열면: 정식 주소가 열리는지 물어보고 2.5초 안에 답이 오면 넘어감. 답이 없으면 이번에는 여기서 그대로 씀(홈이 멈추거나 막힌 학교).
+     설정은 KEYS만 주소의 # 뒤에 실어 보냄(# 뒤는 서버로 가지 않음). 옛 주소의 것은 지우지 않음. 알레르기 표시가 학생마다 이어져 있어 명단(webapp.students)도 함께.
+   · 정식(www.charum.org)으로 오면: 베타에서 온 것이 맞을 때만, 비어 있는 칸만 채우고(이미 쓰던 설정은 덮지 않음. 명단은 다른 차름 앱과 함께 쓰므로 없는 학생만 더하고, 이름이 같으면 정식의 학생으로 봄) 주소에서 지움. 페이지마다 한 번만.
+   · 확인할 때 베타에 머물려면 주소 끝에 ?stay */
+window.MealMove = (function () {
+  var L = location, OLD = 'shim-sung-hyun.github.io', NEW = 'https://www.charum.org/study/016/', PAGE = (L.pathname.match(/(today-meal|meal-plan)\.html$/) || [])[1];
+  var KEYS = { 'today-meal': 'school allergy learn mine pick print slid tt', 'meal-plan': 'nutri plans' }, M = { came: false }; if (!PAGE) return M;
+  var keys = KEYS[PAGE].split(' ').map(function (k) { return 'webapp.meal.' + k; }).concat(PAGE === 'today-meal' ? 'webapp.students' : []), root = document.documentElement;
+  function hashBut(x) { return L.hash.slice(1).split('&').filter(function (p) { return p && p.indexOf('moved=') !== 0; }).concat(x || []).join('&'); }
+  function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function pupils(d) {
+    var S = 'webapp.students', A = 'webapp.meal.allergy', old = JSON.parse(d[S] || '[]'), now = JSON.parse(get(S) || '[]'), al = JSON.parse(d[A] || '{}'), to = JSON.parse(get(A) || '{}'), id = {}; delete d[S]; delete d[A];
+    if (!Array.isArray(old) || !Array.isArray(now)) return;
+    old.forEach(function (x) { if (!x || !x.id || typeof x.name !== 'string') return; var y = now.filter(function (z) { return z.id === x.id || z.name === x.name; })[0]; if (!y) now.push(y = { id: x.id, name: x.name }); id[x.id] = y.id; });
+    Object.keys(al || {}).forEach(function (k) { if (id[k] && Array.isArray(al[k]) && !to[id[k]]) to[id[k]] = al[k]; });
+    if (old.length) { localStorage.setItem(S, JSON.stringify(now)); localStorage.setItem(A, JSON.stringify(to)); }
+  }
+  if (L.hostname === OLD) {
+    if (/[?&]stay\b/.test(L.search) || !window.fetch || PAGE === 'today-meal' && document.referrer.indexOf('https://www.charum.org/study/') === 0) return M;      /* 정식 화면이 앱을 못 불러와 '바로 열기'로 되돌아온 사람은 여기서 씀 */
+    var done = false, stay = function () { done = true; root.style.visibility = ''; }, late = setTimeout(stay, 2500); root.style.visibility = 'hidden';
+    fetch(NEW + PAGE + '.html', { mode: 'no-cors', cache: 'no-store' }).then(function () {
+      if (done) return; clearTimeout(late); var o = {}, x = ''; keys.forEach(function (k) { var v = get(k); if (v) o[k] = v; });
+      x = encodeURIComponent(JSON.stringify(o)); if (x.length > 1500000) return stay();
+      done = true; setTimeout(function () { root.style.visibility = ''; }, 8000); var h = hashBut(x.length > 6 ? 'moved=' + x : ''); L.replace(NEW + PAGE + '.html' + L.search + (h ? '#' + h : ''));
+    }).catch(function () { clearTimeout(late); if (!done) stay(); });
+  } else if (L.hostname === 'www.charum.org') {
+    var from = document.referrer.indexOf('https://' + OLD + '/') === 0, m = L.hash.match(/[#&]moved=([^&]*)/), flag = 'webapp.meal.from.' + PAGE;
+    if (from && !get(flag)) try {
+      var d = m ? JSON.parse(decodeURIComponent(m[1])) : {}; pupils(d); keys.forEach(function (k) { if (typeof d[k] === 'string' && get(k) === null) { JSON.parse(d[k]); localStorage.setItem(k, d[k]); } });
+      localStorage.setItem(flag, '1'); M.came = !!m;
+    } catch (e) {}
+    if (m) { var r = hashBut(); history.replaceState(history.state, '', L.pathname + L.search + (r ? '#' + r : '')); }
+  }
+  return M;
+})();
+</script>
 <!-- 설치(tools/app-install.js) -->
 <link rel="manifest" href="https://shim-sung-hyun.github.io/charum-meal/016/today-meal.webmanifest">
 <link rel="apple-touch-icon" href="https://shim-sung-hyun.github.io/web_app/media/brand/icons/016-180.png">
@@ -12,7 +51,7 @@
 <meta name="application-name" content="뭐먹">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#cfdad3">
-<meta name="description" content="학교 이름을 고르면 오늘 급식이 식판에 담겨 나옵니다.">
+<meta name="description" content="우리 학교 오늘 급식 메뉴를 식판 그림으로 보는 무료 급식 앱입니다. 학교 이름만 고르면 됩니다. 급식 알레르기 보기, 식판 채우기 학습, 급식 학습지 출력.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -120,6 +159,16 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 /* 알레르기 이름표: 하루 보기 식판에서 고른 것이 든 음식 아래쪽에 작게. 칸보다 길면 두 줄. 음식을 눌러 이름이 뜨면 비킴 */
 .alm{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);width:max-content;max-width:104%;background:#fffdf9;color:#a5331f;border:1.5px solid #a5331f;border-radius:.8em;font-size:clamp(12px,calc(var(--tw)*.023),21px);font-weight:700;line-height:1.2;padding:.08em .5em .14em;text-align:center;word-break:keep-all;pointer-events:none;z-index:1}.fd.on .alm{visibility:hidden}
 .fd .tag small{display:block;font-size:max(.62em,13px);font-weight:500;line-height:1.35;color:var(--sub);white-space:normal;word-break:keep-all;width:max-content;max-width:calc(var(--tw)*.34);margin:auto;text-align:center}
+#moved{font-weight:700;color:var(--deep)}
+.foot button{font-size:inherit;color:var(--deep);font-weight:600;border-bottom:1px solid var(--faint);padding:2px 0;margin-left:.5em}
+#tell{margin:auto;width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;border:0;border-radius:6px;padding:26px 28px 22px;background:#fbfaf5;color:var(--ink);word-break:keep-all;box-shadow:0 18px 50px rgba(20,35,29,.28)}
+#tell::backdrop{background:rgba(20,35,29,.42)}
+#tell h2{font-size:23px;line-height:1.35;font-weight:700}#tell p{margin-top:6px;font-size:16px;line-height:1.55;color:var(--sub)}
+#tell ul{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}#tell li{border-bottom:1px solid var(--line)}
+#tell li button{display:flex;width:100%;min-height:46px;align-items:center;justify-content:space-between;gap:12px;padding:8px 4px;font-size:19px;text-align:left;color:var(--ink)}
+#tell li button::after{content:attr(data-s);flex:none;font-size:15px;color:var(--math);font-weight:600}#tell li button[aria-pressed=true]{font-weight:700}
+#tell textarea{display:block;width:100%;margin-top:16px;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink);font-family:inherit;font-size:17px;line-height:1.55;resize:vertical}
+#tell .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}#tell .go button{min-height:46px;padding:0 18px;border-radius:5px;font-size:17px;border:1px solid var(--line);color:var(--sub)}#tell .go button:first-child{background:var(--math);border-color:var(--math);color:#fff;font-weight:700}
 .foot{font-size:14px;line-height:1.5;color:#54675e;word-break:keep-all}
 
 /* ── 한 주 ── */
@@ -564,8 +613,16 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   </div>
   <div id="day"></div>
   <div id="wk" hidden></div>
-  <p class="foot" id="foot"><span class="hint1" id="hint1">옆으로 밀면 다른 날이 나옵니다. </span>그림은 비슷한 음식으로 보여 줍니다. 실제 급식과 다를 수 있습니다. 알레르기는 학교 급식표에 적힌 대로이니, 정확한 것은 학교에 확인해 주세요.<span id="milkNote" hidden> 날마다 나오는 우유는 적지 않았습니다.</span></p>
+  <p class="foot" id="foot"><span id="moved" hidden>정식 주소로 옮겼습니다. 쓰시던 설정은 그대로입니다. 즐겨찾기도 이 주소로 바꿔 주세요. </span><span class="hint1" id="hint1">옆으로 밀면 다른 날이 나옵니다. </span>그림은 비슷한 음식으로 보여 줍니다. 실제 급식과 다를 수 있습니다. 알레르기는 학교 급식표에 적힌 대로이니, 정확한 것은 학교에 확인해 주세요.<span id="milkNote" hidden> 날마다 나오는 우유는 적지 않았습니다.</span><button type="button" id="tellBtn">빠지거나 잘못된 메뉴를 알려 주세요</button></p>
 </main>
+<dialog id="tell" aria-labelledby="tellH">
+  <h2 id="tellH">빠지거나 잘못된 메뉴를 알려 주세요</h2>
+  <p id="tellP"></p>
+  <ul></ul>
+  <textarea rows="4" aria-label="게시판에 남길 글"></textarea>
+  <p role="status" id="tellS"></p>
+  <div class="go"><button type="button">복사하고 댓글 쓰러 가기</button><button type="button">닫기</button></div>
+</dialog>
 
 <section id="find" hidden>
   <img class="bg" data-mealtray src="https://img.charum.org/meal/tray/tray.webp" alt="" onerror="this.onerror=null;this.src='https://shim-sung-hyun.github.io/charum-meal/media/spare/tray/tray.webp'">
@@ -1684,6 +1741,25 @@ const Meal = (() => {
     } else menu.append(none());
     box.append(T.t, side, menu); fit();
   }
+  /* 빠지거나 잘못된 메뉴 알리기(2026-12-29 선생님): 메뉴를 고르면 게시판 댓글로 남길 글이 만들어짐. 글씨만 나온 메뉴는 미리 골라 둠. 누구나 보는 댓글이라 학교 이름은 넣지 않음 */
+  const BOARD = 'https://www.charum.org/webapp', LINK = BOARD + (/\/\d+$/.test(BOARD) ? '#cmts' : '');      /* 게시판에 급식 앱 글을 올리면 글 번호까지 적음. 맨 아래 ReportLink의 board도 함께 */
+  function tell() {
+    const d = $('#tell'), ul = d.querySelector('ul'), T = d.querySelector('textarea'), [go, no] = d.querySelectorAll('.go button'), L = [], seen = new Set();
+    if (!d.showModal) return window.open(LINK, '_blank', 'noopener');
+    foods(on(day, kind)).filter(x => !x.to).flatMap(x => x.set || [x]).forEach(x => { if (seen.has(x.name)) return; seen.add(x.name); L.push({ n: x.name, no: x.pic ? '그림이 다름' : '그림이 없음', on: !x.pic }); }); L.push({ n: '여기에 없는 메뉴가 있음', no: '빠짐', on: false, etc: true });
+    const write = () => { const P = L.filter(x => x.on); T.value = P.length ? `${md(day)} ${KIND[kind]}\n` + P.map(x => x.etc ? '- 빠진 메뉴: ' : `- ${x.n}: ${x.no}`).join('\n') : ''; $('#tellS').textContent = ''; };
+    ul.textContent = ''; L.forEach(x => { const li = el('li'), b = el('button', '', x.n); b.type = 'button'; const set = () => { b.setAttribute('aria-pressed', x.on); b.dataset.s = x.on ? x.no : ''; }; b.onclick = () => { x.on = !x.on; set(); write(); if (x.on && x.etc) { T.focus(); T.setSelectionRange(T.value.length, T.value.length); } }; set(); li.append(b); ul.append(li); });
+    $('#tellP').textContent = '해당하는 메뉴를 눌러 주세요. 아래에 글이 만들어지고, 고쳐 쓸 수도 있습니다.'; write();
+    go.onclick = async () => {
+      if (!T.value.trim()) { $('#tellS').textContent = '메뉴를 먼저 눌러 주세요.'; return; }
+      let ok = false; T.select(); try { ok = document.execCommand('copy'); } catch (e) {} if (!ok) try { await navigator.clipboard.writeText(T.value); ok = true; } catch (e) {}
+      $('#tellS').textContent = ok ? '글을 복사했습니다. 새로 열린 게시판의 댓글 칸에 붙여 넣어 주세요.' : '복사하지 못했습니다. 위의 글을 직접 복사해 댓글 칸에 붙여 넣어 주세요.'; window.open(LINK, '_blank', 'noopener');
+    };
+    no.onclick = () => d.close(); d.onclick = e => { if (e.target === d) d.close(); }; d.showModal(); d.scrollTop = 0;
+  }
+  $('#moved').hidden = !MealMove.came;
+  $('#tellBtn').onclick = e => { e.stopPropagation(); tell(); };
+  ['keydown', 'pointerdown', 'pointermove', 'pointerup', 'touchstart', 'touchmove', 'touchend'].forEach(t => $('#tell').addEventListener(t, e => e.stopPropagation(), { passive: true }));
   function fit() {                                                             /* 가로 화면: 이름은 되도록 크게, 한 화면에 다 들어오게 */
     const ol = $('#day ol'), D = document.documentElement; if (!ol || !wideNow()) return;
     ol.style.setProperty('--lf', '16px'); const lim = Math.max(innerHeight, D.scrollHeight);   /* 이름 말고 다른 것 때문에 넘친 만큼은 봐줌 */
@@ -1721,7 +1797,7 @@ const Meal = (() => {
     $('#wkPrt').hidden = view === 'week' ? !(weeks[wkey(mon)] || []).length : !on(day, kind); $('#school').textContent = school.n; $('#milkNote').hidden = !freeMilk(day); $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
   }
   function draw() {
-    show('main'); drawTop(); $('#day').hidden = view !== 'day'; $('#wk').hidden = view !== 'week'; $('#foot').hidden = false;
+    show('main'); drawTop(); $('#day').hidden = view !== 'day'; $('#wk').hidden = view !== 'week'; $('#foot').hidden = false; $('#tellBtn').hidden = view !== 'day' || !on(day, kind);
     view === 'day' ? drawDay() : drawWeek(); $('#hint1').textContent = view === 'day' ? '옆으로 밀면 다른 날이 나옵니다. ' : '옆으로 밀면 다른 주가 나옵니다. ';
   }
   function trouble(again) {
