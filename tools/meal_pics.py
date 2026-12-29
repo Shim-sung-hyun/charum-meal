@@ -3,8 +3,8 @@
   python3 tools/meal_pics.py                    새 세션에서 맨 먼저 — GitHub에 없거나 옛것인 그림을 R2에서 받아 제자리에 놓음(고치던 그림은 건드리지 않음)
   python3 tools/meal_pics.py sheets/이름.webp …   그 파일만. 받은 원본(sheets/)과 보관함(archive/)은 백업에서
   python3 tools/meal_pics.py --out line "글"     당번(GitHub Actions)만 씀: 그린 그림을 앱 주소에 나가지 않는 가지(pic-out)에 올림
-media/meal/pics.json {자리: sha1 앞 10자리} = GitHub에 없거나, 있어도 옛것인 그림. meal-store.py와 당번이 적음. 손으로 고치지 않음.
-그림은 .gitignore로 빠지고, 전부터 GitHub에 있던 그림을 바꾼 것은 hide()가 git에 안 보이게 함 → git add -A를 해도 목록만 올라감."""
+media/meal/pics.json {자리: sha1 앞 10자리} = 앱 그림 전부(GitHub에는 media/spare/의 예비만 있음, tools/meal-spare.py). meal-store.py와 당번이 적음. 손으로 고치지 않음.
+그림은 .gitignore로 빠지고, GitHub에 남아 있는 옛 원본·보관함(sheets/, archive/)을 바꾼 것은 hide()가 git에 안 보이게 함 → git add -A를 해도 목록만 올라감."""
 import hashlib, json, os, subprocess, sys, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); M = os.path.join(R, 'media', 'meal'); LIST = os.path.join(M, 'pics.json'); PIC = ('.webp', '.png', '.jpg', '.jpeg'); OUT = 'pic-out'
