@@ -1,6 +1,71 @@
 {
  "설명": "받을 급식 그림(프롬프트 media/prompts/PROMPTS-016-food-8.txt의 장 차례). rule은 match.json에 이미 들어 있음(그림이 올 때까지 비슷한 그림이나 글씨(-)로 이어 둠) — 받으면 tools/meal-food.py로 넣고, match.json에서 rule이 같은 줄의 이름만 새 id로 바꾸고 say.json에 한 줄, 그 장을 여기서 지움.",
- "sheets": [],
+ "sheets": [
+  {
+   "n": 2339,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-141.txt",
+   "pieces": [
+    {
+     "id": "gosu",
+     "name": "고수",
+     "kind": "side",
+     "rule": "^(?:생)?고수$"
+    },
+    {
+     "id": "yangpasupeu",
+     "name": "양파수프",
+     "kind": "soup",
+     "rule": "^(?:양파|어니언|어니온|프렌치어니언)(?:스프|수프)$|^(?:스프|수프)알로뇽$"
+    },
+    {
+     "id": "galbimatdakbokeum",
+     "name": "갈비맛닭볶음",
+     "kind": "side",
+     "rule": "^갈비맛닭(?:고기|살)?(?:볶음|구이|조림)$"
+    },
+    {
+     "id": "danyanggangjeong",
+     "name": "견과강정",
+     "kind": "snack",
+     "rule": "^(?:견과류?|오색|모듬|단양)강정$"
+    }
+   ]
+  },
+  {
+   "n": 2340,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-141.txt",
+   "pieces": [
+    {
+     "id": "chamkkaebol",
+     "name": "참깨볼",
+     "kind": "snack",
+     "rule": "^(?:지마구|참깨볼|깨볼)$"
+    },
+    {
+     "id": "keuromelro",
+     "name": "크로멜로",
+     "kind": "snack",
+     "rule": "^크로멜로(?:크로와상)?$"
+    },
+    {
+     "id": "chokokeureonchi",
+     "name": "초코크런치",
+     "kind": "snack",
+     "rule": "^(?:우리밀)?초코크런치(?:볼|바)?$"
+    },
+    {
+     "id": "kkeulredoreuba",
+     "name": "끌레도르바 쿠앤크",
+     "kind": "snack",
+     "rule": "^끌레도르바?(?:쿠앤크|쿠키앤크림)(?:바)?$"
+    }
+   ]
+  }
+ ],
  "trial": [
   {
    "id": "bomdong",
@@ -31,5 +96,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2338
+ "last": 2340
 }
