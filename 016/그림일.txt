@@ -5,8 +5,8 @@
   2) python3 tools/meal-store.py → 백업에 먼저, 그다음 R2. "올려도 됩니다"가 나올 때까지 기다림(처음 한 번은 목록을 받느라 2분 가까이).
   3) python3 tools/check-files.py → git add -A, 커밋, 올리기. 그림은 저절로 빠지고 목록만 올라감. media/meal/pics.json과 ver.json도 꼭 함께.
   · git add -f로 그림을 넣지 말 것. 커밋에 그림이 섞이면 meal-store.py와 check-files.py가 멈추고 알려 줌.
-  · 전부터 GitHub에 있던 그림은 그대로 둠. 그 그림을 바꾸면 새것은 백업과 R2에만 가고 GitHub에는 옛것이 남음(git status에 안 보이는 것이 맞음).
-  · 앱은 R2에서 그림을 받고, 못 받으면 GitHub에 있는 것은 GitHub 그림, 새 그림과 바꾼 그림은 음식 이름 글씨가 나옴.
+  · **media/meal/의 그림은 이제 GitHub에 하나도 없음**(2026-12-29 선생님, sheets/ 옛 원본만 남음). 내 폴더에 있어도 git status에 안 보이는 것이 맞음. 새로 받은 폴더에서는 0)이 모두 받아 옴(2~3분).
+  · 앱은 R2 → 예비(media/spare/) → 음식 이름 글씨 차례. 예비는 오늘에서 앞뒤 한 달 급식에 다섯 번 넘게 나온 음식만이고(1,500가지쯤, 180MB쯤), 일요일 아침마다 당번 meal-spare가 바꿈. **media/spare/는 손대지 말 것.** 바꾼 그림이 예비에도 있으면 meal-store.py가 예비도 새것으로 바꿔 두니 함께 올리면 됨.
   · 받은 원본(sheets/)이나 보관함(archive/)의 새 파일이 필요하면 python3 tools/meal_pics.py sheets/이름.webp (백업에서 받음).
   · 색칠 당번이 그린 도안은 앱 주소에 안 나가는 가지 pic-out에 올라가고, 백업의 당번(pull)이 하루 세 번 백업과 R2로 옮김 — 손댈 것 없음. --mark는 아직 안 옮긴 도안도 알아서 받아 씀. 고른 뒤에는 2)와 3).
   · 되살리기: 백업에서 git log -- media/meal/food/이름.webp → git show 커밋:media/meal/food/이름.webp > 이름.webp.
