@@ -120,6 +120,15 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 /* 알레르기 이름표: 하루 보기 식판에서 고른 것이 든 음식 아래쪽에 작게. 칸보다 길면 두 줄. 음식을 눌러 이름이 뜨면 비킴 */
 .alm{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);width:max-content;max-width:104%;background:#fffdf9;color:#a5331f;border:1.5px solid #a5331f;border-radius:.8em;font-size:clamp(12px,calc(var(--tw)*.023),21px);font-weight:700;line-height:1.2;padding:.08em .5em .14em;text-align:center;word-break:keep-all;pointer-events:none;z-index:1}.fd.on .alm{visibility:hidden}
 .fd .tag small{display:block;font-size:max(.62em,13px);font-weight:500;line-height:1.35;color:var(--sub);white-space:normal;word-break:keep-all;width:max-content;max-width:calc(var(--tw)*.34);margin:auto;text-align:center}
+.foot button{font-size:inherit;color:var(--deep);font-weight:600;border-bottom:1px solid var(--faint);padding:2px 0;margin-left:.5em}
+#tell{margin:auto;width:min(560px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;border:0;border-radius:6px;padding:26px 28px 22px;background:#fbfaf5;color:var(--ink);word-break:keep-all;box-shadow:0 18px 50px rgba(20,35,29,.28)}
+#tell::backdrop{background:rgba(20,35,29,.42)}
+#tell h2{font-size:23px;line-height:1.35;font-weight:700}#tell p{margin-top:6px;font-size:16px;line-height:1.55;color:var(--sub)}
+#tell ul{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}#tell li{border-bottom:1px solid var(--line)}
+#tell li button{display:flex;width:100%;min-height:46px;align-items:center;justify-content:space-between;gap:12px;padding:8px 4px;font-size:19px;text-align:left;color:var(--ink)}
+#tell li button::after{content:attr(data-s);flex:none;font-size:15px;color:var(--math);font-weight:600}#tell li button[aria-pressed=true]{font-weight:700}
+#tell textarea{display:block;width:100%;margin-top:16px;padding:10px 12px;border:1px solid var(--line);border-radius:4px;background:#fff;color:var(--ink);font-family:inherit;font-size:17px;line-height:1.55;resize:vertical}
+#tell .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}#tell .go button{min-height:46px;padding:0 18px;border-radius:5px;font-size:17px;border:1px solid var(--line);color:var(--sub)}#tell .go button:first-child{background:var(--math);border-color:var(--math);color:#fff;font-weight:700}
 .foot{font-size:14px;line-height:1.5;color:#54675e;word-break:keep-all}
 
 /* ── 한 주 ── */
@@ -564,8 +573,16 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   </div>
   <div id="day"></div>
   <div id="wk" hidden></div>
-  <p class="foot" id="foot"><span class="hint1" id="hint1">옆으로 밀면 다른 날이 나옵니다. </span>그림은 비슷한 음식으로 보여 줍니다. 실제 급식과 다를 수 있습니다. 알레르기는 학교 급식표에 적힌 대로이니, 정확한 것은 학교에 확인해 주세요.<span id="milkNote" hidden> 날마다 나오는 우유는 적지 않았습니다.</span></p>
+  <p class="foot" id="foot"><span class="hint1" id="hint1">옆으로 밀면 다른 날이 나옵니다. </span>그림은 비슷한 음식으로 보여 줍니다. 실제 급식과 다를 수 있습니다. 알레르기는 학교 급식표에 적힌 대로이니, 정확한 것은 학교에 확인해 주세요.<span id="milkNote" hidden> 날마다 나오는 우유는 적지 않았습니다.</span><button type="button" id="tellBtn">빠지거나 잘못된 메뉴를 알려 주세요</button></p>
 </main>
+<dialog id="tell" aria-labelledby="tellH">
+  <h2 id="tellH">빠지거나 잘못된 메뉴를 알려 주세요</h2>
+  <p id="tellP"></p>
+  <ul></ul>
+  <textarea rows="4" aria-label="게시판에 남길 글"></textarea>
+  <p role="status" id="tellS"></p>
+  <div class="go"><button type="button">복사하고 댓글 쓰러 가기</button><button type="button">닫기</button></div>
+</dialog>
 
 <section id="find" hidden>
   <img class="bg" data-mealtray src="https://img.charum.org/meal/tray/tray.webp" alt="" onerror="this.onerror=null;this.src='https://shim-sung-hyun.github.io/charum-meal/media/spare/tray/tray.webp'">
@@ -1680,6 +1697,24 @@ const Meal = (() => {
     } else menu.append(none());
     box.append(T.t, side, menu); fit();
   }
+  /* 빠지거나 잘못된 메뉴 알리기(2026-12-29 선생님): 메뉴를 고르면 게시판 댓글로 남길 글이 만들어짐. 글씨만 나온 메뉴는 미리 골라 둠. 누구나 보는 댓글이라 학교 이름은 넣지 않음 */
+  const BOARD = 'https://www.charum.org/webapp', LINK = BOARD + (/\/\d+$/.test(BOARD) ? '#cmts' : '');      /* 게시판에 급식 앱 글을 올리면 글 번호까지 적음. 맨 아래 ReportLink의 board도 함께 */
+  function tell() {
+    const d = $('#tell'), ul = d.querySelector('ul'), T = d.querySelector('textarea'), [go, no] = d.querySelectorAll('.go button'), L = [], seen = new Set();
+    if (!d.showModal) return window.open(LINK, '_blank', 'noopener');
+    foods(on(day, kind)).filter(x => !x.to).flatMap(x => x.set || [x]).forEach(x => { if (seen.has(x.name)) return; seen.add(x.name); L.push({ n: x.name, no: x.pic ? '그림이 다름' : '그림이 없음', on: !x.pic }); }); L.push({ n: '여기에 없는 메뉴가 있음', no: '빠짐', on: false, etc: true });
+    const write = () => { const P = L.filter(x => x.on); T.value = P.length ? `${md(day)} ${KIND[kind]}\n` + P.map(x => x.etc ? '- 빠진 메뉴: ' : `- ${x.n}: ${x.no}`).join('\n') : ''; $('#tellS').textContent = ''; };
+    ul.textContent = ''; L.forEach(x => { const li = el('li'), b = el('button', '', x.n); b.type = 'button'; const set = () => { b.setAttribute('aria-pressed', x.on); b.dataset.s = x.on ? x.no : ''; }; b.onclick = () => { x.on = !x.on; set(); write(); if (x.on && x.etc) { T.focus(); T.setSelectionRange(T.value.length, T.value.length); } }; set(); li.append(b); ul.append(li); });
+    $('#tellP').textContent = '해당하는 메뉴를 눌러 주세요. 아래에 글이 만들어지고, 고쳐 쓸 수도 있습니다.'; write();
+    go.onclick = async () => {
+      if (!T.value.trim()) { $('#tellS').textContent = '메뉴를 먼저 눌러 주세요.'; return; }
+      let ok = false; T.select(); try { ok = document.execCommand('copy'); } catch (e) {} if (!ok) try { await navigator.clipboard.writeText(T.value); ok = true; } catch (e) {}
+      $('#tellS').textContent = ok ? '글을 복사했습니다. 새로 열린 게시판의 댓글 칸에 붙여 넣어 주세요.' : '복사하지 못했습니다. 위의 글을 직접 복사해 댓글 칸에 붙여 넣어 주세요.'; window.open(LINK, '_blank', 'noopener');
+    };
+    no.onclick = () => d.close(); d.onclick = e => { if (e.target === d) d.close(); }; d.showModal(); d.scrollTop = 0;
+  }
+  $('#tellBtn').onclick = e => { e.stopPropagation(); tell(); };
+  ['keydown', 'pointerdown', 'pointermove', 'pointerup', 'touchstart', 'touchmove', 'touchend'].forEach(t => $('#tell').addEventListener(t, e => e.stopPropagation(), { passive: true }));
   function fit() {                                                             /* 가로 화면: 이름은 되도록 크게, 한 화면에 다 들어오게 */
     const ol = $('#day ol'), D = document.documentElement; if (!ol || !wideNow()) return;
     ol.style.setProperty('--lf', '16px'); const lim = Math.max(innerHeight, D.scrollHeight);   /* 이름 말고 다른 것 때문에 넘친 만큼은 봐줌 */
@@ -1717,7 +1752,7 @@ const Meal = (() => {
     $('#wkPrt').hidden = view === 'week' ? !(weeks[wkey(mon)] || []).length : !on(day, kind); $('#school').textContent = school.n; $('#milkNote').hidden = !freeMilk(day); $('#learn').hidden = !on(day, kind) && !kinds(today()).length; document.querySelectorAll('#mode button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
   }
   function draw() {
-    show('main'); drawTop(); $('#day').hidden = view !== 'day'; $('#wk').hidden = view !== 'week'; $('#foot').hidden = false;
+    show('main'); drawTop(); $('#day').hidden = view !== 'day'; $('#wk').hidden = view !== 'week'; $('#foot').hidden = false; $('#tellBtn').hidden = view !== 'day' || !on(day, kind);
     view === 'day' ? drawDay() : drawWeek(); $('#hint1').textContent = view === 'day' ? '옆으로 밀면 다른 날이 나옵니다. ' : '옆으로 밀면 다른 주가 나옵니다. ';
   }
   function trouble(again) {
