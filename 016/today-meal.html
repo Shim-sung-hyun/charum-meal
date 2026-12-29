@@ -1177,7 +1177,7 @@ const Meal = (() => {
   const foods = x => { const o = split(letters(x)), L = o && items(o); return L && L.length > 1 ? key(o[0], L) : ''; };
   function near(x) {                                                       /* '배추콩가루뭇국' → 콩가루배추국. 곁들인 재료(minor: 무·파·당근…) 하나만 빼면 아는 음식일 때. 주된 재료는 빼지 않고, 그림에 다른 주재료가 있으면 안 씀(새송이무국 ≠ 소고기무국) */
     const o = split(letters(x)); if (!o) return null; const L = items(o);
-    for (const m of L) if (L.length > 1 && (ALIKE.minor.includes(m) || /^(?:밥|국|탕|찌개)$/.test(o[0]) && /버섯$/.test(m))) { const r = L.filter(y => y !== m), k = ALIKE.mild.test(r.join()) ? null : r.length > 1 ? same1(key(o[0], r)) : seek(r[0] + o[0]); if (!PICS[k]) continue;
+    for (const m of L) if (L.length > 1 && (ALIKE.minor.includes(m) || /^(?:밥|국|탕|찌개)$/.test(o[0]) && /버섯$/.test(m))) { const r = L.filter(y => y !== m), k = ALIKE.mild.test(r.join()) ? null : r.length > 1 ? same1(key(o[0], r)) : seek(o.slice(1).find(y => (ALIKE.one[y] ?? y) === r[0]) + o[0]); if (!PICS[k]) continue;
       if (m === '굴소스' && /돼지|삼겹/.test(r)) continue; const q = split(letters(PICS[k].name || ''), 1); if (!q || items(q).every(y => L.includes(y) || ALIKE.minor.includes(y))) return k; }
     return null;
   }
@@ -1194,6 +1194,12 @@ const Meal = (() => {
   function stem(x) {
     x = letters(x); for (let i = 1; i <= x.length - 3; i++) { const p = x.slice(0, i), k = same1(sound(x.slice(i))); if (!k) continue; if (i < 2 || ALIKE.edge.test(p)) return null; for (let j = 0; j < i; j++) if (ALIKE.taste.test(x.slice(j))) return null; return k; } return null;   /* 재료 이름을 가로질러 끊지 않음(얼갈이열|무나물, 콩나|물김치) */
   }
+  /* 처음 보는 말이 가운데 낀 이름('오리○○스테이크' → 오리스테이크). 낀 말에 재료·맛이 있으면 안 씀. 다른 요리는 '김가루폭탄밥 → 김밥'처럼 틀려서 다섯 가지만 */
+  function mid(x) {
+    x = letters(x); const t = (x.match(ALIKE.tail) || [])[0], f = (x.match(ALIKE.food) || [])[0]; if (!/^(?:스테이크|불고기|주스|에이드|라떼)$/.test(t) || !f || f.length + t.length + 2 > x.length || ALIKE.mild.test(f)) return null;
+    const m = x.slice(f.length, -t.length); if (ALIKE.edge.test(m)) return null; for (let j = 0; j < m.length; j++) if (ALIKE.taste.test(m.slice(j)) || ALIKE.food.test(m.slice(j)) || ALIKE.tail.test(m.slice(0, j + 1))) return null;
+    const k = seek(f + t); return PICS[k] ? k : null;
+  }
   const same1 = k => { const L = k && BOOK.get(k); if (!L) return null; const s = new Set(L.map(seek).filter(x => PICS[x])); return s.size === 1 ? [...s][0] : [...s].find(x => { const y = PICS[x].name || ''; return sound(y) === k || foods(y) === k; }) || null; };      /* 같은 음식 그림이 여럿이면(콩가루배추국·콩가루배춧국) 그 이름을 가진 그림 */
   function again(n) {
     if (!ALIKE) return null; if (!BOOK) book();
@@ -1204,7 +1210,7 @@ const Meal = (() => {
       add(x.replace(/[^가-힣]/g, ''));
       add(ALIKE.vary.reduce((y, [re, to]) => y.replace(re, to), x)); const p = x.replace(ALIKE.pre, ''); if (p.length > 2 || x.length - p.length > 1 && /^(?:김치|만두|피자|수육|족발|푸딩|사과|딸기|수박|참외|포도|떡|밥|흰밥|쌀밥|잡채|식혜)$/.test(p)) add(p); add(x.replace(ALIKE.suf, ''));
     }
-    for (const x of L) { const k = stem(x) || near(x); if (k) return k; } return null;
+    for (const x of L) { const k = stem(x) || near(x) || mid(x); if (k) return k; } return null;
   }
   function seek(n) {
     const n0 = n.replace(/[^가-힣a-zA-Z&/,]/g, ''); n = SPELL.reduce((x, [re, to]) => x.replace(re, to), n0); const same = SAME.get(twin(n0)) || SAME.get(twin(n)); if (same && has(same)) return same;   /* 같은 음식인데 이름만 다른 것(match.json의 same)은 규칙보다 먼저 */
