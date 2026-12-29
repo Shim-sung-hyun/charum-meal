@@ -41,7 +41,11 @@
 - **한 주 급식표 출력**(2026-12-27 선생님): 한 주 보기 오른쪽 위 '출력' → 주(보던 주·이번 주·다음 주), 모양(식판 / 음식마다 그림), 알레르기 번호(넣기 / 빼기) → A4 가로 한 장(askWeek·paperWeek). 글씨는 가장 긴 날에 맞춰 한 장에 들어가는 가장 큰 크기로 저절로. 실제 급식 44주 치로 넘치지 않는지 잼. 학습지 출력(#prt)과 같은 화면을 함께 씀(prWk가 있으면 한 주). 고른 것은 webapp.meal.print의 wk·al. 바탕 그림을 안 찍는 프린터 설정에서도 식판이 나오게 식판은 그림으로 넣음.
 - 이름 글씨 크기(fit)는 이름 때문에 넘친 것만 봄 — 다른 것이 2점 넘쳐 글씨가 끝까지 작아지던 것 고침(1905×911).
 
-- (다음 할 일, 2026-12-29 선생님) 그림을 Cloudflare R2(img.charum.org)로 옮기고 GitHub 비공개 저장소와 선생님 드라이브에 백업 — 새 세션 하나가 맡음. 정한 모양과 차례는 media/prompts/PROMPTS-016-r2-move.txt.
+- **그림은 R2에서**(2026-12-29 선생님): 그림(webp)은 https://img.charum.org/meal/ , 목록(json)은 전처럼 GitHub(MEAL). R2에서 못 받은 그림은 그 그림만 GitHub 것으로 바뀌고, 한 장도 못 받고 두 번 막히면 그 뒤로는 바로 GitHub, 8초 멈춰 있어도 GitHub.
+  · 공통 모듈 common/mealPic.js(원본은 여기) 하나가 맡음. 화면에서 그림을 새로 넣을 때는 주소를 손으로 쓰지 말고 MealPic.url('food/이름.webp') + MealPic.watch(img), 또는 MealPic.make. 인쇄 앞에는 MealPic.ready. CSS 바탕은 var(--mp-tray …).
+  · 판 번호: R2 그림은 기기에 30일 남으므로, 이름이 같고 내용이 바뀐 그림은 media/meal/ver.json의 번호가 주소 뒤에 붙음(?v=). 번호는 tools/meal-store.py가 적음. 색칠 도안은 line/list.json의 try를 씀.
+  · GitHub의 그림(media/meal)은 못 받을 때 쓰는 것이라 지우지 않음. 빼는 것은 한 달쯤 뒤 선생님 허락을 받고.
+  · 백업은 비공개 저장소 charum-meal-backup(README에 당번 셋: r2 · pull · month). 정한 모양은 media/prompts/PROMPTS-016-r2-move.txt.
 
 ■ 영양사용 (016/meal-plan.html, 2026-12-26 선생님) — 한 주 식단을 짜면서 열량·영양소·알레르기·겹치는 것을 봄
 - 들어가는 길: 첫 화면(학교 이름을 누르면 나오는 화면)의 "영양사용". 주소 https://shim-sung-hyun.github.io/charum-meal/016/meal-plan.html , 고른 학교를 # 뒤로 넘겨 줌. 서버에 올릴 파일 없음. 학생 화면에는 열량·가격을 넣지 않음(학생이 음식을 숫자로 따지지 않게).

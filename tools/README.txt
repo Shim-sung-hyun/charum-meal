@@ -21,6 +21,6 @@
   tools/meal-line.html             색칠 도안 고르기 — 색칠 당번이 그린 것을 보고 다시 그리기·안 쓰기를 눌러 복사 → Claude가 tools/meal-line.py --mark
   tools/meal-count.html            하나일까, 서넛일까 — 간식·과일·간식 같은 반찬 93가지를 하나·서넛·기존 그림에서 골라 복사(one=·few=·keep=) → Claude가 media/meal/count.json "pick"에 적고 meal_part.py --set 이름=img:1(하나)·img:3(서넛)·as(기존)로 앱에 넣음
 
-  sync-modules.py  공통 모듈 넣기(원본은 옆에 받아 둔 web_app/common, mealTable만 여기 common/)
+  sync-modules.py  공통 모듈 넣기(원본은 옆에 받아 둔 web_app/common, mealTable·mealPic만 여기 common/)
   check-files.py   화면과 그림 목록이 가리키는 파일이 다 있는지
   trash.py         안 쓰는 그림을 보관함(media/archive)으로
