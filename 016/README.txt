@@ -236,7 +236,7 @@
 - 그 뒤: 3차 남은 것(어린이·청소년 모양), 학생마다 수준·기록, 홈 화면 아이콘, 게시판 글·설명서·캡처.
 
 ■ 앱으로 설치 (2026-12-23 선생님: 이 앱도 설치해서 쓰게)
-- 앱 아이콘(2026-12-29 선생님): 음식이 담긴 식판을 12도 틀어 진초록 바탕에. 식판 그림은 web_app/media/brand/icons/016-tray.webp, 다시 그리기는 web_app/tools/app-install.js 016 --icons.
+- 앱 아이콘(2026-12-29 선생님): 아이콘 밑 이름은 '뭐먹?'. 음식이 담긴 식판을 12도 틀어 진초록 바탕에. 식판 그림은 web_app/media/brand/icons/016-tray.webp, 다시 그리기는 web_app/tools/app-install.js 016 --icons.
 - 공통 모듈 installApp·아이콘(media/brand/icons/016.png)·today-meal.webmanifest는 넣어 둠. 다만 지금 여는 GitHub 주소에서는 설치 단추가 나오지 않음 — 아이콘과 기록이 주소에 묶여, 지금 설치하면 나중에 옛 주소에 남기 때문.
 - 정식 주소 https://www.charum.org/study/016/today-meal.html 에서만 '설치하기'가 나옴(새 홈에서는 서버에 올릴 파일이 없음). 설치 QR 한 장(web_app/install-qr_guide.html)에 실음(2026-12-29).
 - 이름·아이콘을 바꾸면 tools/app-install.js의 APPS를 고치고 돌림(머리 줄·webmanifest를 손으로 고치지 않음).
