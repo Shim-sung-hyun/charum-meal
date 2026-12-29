@@ -93706,5 +93706,55 @@
   ],
   "names": [],
   "on": "on/yeongsimipai.webp"
+ },
+ "mukjjippang": {
+  "file": "food/mukjjippang.webp",
+  "name": "묵찌빵",
+  "slot": "snack",
+  "size": [
+   375,
+   420
+  ],
+  "names": [],
+  "on": "on/mukjjippang.webp"
+ },
+ "wakppu": {
+  "file": "food/wakppu.webp",
+  "name": "왁뿌",
+  "slot": "snack",
+  "size": [
+   373,
+   324
+  ],
+  "names": [],
+  "on": "on/wakppu.webp"
+ },
+ "deunggalbibabekyutteokjorim": {
+  "file": "food/deunggalbibabekyutteokjorim.webp",
+  "name": "등갈비바베큐떡조림",
+  "slot": "side",
+  "size": [
+   383,
+   362
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/deunggalbibabekyutteokjorim.webp",
+  "dish": "dish/deunggalbibabekyutteokjorim.webp"
+ },
+ "gosumuchim": {
+  "file": "food/gosumuchim.webp",
+  "name": "고수무침",
+  "slot": "side",
+  "size": [
+   384,
+   359
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gosumuchim.webp",
+  "dish": "dish/gosumuchim.webp"
  }
 }

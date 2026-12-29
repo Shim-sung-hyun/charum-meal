@@ -6701,6 +6701,10 @@ yangbaechukeilssam: 양배추40 상추15
 ppaeppaetteok: 떡50 초콜릿10 과자3
 dalsasak: 초콜릿12 과자8
 yeongsimipai: 빵40 생크림12 청포도8 블루베리2
+mukjjippang: 밀가루25 팥15
+wakppu: 초콜릿12 생크림20
+deunggalbibabekyutteokjorim: 돼지갈비90 떡볶이떡25 소스10
+gosumuchim: 미나리25 양파5 고춧가루1
 yeondubu-salad: 두부60 양배추12 상추12 방울토마토10 드레싱12
 pork-chop: 돼지앞다리75 양파18 피망10 소스14
 chicory-yuja: 상추22 양파8 소스4

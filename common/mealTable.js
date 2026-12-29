@@ -145,6 +145,7 @@ const Meal = (() => {
     const m = r.match(/^([^([{]*[가-힣][^([{]*)[([{]\s*([가-힣][^)\]}]*?)\s*[)\]}]/); if (!m || /선택|자율|대체|희망|추가|보조|급식/.test(m[2])) return r;
     const a = clean(m[1]), b = m[2].split(/\s*[,/]\s*/).map(clean).filter(Boolean).join('/'), rest = r.slice(m[0].length); if (!a || !b || a === b || ROLE.test(b) || /^(?:생|제철|계절|조각|친환경)*과일류?$|^(?:후식|간식|디저트|음료|김치류?|나물류?|쌈류?|채소|야채)$/.test(b)) return r;
     if (/^(?:과일|과채|혼합|에너지|어린이|유기농|친환경)*음료수?$/.test(a) && find(b) && dish(b).slot !== 'drink' && !/[,/&]/.test(b)) return b + ' 음료' + rest;
+    if (a === '왁뿌' && /(?:볼|케이크)$/.test(b)) return a + b + rest;      /* '왁뿌'는 크림 든 초코볼, '왁뿌(초코행운볼)'은 깨서 사탕을 꺼내는 초코볼 */
     if (/포도$/.test(a) && GRAPE.test(b)) return (/포도$|샤인|거봉/.test(b) ? b.replace(/^샤인$/, '샤인머스캣') : b.replace(/^(?:적|적색|붉은)$/, '적') + (/^(?:적|적색|붉은)$/.test(b) ? '포도' : ' 포도')) + rest;
     if (GEN.test(a) && find(b)) {
       if (endOf(a) === '쌈' && find(b)[0] === '-') return r;

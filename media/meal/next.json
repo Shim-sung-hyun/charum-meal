@@ -1,39 +1,6 @@
 {
  "설명": "받을 급식 그림(프롬프트 media/prompts/PROMPTS-016-food-8.txt의 장 차례). rule은 match.json에 이미 들어 있음(그림이 올 때까지 비슷한 그림이나 글씨(-)로 이어 둠) — 받으면 tools/meal-food.py로 넣고, match.json에서 rule이 같은 줄의 이름만 새 id로 바꾸고 say.json에 한 줄, 그 장을 여기서 지움.",
- "sheets": [
-  {
-   "n": 2343,
-   "cells": "2x2",
-   "kind": "side",
-   "note": "PROMPTS-016-food-143.txt",
-   "pieces": [
-    {
-     "id": "mukjjippang",
-     "name": "묵찌빵",
-     "kind": "snack",
-     "rule": "^(?:슈크림|슈팥|팥)?묵찌(?:빠|빵|빠빵)$"
-    },
-    {
-     "id": "wakppu",
-     "name": "왁뿌",
-     "kind": "snack",
-     "rule": "^(?:졸업축하)?왁뿌(?:볼|초코볼|초코행운볼|행운볼)?$"
-    },
-    {
-     "id": "deunggalbibabekyutteokjorim",
-     "name": "등갈비바베큐떡조림",
-     "kind": "side",
-     "rule": "^등갈비(?:바베큐|바비큐)?떡(?:조림|볶음|찜)$"
-    },
-    {
-     "id": "gosumuchim",
-     "name": "고수무침",
-     "kind": "side",
-     "rule": "^고수(?:나물)?(?:무침|겉절이|생채)$"
-    }
-   ]
-  }
- ],
+ "sheets": [],
  "trial": [
   {
    "id": "bomdong",
