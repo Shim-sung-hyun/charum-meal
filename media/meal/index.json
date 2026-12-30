@@ -94041,5 +94041,16 @@
   ],
   "names": [],
   "on": "on/geobong.webp"
+ },
+ "jeopchakppyeoguk": {
+  "file": "food/jeopchakppyeoguk.webp",
+  "name": "접착뼈놈삐국",
+  "slot": "soup",
+  "size": [
+   1145,
+   1145
+  ],
+  "names": [],
+  "on": "on/jeopchakppyeoguk.webp"
  }
 }
