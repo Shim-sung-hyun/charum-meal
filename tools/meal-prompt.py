@@ -143,4 +143,5 @@ for n in range(0, len(F), 4):
     N['sheets'].append({'n': k, 'cells': '2x2', 'kind': 'side', 'note': name, **({'by': '빙'} if BI else {}), 'pieces': [{'id': f[0], 'name': f[1], 'kind': f[2], 'rule': f[4], **ED[f[0]], **({'again': 1} if f[0] in X else {}), **({'txt': [f[3], f[5]] + f[6:]} if BI else {})} for f in L]})
 GONE and drop(GONE); open(P('media/prompts', name), 'w', encoding='utf-8').write('\n'.join(o)); N['last'] = max(x['n'] for x in N['sheets']); json.dump(N, open(P('media/meal/next.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 c = P('media/prompts/copy.html'); t = open(c, encoding='utf-8').read(); k = 'const FILES=[\n'; assert t.count(k) == 1; last = no + len(F) // 4 - 1
-open(c, 'w', encoding='utf-8').write(t.replace(k, k + f" ['{name}','016 — 오늘 뭐먹?, 급식 음식 {len(F)}가지, {no}~{last}번 {len(F) // 4}장({"빙" if BI else "제미나이"}, {day})'],\n")); print(f'{name}: {no}~{last}번, {len(F)}가지\nhttps://shim-sung-hyun.github.io/charum-meal/media/prompts/copy.html?f={name}')
+who = '빙' if BI else '제미나이'
+open(c, 'w', encoding='utf-8').write(t.replace(k, k + f" ['{name}','016 — 오늘 뭐먹?, 급식 음식 {len(F)}가지, {no}~{last}번 {len(F) // 4}장({who}, {day})'],\n")); print(f'{name}: {no}~{last}번, {len(F)}가지\nhttps://shim-sung-hyun.github.io/charum-meal/media/prompts/copy.html?f={name}')

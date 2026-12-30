@@ -1,6 +1,103 @@
 {
  "설명": "받을 급식 그림(프롬프트 media/prompts/PROMPTS-016-food-8.txt의 장 차례). rule은 match.json에 이미 들어 있음(그림이 올 때까지 비슷한 그림이나 글씨(-)로 이어 둠) — 받으면 tools/meal-food.py로 넣고, match.json에서 rule이 같은 줄의 이름만 새 id로 바꾸고 say.json에 한 줄, 그 장을 여기서 지움.",
- "sheets": [],
+ "sheets": [
+  {
+   "n": 2344,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-144.txt",
+   "pieces": [
+    {
+     "id": "dwaejigogigimchijjigae",
+     "name": "돼지고기김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한돈|국산|직접담근)*(?:돼지고기|돈육|목살|삼겹살|앞다리살)김치찌개$"
+    },
+    {
+     "id": "chamchigimchijjigae",
+     "name": "참치김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*참치(?:살)?김치찌개$"
+    },
+    {
+     "id": "seupaemgimchijjigae",
+     "name": "스팸김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*스팸김치찌개$"
+    },
+    {
+     "id": "dubugimchijjigae",
+     "name": "두부김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*두부김치찌개$"
+    }
+   ]
+  },
+  {
+   "n": 2345,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-144.txt",
+   "pieces": [
+    {
+     "id": "kkongchigimchijjigae",
+     "name": "꽁치김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*꽁치김치찌개$"
+    },
+    {
+     "id": "godeungeogimchijjigae",
+     "name": "고등어김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*고등어(?:순살|살)?김치찌개$"
+    },
+    {
+     "id": "mandugimchijjigae",
+     "name": "만두김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*만두김치찌개$"
+    },
+    {
+     "id": "budaegimchijjigae",
+     "name": "부대김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*부대김치찌개$"
+    }
+   ]
+  },
+  {
+   "n": 2346,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-144.txt",
+   "pieces": [
+    {
+     "id": "kongnamulgimchijjigae",
+     "name": "콩나물김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*콩나물김치찌개$"
+    },
+    {
+     "id": "chadolgimchijjigae",
+     "name": "차돌김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|한우|국산|직접담근)*(?:차돌|차돌박이|소고기|쇠고기|우삼겹)김치찌개$"
+    },
+    {
+     "id": "sundubugimchijjigae",
+     "name": "순두부김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*순두부김치찌개$"
+    },
+    {
+     "id": "mugeunjigimchijjigae",
+     "name": "묵은지김치찌개",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*묵은지김치찌개$"
+    }
+   ]
+  }
+ ],
  "trial": [
   {
    "id": "bomdong",
@@ -31,5 +128,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2343
+ "last": 2346
 }
