@@ -95,7 +95,7 @@ button{background:none;border:0;cursor:pointer;text-align:left;touch-action:mani
 .fd .no{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:86%;text-align:center;font-weight:500;line-height:1.22;color:#3f4d52;word-break:keep-all;font-size:calc(var(--tw)*.034*var(--z,1))}
 .fd.r .no{font-size:calc(var(--tw)*.052*var(--z,1))}
 .fd .tag{position:absolute;left:50%;bottom:6%;transform:translateX(-50%);background:#fbfaf5;color:var(--ink);font-weight:700;font-size:clamp(17px,calc(var(--tw)*.03),30px);line-height:1.2;padding:.32em .6em .36em;border-radius:4px;white-space:nowrap;box-shadow:0 1px 3px rgba(20,35,29,.4);opacity:0;pointer-events:none;z-index:3}
-.fd.on{z-index:2}.fd.on .tag{opacity:1}
+.fd.on{z-index:2}.fd.on:not(.hush) .tag{opacity:1}
 .beside{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--tw)*.012);height:calc(var(--tw)*.75);--eu:calc(var(--tw)/920)}
 .beside .fd{width:calc(var(--w)*var(--eu));filter:drop-shadow(0 2px 2px rgba(25,35,38,.3)) drop-shadow(0 8px 9px rgba(25,35,38,.2))}
 /* 쌈장·초장 한 숟가락: 음식 그림의 오른쪽 아래 가장자리에 얹음 */
@@ -146,7 +146,6 @@ button{background:none;border:0;cursor:pointer;text-align:left;touch-action:mani
 .apart .fd{flex:none;width:calc(var(--w)*var(--eu));filter:drop-shadow(0 1px 1px rgba(25,35,38,.32)) drop-shadow(0 2px 4px rgba(25,35,38,.2));cursor:pointer}
 .apart .fd .over{position:absolute;left:50%;top:49%;width:66%;transform:translate(-50%,-50%)}
 .menu .apart .fd{transition:opacity .2s}.menu .apart li.up .fd{opacity:.22}
-.menu .apart li.on .in1{display:block;font-size:max(.68em,14px);line-height:1.35;color:var(--sub)}
 .note{font-size:clamp(18px,1.5vw,24px);font-weight:500;color:var(--sub);margin-bottom:14px}
 .none{padding-top:16px}
 .none p{font-size:clamp(23px,2.1vw,34px);font-weight:700;line-height:1.4;word-break:keep-all}
@@ -157,10 +156,10 @@ button{background:none;border:0;cursor:pointer;text-align:left;touch-action:mani
 .alg button{padding:6px 1px 4px;color:var(--sub);border-bottom:1px solid #93a69c}
 .alg button[aria-pressed=true]{color:#a5331f;font-weight:700;box-shadow:inset 0 -2px #a5331f;border-color:#a5331f}
 em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);font-weight:700;line-height:1.25;color:#a5331f;margin-left:.5em}
-.fd .tag{text-align:center}.in1{display:none}
+.fd .tag{text-align:center}
 /* 알레르기 이름표: 하루 보기 식판에서 고른 것이 든 음식 아래쪽에 작게. 칸보다 길면 두 줄. 음식을 눌러 이름이 뜨면 비킴 */
-.alm{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);width:max-content;max-width:104%;background:#fffdf9;color:#a5331f;border:1.5px solid #a5331f;border-radius:.8em;font-size:clamp(12px,calc(var(--tw)*.023),21px);font-weight:700;line-height:1.2;padding:.08em .5em .14em;text-align:center;word-break:keep-all;pointer-events:none;z-index:1}.fd.on .alm{visibility:hidden}
-.fd .tag small{display:block;font-size:max(.62em,13px);font-weight:500;line-height:1.35;color:var(--sub);white-space:normal;word-break:keep-all;width:max-content;max-width:calc(var(--tw)*.34);margin:auto;text-align:center}
+.alm{position:absolute;left:50%;bottom:3%;transform:translateX(-50%);width:max-content;max-width:104%;background:#fffdf9;color:#a5331f;border:1.5px solid #a5331f;border-radius:.8em;font-size:clamp(12px,calc(var(--tw)*.023),21px);font-weight:700;line-height:1.2;padding:.08em .5em .14em;text-align:center;word-break:keep-all;pointer-events:none;z-index:1}.fd.on:not(.hush) .alm{visibility:hidden}
+
 #moved{font-weight:700;color:var(--deep)}
 #toInst{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;align-items:center;justify-content:center;gap:10px 18px;padding:11px 20px calc(11px + env(safe-area-inset-bottom,0px));background:var(--deep);color:#fff;font-size:16.5px;line-height:1.5;word-break:keep-all}
 #toInst[hidden],#toInst [hidden]{display:none!important}#toInst button{font:inherit;min-height:44px;padding:0 20px;border:0;border-radius:6px;background:#fff;color:var(--deep);font-weight:700;white-space:nowrap;cursor:pointer}#toInst .n{background:none;color:#fff;font-weight:500;padding:0 8px}
@@ -483,7 +482,6 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
   .apart{font-size:16px;margin-top:16px}.menu .apart li button{font-size:clamp(21px,5vw,26px)}
   .menu li button{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .34em;padding:.34em 0 .38em}
   .menu li small{font-size:.7em;margin-left:0}
-  .menu li.on .in1{display:block;flex:0 0 100%;font-size:16px;font-weight:500;line-height:1.4;color:var(--sub)}
   .foot{padding:14px 6px 0}
   #wk{display:block;padding:14px 4px 0;--tw:132px}
   #wk section{display:grid;grid-template-columns:132px 1fr;gap:0 16px;padding:0 0 18px}
@@ -1701,7 +1699,7 @@ const Meal = (() => {
       if (where === 'side') b.dataset.i = i.i;
     }
     if (p && p.slot !== 'soup' && dab(d)) { const o = MealPic.miss(img(dab(d)), x => x.remove()); o.className = 'dab'; b.append(o); }
-    const tg = el('span', 'tag', d.name); if (alAll(d).length) tg.append(el('small', '', alAll(d).map(n => AL[n]).join(', '))); b.append(tg); return b;
+    b.append(el('span', 'tag', d.name)); return b;
   }
   const seats = ds => { const P = Meal.plan(ds); P.extra = P.extra.concat(P.free.filter(d => d.take)); P.free = P.free.filter(d => !d.take); return P; };          /* take: 학습에서 더 담은 '먹고 싶은 사람만' 음식 */
   /* 대신 먹는 음식(2026-12-27 선생님): 그림 없이 목록에만 두고, 누르면 식판에서 바뀜. 다시 누르거나 원래 음식을 누르면 돌아옴. 다른 날로 가면 처음대로 */
@@ -1731,10 +1729,13 @@ const Meal = (() => {
     if (P.rice) t.append(food(P.rice, 'rice', id(P.rice), P.four)); if (P.soup) t.append(food(P.soup, 'soup', id(P.soup), P.four));
     return { t, extra: P.extra, id, rep: P.rep, free: P.free, sub: P.sub, swap };
   }
-  function pick(i) {                                                          /* 음식과 이름을 서로 짚어 줌 */
-    const was = $('#day li.on'), same = was && was.dataset.i === String(i);
-    document.querySelectorAll('#day .on').forEach(x => x.classList.remove('on')); if (same) return;
+  /* 음식과 이름을 서로 짚어 줌. 그림 위에는 이름만(2026-12-30 선생님), 글자 수에 따라 2~4초 뒤 스스로 사라지고 목록의 표시는 남음. 떠 있을 때 다시 누르면 바로 사라짐 */
+  let tagT = 0;
+  function pick(i) {
+    const was = $('#day li.on'), up = $('#day .fd.on'), same = was && was.dataset.i === String(i) && !(up && up.classList.contains('hush'));
+    clearTimeout(tagT); document.querySelectorAll('#day .on').forEach(x => x.classList.remove('on', 'hush')); if (same) return;
     document.querySelectorAll(`#day [data-i="${i}"]`).forEach(x => x.classList.add('on'));
+    const f = $('#day .fd.on'); if (f) tagT = setTimeout(() => f.classList.add('hush'), Math.min(4000, Math.max(2000, 800 + 300 * f.querySelector('.tag').textContent.replace(/\s/g, '').length)));
   }
   function turnTo(d, k) {                                                     /* 둘 중 다른 쪽으로: 식판 그림이 바뀜. 고른 것은 마흔 끼까지만 기억 */
     delete picks[d.key]; picks[d.key] = k; Object.keys(picks).slice(0, -40).forEach(x => delete picks[x]); store.set('webapp.meal.pick', picks); drawDay(); const i = foods(on(day, kind)).findIndex(x => x.key === d.key); if (i >= 0) pick(i);
@@ -1749,10 +1750,9 @@ const Meal = (() => {
     if (ds.length) { const k = el('div', 'kinds'); if (ks.length < 2) k.append(el('h1', '', KIND[kind] || '점심')); else ks.forEach(c => { const b = el('button', '', KIND[c]); b.setAttribute('aria-pressed', c === kind); b.onclick = () => { kind = c; alt = new Set(); more = new Set(); draw(); }; k.append(b); }); menu.append(k); }
     if (ds.length) {
       const ol = el('ol');
-      const inside = d => { const a = alAll(d); return a.length ? el('span', 'in1', a.map(n => AL[n]).join(', ')) : ''; };
       ds.forEach(d => {
         if (d.to || T.free.includes(d) || T.sub.includes(d)) return; const li = el('li', d.set ? 'or' : d.slot ? '' : 'low'); li.dataset.i = T.id(T.rep(d));
-        const row = (x, on) => { const b = el('button', on ? '' : 'alt'); b.append(whole(x)); if (on && d.dip) b.append(el('small', '', '+ ' + d.dip.map(x => x.name).join(', '))); if (on && d.opt === 'free' && !/자율/.test(d.name)) b.append(el('small', '', '자율')); b.append(mark(x), on ? inside(x) : ''); li.append(b); return b; };
+        const row = (x, on) => { const b = el('button', on ? '' : 'alt'); b.append(whole(x)); if (on && d.dip) b.append(el('small', '', '+ ' + d.dip.map(x => x.name).join(', '))); if (on && d.opt === 'free' && !/자율/.test(d.name)) b.append(el('small', '', '자율')); b.append(mark(x)); li.append(b); return b; };
         if (!d.set) row(d, true); else d.set.forEach((x, k) => { if (k) li.append(el('i', '', '또는')); const on = k === d.nth, b = row(on ? d : x, on); b.setAttribute('aria-pressed', on); if (!on) b.onclick = e => { e.stopPropagation(); turnTo(d, k); }; });
         if (gone.has(d)) { li.classList.add('out'); li.onclick = e => { e.stopPropagation(); alt = new Set(); drawDay(); pick(T.id(d)); }; } ol.append(li);
       });
@@ -1760,7 +1760,7 @@ const Meal = (() => {
       /* 자율·대체식은 모두가 받는 한 끼가 아니므로 식판에 놓지 않고 따로 적음 */
       [['자율', '먹고 싶은 사람만 먹어요. 누르면 식판에 담겨요.', T.free], ['대체식', '대신 먹는 음식이에요. 누르면 식판에서 바뀌어요.', T.sub]].forEach(([t, x, L]) => {
         if (!L.length) return; const p = el('div', 'apart'), u = el('ul'); p.append(el('b', '', t), x, u); menu.append(p);
-        L.forEach(d => { const li = el('li'), b = el('button'); li.dataset.i = T.id(d); if (d.pic && d.opt !== 'sub') li.append(...[food(d, 'beside', T.id(d))].map(f => { const y = el('span', 'fd'); y.style.cssText = f.style.cssText; f.querySelector('.tag').remove(); y.append(...f.childNodes); return y; })); b.append(d.set ? d.set.map(x => x.name).join(' 또는 ') : whole(d), mark(d), inside(d)); if (d.opt === 'sub') { b.setAttribute('aria-pressed', T.swap.has(d)); b.onclick = e => { e.stopPropagation(); swapTo(d.name, T.swap.has(d) ? T.id(T.swap.get(d)) : T.id(d)); }; }
+        L.forEach(d => { const li = el('li'), b = el('button'); li.dataset.i = T.id(d); if (d.pic && d.opt !== 'sub') li.append(...[food(d, 'beside', T.id(d))].map(f => { const y = el('span', 'fd'); y.style.cssText = f.style.cssText; f.querySelector('.tag').remove(); y.append(...f.childNodes); return y; })); b.append(d.set ? d.set.map(x => x.name).join(' 또는 ') : whole(d), mark(d)); if (d.opt === 'sub') { b.setAttribute('aria-pressed', T.swap.has(d)); b.onclick = e => { e.stopPropagation(); swapTo(d.name, T.swap.has(d) ? T.id(T.swap.get(d)) : T.id(d)); }; }
           else { const f = li.querySelector('.fd'), on = more.has(d.name), tap = e => { e.stopPropagation(); moreTo(d.name); }; li.classList.toggle('up', on); b.setAttribute('aria-pressed', on); b.onclick = tap; if (f) f.onclick = tap; } li.append(b); u.append(li); });
       });
       menu.append(allergy(ds));
