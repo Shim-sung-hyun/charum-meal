@@ -96,6 +96,198 @@
      "rule": "^(?:친환경|수제|매콤|매콤한|즉석|미니|국산|직접담근)*묵은지김치찌개$"
     }
    ]
+  },
+  {
+   "n": 2347,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-145.txt",
+   "pieces": [
+    {
+     "id": "daegujiri",
+     "name": "대구지리",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|국산)*(?:대구지리|대구맑은탕|대구지리탕)$"
+    },
+    {
+     "id": "dongtaejiri",
+     "name": "동태지리",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|국산)*(?:동태맑은탕|동태지리탕)$"
+    },
+    {
+     "id": "aguijiri",
+     "name": "아귀지리",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|국산)*(?:아귀지리|아귀맑은탕|아귀지리탕)$"
+    },
+    {
+     "id": "ureokjiri",
+     "name": "우럭지리",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|국산)*(?:우럭지리|우럭맑은탕|우럭지리탕)$"
+    }
+   ]
+  },
+  {
+   "n": 2348,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-145.txt",
+   "pieces": [
+    {
+     "id": "jogigui",
+     "name": "조기구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:조기구이|굴비구이|조기소금구이|참조기구이)$"
+    },
+    {
+     "id": "kkongchigui",
+     "name": "꽁치구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:꽁치구이|꽁치소금구이|꽁치오븐구이)$"
+    },
+    {
+     "id": "gwangeokkaseu",
+     "name": "광어까스",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:광어까스|광어커틀렛|광어커틀릿|광어가스)$"
+    },
+    {
+     "id": "myeongtaebolkacheu",
+     "name": "명태볼카츠",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:명태볼카츠|명태까스|명태커틀렛|명태가스)$"
+    }
+   ]
+  },
+  {
+   "n": 2349,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-145.txt",
+   "pieces": [
+    {
+     "id": "samchiteriyakki",
+     "name": "삼치데리야끼구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|순살|국산)*(?:삼치데리야끼구이|삼치데리야끼|삼치데리야끼소스구이|데리야끼삼치구이|삼치엿장구이)$"
+    },
+    {
+     "id": "godeungeoyangnyeomgui",
+     "name": "고등어양념구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|순살|국산)*(?:고등어양념구이|고등어데리야끼구이|고등어엿장구이|고등어간장구이)$"
+    },
+    {
+     "id": "imyeonsuyeotjanggui",
+     "name": "임연수엿장구이",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|순살|국산)*(?:임연수엿장구이|임연수어엿장구이|임연수데리야끼구이|임연수양념구이)$"
+    },
+    {
+     "id": "gogumacheesedonkatsu",
+     "name": "고구마치즈돈가스",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:고구마치즈돈가스|고구마치즈돈까스|고구마돈가스|고구마돈까스)$"
+    }
+   ]
+  },
+  {
+   "n": 2350,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-145.txt",
+   "pieces": [
+    {
+     "id": "bireumnamul",
+     "name": "비름나물",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:비름나물|비름나물무침)$"
+    },
+    {
+     "id": "gondeurenamul",
+     "name": "곤드레나물",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:곤드레나물|곤드레나물볶음|곤드레나물무침)$"
+    },
+    {
+     "id": "geonchwinamulbokkeum",
+     "name": "건취나물볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:건취나물볶음|건취나물나물|건취나물무침)$"
+    },
+    {
+     "id": "geonsaeugeundaeguk",
+     "name": "건새우근대된장국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|국산)*(?:건새우근대된장국|건새우근대국)$"
+    }
+   ]
+  },
+  {
+   "n": 2351,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-145.txt",
+   "pieces": [
+    {
+     "id": "ssukdoenjangguk",
+     "name": "쑥된장국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|국산)*(?:쑥된장국|쑥국|봄쑥된장국)$"
+    },
+    {
+     "id": "yubumisosiruguk",
+     "name": "유부미소장국",
+     "kind": "soup",
+     "rule": "^(?:친환경|수제|국산)*(?:유부미소장국|유부미소된장국|유부미소국|유부된장국)$"
+    },
+    {
+     "id": "sigeumchideulkkaemuchim",
+     "name": "시금치들깨무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:시금치들깨무침|시금치들깨나물)$"
+    },
+    {
+     "id": "chamnamuldoenjangmuchim",
+     "name": "참나물된장무침",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:참나물된장무침|참나물쌈장무침)$"
+    }
+   ]
+  },
+  {
+   "n": 2352,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-145.txt",
+   "pieces": [
+    {
+     "id": "biennakechappokkeum",
+     "name": "비엔나케찹볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:비엔나케찹볶음|비엔나케첩볶음|소시지케찹볶음|소세지케찹볶음|비엔나소시지케찹볶음)$"
+    },
+    {
+     "id": "maekomeomukbokkeum",
+     "name": "매콤어묵볶음",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:매콤어묵볶음|매운어묵볶음|고추장어묵볶음)$"
+    },
+    {
+     "id": "maekomgamjajorim",
+     "name": "매콤감자조림",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:매콤감자조림|매운감자조림|감자고추장조림)$"
+    },
+    {
+     "id": "beikeongamjachaejeon",
+     "name": "베이컨감자채전",
+     "kind": "side",
+     "rule": "^(?:친환경|수제|국산)*(?:베이컨감자채전|감자채베이컨전)$"
+    }
+   ]
   }
  ],
  "trial": [
@@ -128,5 +320,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2346
+ "last": 2352
 }
