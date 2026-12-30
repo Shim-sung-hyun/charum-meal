@@ -229,6 +229,18 @@ em.al{display:inline-block;font-style:normal;font-size:clamp(14px,.55em,22px);fo
 #trayPick .on{border-color:var(--math);background:#fbfcfa;color:var(--ink);font-weight:700}#trayPick .on img{opacity:1}
 #find.has{padding-bottom:84px}
 #find.busy #mine,#find.busy .pro{display:none}
+/* 손가락으로 쓰는 기기에서 학교 이름을 쓰는 동안(2026-12-31 선생님: 목록이 자판 아래로 내려가 나온 줄 모름): 이름 칸을 맨 위로 올리고, 자판 위에 남은 자리(--vt·--vk, 아래 typing)에 목록을 다 넣음 */
+#cancel{display:none}
+#find.typing{position:fixed;left:0;right:0;top:var(--vt,0px);height:var(--vk,100%);min-height:0;padding:12px 16px 10px;z-index:30;background:var(--table)}
+#find.typing .in{height:100%;margin:0 auto;display:flex;flex-direction:column}
+#find.typing :is(h1,.what,.bg,.by,#mine,#back,.pro){display:none!important}
+#find.typing label{font-size:17px;margin-bottom:6px}#find.typing .row{align-items:center}#find.typing :is(#q,#rg){height:52px}
+#find.typing #rg{max-width:104px;padding:0 3px;font-size:16px}#find.typing #cancel{display:block;flex:none;min-height:52px;padding:0 4px;font-size:17px;color:var(--deep);white-space:nowrap}
+#find.typing #msg{margin:9px 0 0;font-size:16px;color:var(--ink)}#find.typing #msg:empty{display:none}
+#find.typing #hits{flex:0 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#find.typing #hits.more{-webkit-mask-image:linear-gradient(#000 calc(100% - 34px),#0003);mask-image:linear-gradient(#000 calc(100% - 34px),#0003)}
+#find.typing.low{padding:6px 14px 4px}#find.typing.low label,#find.typing.low #hits:not(:empty){margin-top:4px}#find.typing.low label{display:none}#find.typing.low :is(#q,#rg,#cancel){height:42px;min-height:0}#find.typing.low .in:has(#hits li) #msg{display:none}#find.typing.low #hits button{padding:5px 14px 6px}
+body:has(#find.typing) :is(#reportBtn,#chCorner,#chHome,#chInstFix){display:none!important}
 @media (max-height:500px){body #reportBtn{width:36px;height:36px;padding:0;justify-content:center;font-size:17px}body #reportBtn .rbTxt{display:none}body.setup #chCorner{left:8px;bottom:8px}}      /* 눕힌 휴대폰: 식판 고르기를 가리지 않게 동그라미만 */
 #find .pro{margin-top:30px;font-size:16px;line-height:1.5;color:var(--sub);word-break:keep-all}#find .pro a{display:block;width:max-content;font-size:20px;font-weight:700;color:var(--deep);text-decoration:none;border-bottom:2px solid var(--deep);margin-bottom:5px}
 #back{margin-top:22px;font-size:17px;color:var(--sub);border-bottom:1px solid #93a69c;padding:8px 0}
@@ -636,7 +648,7 @@ body:has(#prt:not([hidden])) #chCorner{display:none!important}
     <h1>오늘 뭐먹?</h1>
     <p class="what">우리 학교 급식</p>
     <label for="q">학교 이름을 써 주세요</label>
-    <div class="row"><input id="q" type="text" autocomplete="off" enterkeyhint="search" placeholder="예) 차름학교"><select id="rg" aria-label="지역"></select></div>
+    <div class="row"><input id="q" type="text" autocomplete="off" enterkeyhint="search" placeholder="예) 차름학교"><select id="rg" aria-label="지역"></select><button type="button" id="cancel">취소</button></div>
     <p id="msg" role="status"></p>
     <ul id="hits"></ul>
     <div id="mine" hidden><p>지금 학교 <b></b></p>
@@ -1896,9 +1908,18 @@ const Meal = (() => {
     document.querySelectorAll('#trayPick button').forEach(b => { const v = TRAY() === b.dataset.v; b.classList.toggle('on', v); b.setAttribute('aria-pressed', v); }); $('#trayTip').textContent = TRAY() ? '' : '— 실제와 같은 것을 골라 주세요';
     $('#mine').hidden = !school; $('#find').classList.toggle('has', !!school); $('#mine b').textContent = school ? school.n : '';
   }
-  function openFind() { show('find'); myTray(); $('#back').hidden = !school; $('#q').value = ''; $('#hits').textContent = ''; $('#msg').textContent = ''; $('#find').classList.remove('busy'); scrollTo(0, 0); if (matchMedia('(pointer:fine)').matches) $('#q').focus(); }
+  function openFind() { show('find'); myTray(); $('#back').hidden = !school; $('#q').value = ''; $('#hits').textContent = ''; $('#msg').textContent = ''; $('#find').classList.remove('busy'); nameUp(0); scrollTo(0, 0); if (matchMedia('(pointer:fine)').matches) $('#q').focus(); }
   REG.forEach(([v, n]) => { const o = el('option', '', n); o.value = v; $('#rg').append(o); });
   let ft = 0, fn = 0;
+  /* 자판 위에 남은 자리에 맞춤. 목록을 누르려고 칸에서 손을 떼도 자리가 바뀌지 않게, 끝내는 것은 '취소'·학교 고르기·빈칸으로 나갈 때만 */
+  const VIEW = window.visualViewport, moreHits = () => { const h = $('#hits'); h.classList.toggle('more', h.scrollHeight - h.scrollTop - h.clientHeight > 6); };
+  function fitKeys() { const f = $('#find'); if (!f.classList.contains('typing')) return; const k = VIEW ? VIEW.height : innerHeight; f.style.setProperty('--vt', (VIEW ? VIEW.offsetTop : 0) + 'px'); f.style.setProperty('--vk', k + 'px'); f.classList.toggle('low', k < 270); moreHits(); }
+  function nameUp(on) { const f = $('#find'); if (f.classList.contains('typing') === !!on) return; f.classList.toggle('typing', !!on); if (on) scrollTo(0, 0); fitKeys(); }
+  if (VIEW) ['resize', 'scroll'].forEach(t => VIEW.addEventListener(t, fitKeys)); addEventListener('resize', fitKeys);
+  $('#find .row').addEventListener('focusin', e => { if (e.target.id !== 'cancel' && matchMedia('(pointer:coarse)').matches) nameUp(1); });
+  $('#find .row').addEventListener('focusout', () => setTimeout(() => { if (!$('#q').value.trim() && !$('#find .row').contains(document.activeElement)) nameUp(0); }, 200));
+  $('#cancel').onclick = () => { clearTimeout(ft); fn++; $('#q').value = ''; $('#q').blur(); $('#hits').textContent = ''; $('#msg').textContent = ''; $('#find').classList.remove('busy'); nameUp(0); scrollTo(0, 0); };
+  $('#hits').addEventListener('scroll', moreHits, { passive: true }); $('#hits').addEventListener('touchmove', () => { if (document.activeElement === $('#q')) $('#q').blur(); }, { passive: true });          /* 목록을 밀면 자판을 내려 더 넓게 */
   const full = q => q.replace(/여중(학교)?$/, '여자중').replace(/여고(등학교)?$/, '여자고').replace(/초교$/, '초').replace(/\s+/g, '');
   async function search() {
     const q = $('#q').value.trim(), my = ++fn, hits = $('#hits'), msg = $('#msg'); $('#find').classList.toggle('busy', !!q);
@@ -1907,8 +1928,8 @@ const Meal = (() => {
     try {
       const o = $('#rg').value; let r = await schools(q.replace(/\s+/g, ''), o); if (my !== fn) return;
       if (!r.list.length && full(q) !== q) { r = await schools(full(q), o); if (my !== fn) return; }
-      hits.textContent = ''; msg.textContent = !r.list.length ? '찾는 학교가 없습니다. 이름을 조금 짧게 써 보세요.' : r.more ? '학교가 더 있습니다. 이름을 더 쓰거나 지역을 골라 주세요.' : '우리 학교를 눌러 주세요.';
-      r.list.forEach(s => { const li = el('li'), b = el('button'); b.append(el('b', '', s.n), el('span', '', s.a)); b.onclick = () => { if (school && school.s === s.s) s.tray = school.tray; school = s; store.set('webapp.meal.school', s); weeks = {}; view = 'day'; $('#day').textContent = ''; $('#wk').textContent = ''; mon = day = ''; start(); scrollTo(0, 0); }; li.append(b); hits.append(li); });
+      hits.textContent = ''; msg.textContent = !r.list.length ? '찾는 학교가 없습니다. 이름을 조금 짧게 써 보세요.' : r.more ? '학교가 더 있습니다. 이름을 더 쓰거나 지역을 골라 주세요.' : `학교 ${r.list.length}곳을 찾았습니다. 눌러 주세요.`;
+      r.list.forEach(s => { const li = el('li'), b = el('button'); b.append(el('b', '', s.n), el('span', '', s.a)); b.onclick = () => { if (school && school.s === s.s) s.tray = school.tray; school = s; store.set('webapp.meal.school', s); weeks = {}; view = 'day'; $('#day').textContent = ''; $('#wk').textContent = ''; mon = day = ''; nameUp(0); start(); scrollTo(0, 0); }; li.append(b); hits.append(li); }); hits.scrollTop = 0; moreHits();
     } catch (e) { if (my === fn) { hits.textContent = ''; msg.textContent = '학교를 찾지 못했습니다. 인터넷이 되는지 확인해 주세요.'; } }
   }
   $('#q').addEventListener('input', () => { clearTimeout(ft); ft = setTimeout(search, 400); }); $('#q').addEventListener('keydown', e => { if (e.key === 'Enter') { clearTimeout(ft); search(); } }); $('#rg').onchange = search;
