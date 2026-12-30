@@ -94052,5 +94052,115 @@
   ],
   "names": [],
   "on": "on/jeopchakppyeoguk.webp"
+ },
+ "aguimaeuntang": {
+  "file": "food/aguimaeuntang.webp",
+  "name": "아귀매운탕",
+  "slot": "soup",
+  "size": [
+   335,
+   335
+  ],
+  "names": [],
+  "on": "on/aguimaeuntang.webp"
+ },
+ "myeongtaemaeuntang": {
+  "file": "food/myeongtaemaeuntang.webp",
+  "name": "명태매운탕",
+  "slot": "soup",
+  "size": [
+   335,
+   335
+  ],
+  "names": [],
+  "on": "on/myeongtaemaeuntang.webp"
+ },
+ "ureokmaeuntang": {
+  "file": "food/ureokmaeuntang.webp",
+  "name": "우럭매운탕",
+  "slot": "soup",
+  "size": [
+   345,
+   345
+  ],
+  "names": [],
+  "on": "on/ureokmaeuntang.webp"
+ },
+ "haemulmaeuntang": {
+  "file": "food/haemulmaeuntang.webp",
+  "name": "해물매운탕",
+  "slot": "soup",
+  "size": [
+   351,
+   351
+  ],
+  "names": [],
+  "on": "on/haemulmaeuntang.webp"
+ },
+ "daegumaeuntang": {
+  "file": "food/daegumaeuntang.webp",
+  "name": "대구매운탕",
+  "slot": "soup",
+  "size": [
+   339,
+   339
+  ],
+  "names": [],
+  "on": "on/daegumaeuntang.webp"
+ },
+ "saengtaemaeuntang": {
+  "file": "food/saengtaemaeuntang.webp",
+  "name": "생태매운탕",
+  "slot": "soup",
+  "size": [
+   325,
+   325
+  ],
+  "names": [],
+  "on": "on/saengtaemaeuntang.webp"
+ },
+ "dongtaemaeuntang": {
+  "file": "food/dongtaemaeuntang.webp",
+  "name": "동태매운탕",
+  "slot": "soup",
+  "size": [
+   329,
+   329
+  ],
+  "names": [],
+  "on": "on/dongtaemaeuntang.webp"
+ },
+ "kodarimaeuntang": {
+  "file": "food/kodarimaeuntang.webp",
+  "name": "코다리매운탕",
+  "slot": "soup",
+  "size": [
+   333,
+   333
+  ],
+  "names": [],
+  "on": "on/kodarimaeuntang.webp"
+ },
+ "jogimaeuntang": {
+  "file": "food/jogimaeuntang.webp",
+  "name": "조기매운탕",
+  "slot": "soup",
+  "size": [
+   385,
+   385
+  ],
+  "names": [],
+  "on": "on/jogimaeuntang.webp"
+ },
+ "mineomaeuntang": {
+  "file": "food/mineomaeuntang.webp",
+  "name": "민어매운탕",
+  "slot": "soup",
+  "size": [
+   385,
+   385
+  ],
+  "names": [],
+  "on": "on/mineomaeuntang.webp"
  }
 }
