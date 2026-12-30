@@ -425,17 +425,15 @@
   "name": "귤",
   "slot": "snack",
   "size": [
-   266,
-   222
+   356,
+   302
   ],
   "names": [
    "감귤",
    "과일"
   ],
-  "on": "on/tangerine.webp",
   "z": 0.74,
-  "dam": "img:1",
-  "part": "part/tangerine.webp"
+  "on": "on/tangerine.webp"
  },
  "strawberry": {
   "file": "food/strawberry.webp",
@@ -813,7 +811,6 @@
   ],
   "names": [
    "과일",
-   "샤인머스캣",
    "포도"
   ],
   "on": "on/grape.webp"
@@ -6375,12 +6372,12 @@
   "name": "황금향",
   "slot": "snack",
   "size": [
-   340,
-   331
+   378,
+   303
   ],
   "names": [],
-  "on": "on/hwanggeumhyang.webp",
-  "z": 0.82
+  "z": 0.82,
+  "on": "on/hwanggeumhyang.webp"
  },
  "rice-oat": {
   "file": "food/rice-oat.webp",
@@ -93756,5 +93753,293 @@
   "nat": 1,
   "on": "on/gosumuchim.webp",
   "dish": "dish/gosumuchim.webp"
+ },
+ "guunchaesomuchim": {
+  "file": "food/guunchaesomuchim.webp",
+  "name": "구운채소무침",
+  "slot": "side",
+  "size": [
+   380,
+   288
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/guunchaesomuchim.webp",
+  "dish": "dish/guunchaesomuchim.webp"
+ },
+ "kimchinabekatsu": {
+  "file": "food/kimchinabekatsu.webp",
+  "name": "김치나베카츠",
+  "slot": "side",
+  "size": [
+   395,
+   302
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kimchinabekatsu.webp",
+  "dish": "dish/kimchinabekatsu.webp"
+ },
+ "kalsumbambap": {
+  "file": "food/kalsumbambap.webp",
+  "name": "칼슘밤밥",
+  "slot": "rice",
+  "size": [
+   368,
+   295
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/kalsumbambap.webp"
+ },
+ "totmuneosotbap": {
+  "file": "food/totmuneosotbap.webp",
+  "name": "톳문어솥밥",
+  "slot": "rice",
+  "size": [
+   371,
+   296
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/totmuneosotbap.webp"
+ },
+ "yeolmudoenjangmuchim": {
+  "file": "food/yeolmudoenjangmuchim.webp",
+  "name": "열무된장무침",
+  "slot": "side",
+  "size": [
+   372,
+   281
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/yeolmudoenjangmuchim.webp",
+  "dish": "dish/yeolmudoenjangmuchim.webp"
+ },
+ "paprikaoigochumuchim": {
+  "file": "food/paprikaoigochumuchim.webp",
+  "name": "파프리카오이고추무침",
+  "slot": "side",
+  "size": [
+   374,
+   275
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/paprikaoigochumuchim.webp",
+  "dish": "dish/paprikaoigochumuchim.webp"
+ },
+ "bomdongdallaegeotjeori": {
+  "file": "food/bomdongdallaegeotjeori.webp",
+  "name": "봄동달래겉절이",
+  "slot": "side",
+  "size": [
+   380,
+   282
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/bomdongdallaegeotjeori.webp",
+  "dish": "dish/bomdongdallaegeotjeori.webp"
+ },
+ "sigeumchipyogomuchim": {
+  "file": "food/sigeumchipyogomuchim.webp",
+  "name": "시금치표고무침",
+  "slot": "side",
+  "size": [
+   373,
+   276
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/sigeumchipyogomuchim.webp",
+  "dish": "dish/sigeumchipyogomuchim.webp"
+ },
+ "gammallaengisangchusalad": {
+  "file": "food/gammallaengisangchusalad.webp",
+  "name": "감말랭이양상추샐러드",
+  "slot": "side",
+  "size": [
+   395,
+   341
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/gammallaengisangchusalad.webp",
+  "dish": "dish/gammallaengisangchusalad.webp"
+ },
+ "dubutotmuchim": {
+  "file": "food/dubutotmuchim.webp",
+  "name": "톳무침",
+  "slot": "side",
+  "size": [
+   378,
+   309
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dubutotmuchim.webp",
+  "dish": "dish/dubutotmuchim.webp"
+ },
+ "geontotmuchim": {
+  "file": "food/geontotmuchim.webp",
+  "name": "건톳무침",
+  "slot": "side",
+  "size": [
+   377,
+   319
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/geontotmuchim.webp",
+  "dish": "dish/geontotmuchim.webp"
+ },
+ "totgarakmuchim": {
+  "file": "food/totgarakmuchim.webp",
+  "name": "톳가락무침",
+  "slot": "side",
+  "size": [
+   373,
+   321
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/totgarakmuchim.webp",
+  "dish": "dish/totgarakmuchim.webp"
+ },
+ "ueongmaneuljorim": {
+  "file": "food/ueongmaneuljorim.webp",
+  "name": "우엉마늘조림",
+  "slot": "side",
+  "size": [
+   375,
+   282
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/ueongmaneuljorim.webp",
+  "dish": "dish/ueongmaneuljorim.webp"
+ },
+ "cheonhyehyang": {
+  "file": "food/cheonhyehyang.webp",
+  "name": "천혜향",
+  "slot": "snack",
+  "size": [
+   376,
+   301
+  ],
+  "names": [],
+  "on": "on/cheonhyehyang.webp"
+ },
+ "shinemuscat": {
+  "file": "food/shinemuscat.webp",
+  "name": "샤인머스켓",
+  "slot": "snack",
+  "size": [
+   369,
+   286
+  ],
+  "names": [],
+  "on": "on/shinemuscat.webp"
+ },
+ "nunkkotchijeuchibap": {
+  "file": "food/nunkkotchijeuchibap.webp",
+  "name": "눈꽃치즈치밥",
+  "slot": "rice",
+  "size": [
+   396,
+   278
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/nunkkotchijeuchibap.webp"
+ },
+ "redeuhyang": {
+  "file": "food/redeuhyang.webp",
+  "name": "레드향",
+  "slot": "snack",
+  "size": [
+   398,
+   318
+  ],
+  "names": [],
+  "on": "on/redeuhyang.webp"
+ },
+ "galchisunsalkaretuigim": {
+  "file": "food/galchisunsalkaretuigim.webp",
+  "name": "갈치순살카레튀김",
+  "slot": "side",
+  "size": [
+   360,
+   256
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "keep": 1,
+  "on": "on/galchisunsalkaretuigim.webp",
+  "dish": "dish/galchisunsalkaretuigim.webp"
+ },
+ "dakdarisalobeongui": {
+  "file": "food/dakdarisalobeongui.webp",
+  "name": "닭다리살오븐구이",
+  "slot": "side",
+  "size": [
+   397,
+   302
+  ],
+  "names": [],
+  "dam": "as",
+  "nat": 1,
+  "on": "on/dakdarisalobeongui.webp",
+  "dish": "dish/dakdarisalobeongui.webp"
+ },
+ "gogijjamppong": {
+  "file": "food/gogijjamppong.webp",
+  "name": "고기짬뽕",
+  "slot": "soup",
+  "size": [
+   347,
+   347
+  ],
+  "names": [],
+  "on": "on/gogijjamppong.webp"
+ },
+ "campbellgrape": {
+  "file": "food/campbellgrape.webp",
+  "name": "켐벨포도",
+  "slot": "snack",
+  "size": [
+   386,
+   306
+  ],
+  "names": [],
+  "on": "on/campbellgrape.webp"
+ },
+ "geobong": {
+  "file": "food/geobong.webp",
+  "name": "거봉",
+  "slot": "snack",
+  "size": [
+   410,
+   339
+  ],
+  "names": [],
+  "on": "on/geobong.webp"
  }
 }
