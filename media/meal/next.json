@@ -1,6 +1,871 @@
 {
  "설명": "받을 급식 그림(프롬프트 media/prompts/PROMPTS-016-food-8.txt의 장 차례). rule은 match.json에 이미 들어 있음(그림이 올 때까지 비슷한 그림이나 글씨(-)로 이어 둠) — 받으면 tools/meal-food.py로 넣고, match.json에서 rule이 같은 줄의 이름만 새 id로 바꾸고 say.json에 한 줄, 그 장을 여기서 지움.",
- "sheets": [],
+ "sheets": [
+  {
+   "n": 2353,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "rice-mix",
+     "name": "잡곡밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "rice-white",
+     "name": "흰밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "miyeokguk",
+     "name": "미역국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "yogurt",
+     "name": "요구르트",
+     "kind": "drink",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2354,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "doenjangguk",
+     "name": "된장국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "rice-brown",
+     "name": "현미밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "friedrice",
+     "name": "볶음밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gyeranguk",
+     "name": "달걀국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2355,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "yogurt-cup",
+     "name": "떠먹는 요거트",
+     "kind": "drink",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "eomukguk",
+     "name": "어묵국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "milk",
+     "name": "우유",
+     "kind": "drink",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "rice-barley",
+     "name": "보리밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2356,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "bugeoguk",
+     "name": "북엇국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "myeolchi",
+     "name": "멸치볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "juice",
+     "name": "주스",
+     "kind": "drink",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "rice-millet",
+     "name": "기장밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2357,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "donkatsu",
+     "name": "돈가스",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "jeyuk",
+     "name": "제육볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gyeranjjim",
+     "name": "달걀찜",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "kongnamulguk",
+     "name": "콩나물국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2358,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "doenjangjjigae",
+     "name": "된장찌개",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "fish",
+     "name": "생선구이",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gomtang",
+     "name": "곰탕",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "rice-black",
+     "name": "흑미밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2359,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "udong",
+     "name": "우동",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "eomukbokkeum",
+     "name": "어묵볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "fish-jorim",
+     "name": "생선조림",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "galbijjim",
+     "name": "돼지갈비찜",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2360,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "geundae-guk",
+     "name": "근대된장국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gimjaban",
+     "name": "김자반",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "jangjorim",
+     "name": "메추리알장조림",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "kimchi",
+     "name": "배추김치",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2361,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "oimuchim",
+     "name": "오이무침",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "rice-sorghum",
+     "name": "수수밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "salad",
+     "name": "샐러드",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "sangchu",
+     "name": "상추쌈",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2362,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "dakgalbi",
+     "name": "닭갈비",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gamjatang",
+     "name": "감자탕",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gim",
+     "name": "구이김",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "japchae",
+     "name": "잡채",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2363,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "kkaennip",
+     "name": "깻잎김치",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "pickle",
+     "name": "피클",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "tteokgalbi",
+     "name": "떡갈비",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "ugeojiguk",
+     "name": "우거지국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2364,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "bulgogi",
+     "name": "불고기",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gamjachae",
+     "name": "감자채볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gyeranmari",
+     "name": "달걀말이",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "jjimdak",
+     "name": "찜닭",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2365,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "maeuntang",
+     "name": "생선매운탕",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "meat-jangjorim",
+     "name": "소고기장조림",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "ori",
+     "name": "훈제오리",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "pizza",
+     "name": "피자",
+     "kind": "snack",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2366,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "rice-green",
+     "name": "클로렐라밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "sausage",
+     "name": "소시지볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "sundubu",
+     "name": "순두부찌개",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "aehobak-beoseot",
+     "name": "애호박버섯볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2367,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "bibimbap",
+     "name": "비빔밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "buchu-geotjeori",
+     "name": "부추겉절이",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "cheongpomuk",
+     "name": "청포묵무침",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "curry",
+     "name": "카레라이스",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2368,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "dakgangjeong",
+     "name": "닭강정",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "fruit-salad",
+     "name": "과일샐러드",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "jinmi",
+     "name": "진미채볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "jjinmandu",
+     "name": "찐만두",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2369,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "jjolmyeon",
+     "name": "쫄면",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "kimchijjigae",
+     "name": "김치찌개",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "mandutguk",
+     "name": "만둣국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "saengseon-kkaseu",
+     "name": "생선까스",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2370,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "sangchu-geotjeori",
+     "name": "상추겉절이",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "sujebi",
+     "name": "수제비",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "tangerine",
+     "name": "귤",
+     "kind": "snack",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "tteokbokki",
+     "name": "떡볶이",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2371,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "aehobak",
+     "name": "애호박볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "chwinamul",
+     "name": "취나물볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "doraji",
+     "name": "도라지무침",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "dotorimuk",
+     "name": "도토리묵무침",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2372,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "hotdog",
+     "name": "핫도그",
+     "kind": "snack",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "kimchirice",
+     "name": "김치볶음밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "miso-guk",
+     "name": "미소된장국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "suyuk",
+     "name": "수육",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2373,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "tangsuyuk",
+     "name": "탕수육",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "yubu-guk",
+     "name": "유부장국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "baechu-geotjeori",
+     "name": "배추겉절이",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "budae",
+     "name": "부대찌개",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2374,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "cheonggyeongchae",
+     "name": "청경채무침",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "danmuji",
+     "name": "단무지",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "donggeurang",
+     "name": "동그랑땡",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "gochu",
+     "name": "오이고추된장무침",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2375,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "jukkumi",
+     "name": "주꾸미볶음",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "kongnamul",
+     "name": "콩나물무침",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "muguk",
+     "name": "소고기무국",
+     "kind": "soup",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "ojingeo-cho",
+     "name": "오징어초무침",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  },
+  {
+   "n": 2376,
+   "cells": "2x2",
+   "kind": "side",
+   "note": "PROMPTS-016-food-146.txt",
+   "pieces": [
+    {
+     "id": "ori-bulgogi",
+     "name": "오리불고기",
+     "kind": "side",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "pineapple",
+     "name": "파인애플",
+     "kind": "snack",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "rice-oat",
+     "name": "귀리밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    },
+    {
+     "id": "rice-yellow",
+     "name": "강황밥",
+     "kind": "rice",
+     "rule": "",
+     "again": 1
+    }
+   ]
+  }
+ ],
  "trial": [
   {
    "id": "bomdong",
@@ -31,5 +896,5 @@
    "like": "bokkeum-kimchi"
   }
  ],
- "last": 2352
+ "last": 2376
 }
