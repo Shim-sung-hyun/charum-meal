@@ -13954,14 +13954,14 @@
   "name": "개성무찜",
   "slot": "side",
   "size": [
-   448,
-   382
+   848,
+   866
   ],
   "names": [],
-  "dam": "as",
   "nat": 1,
   "on": "on/gaeseong-mujjim.webp",
-  "dish": "dish/gaeseong-mujjim.webp"
+  "dish": "dish/gaeseong-mujjim.webp",
+  "dam": "as"
  },
  "heart-gamja": {
   "file": "food/heart-gamja.webp",

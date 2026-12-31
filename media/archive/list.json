@@ -659,5 +659,6 @@
 {"file": "replaced/meal/line/rice-white.webp", "from": "media/meal/line/rice-white.webp", "kind": "replaced", "date": "2026-12-28", "why": "새 사진으로 다시 그린 도안으로 바꿈(016)", "source": "trash.py", "sha": "73c37398bd9703bf702148c4f3a064be9bbc7d3a"},
 {"file": "replaced/meal/food/yeongeunmayomuchim.webp", "from": "media/meal/food/yeongeunmayomuchim.webp", "kind": "replaced", "date": "2026-12-28", "why": "이상하던 그림을 새 그림으로 다시 받음", "source": "meal-take.py", "sha": "edc40ea6491c156f2654353c193de4b963b667bc"},
 {"file": "replaced/meal/food/gulrimmandutangguk.webp", "from": "media/meal/food/gulrimmandutangguk.webp", "kind": "replaced", "date": "2026-12-28", "why": "이상하던 그림을 새 그림으로 다시 받음", "source": "meal-take.py", "sha": "53d3875544fba611dfca9786b69a0e3ed13cc95a"},
-{"file": "replaced/meal/food/paengi-buldak.webp", "from": "media/meal/food/paengi-buldak.webp", "kind": "replaced", "date": "2026-12-29", "why": "볶음국수처럼 보여 선생님이 주신 팽이버섯 그림으로 바꿈", "source": "선생님", "sha": "36ced9ad829abc8c06af69f59aa080030788ed83"}
+{"file": "replaced/meal/food/paengi-buldak.webp", "from": "media/meal/food/paengi-buldak.webp", "kind": "replaced", "date": "2026-12-29", "why": "볶음국수처럼 보여 선생님이 주신 팽이버섯 그림으로 바꿈", "source": "선생님", "sha": "36ced9ad829abc8c06af69f59aa080030788ed83"},
+{"file": "replaced/meal/food/gaeseong-mujjim.webp", "from": "media/meal/food/gaeseong-mujjim.webp", "kind": "replaced", "date": "2026-12-31", "why": "선생님이 주신 그림으로 바꿈", "source": "선생님", "sha": "f1aeec7979864baf91fa88223f28470c5e579c2a"}
 ]
