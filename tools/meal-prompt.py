@@ -74,7 +74,7 @@ def mix(L):   # 2026-12-27 선생님(462번 두 그림을 견주시고): "고명
     return (f" {J('·'.join(a), '은', '는')} 재료가 속까지 고루 뒤섞여 있어서, 색이 눈에 띄는 재료도 반쯤은 다른 재료 밑에 파묻혀 일부만 보여." if a else '') + (f" {J('·'.join(b), '은', '는')} 큼직한 조각으로 일고여덟 개쯤이야." if b else '')
 J = lambda w, a, b: w + (a if (ord(w[-1]) - 0xAC00) % 28 else b) if '가' <= w[-1] <= '힣' else w + b
 RO = lambda w: w + ('으로' if w[-1] == ')' or (ord(w[-1]) - 0xAC00) % 28 not in (0, 8) else '로')
-F = [[x.strip() for x in l.split(' ¦ ')] for l in open(A[0], encoding='utf-8') if l.strip() and l[0] != '#']; assert RE or len(F) % 4 == 0, len(F)
+F = [[x.strip() for x in l.split(' ¦ ')] for l in open(A[0], encoding='utf-8') if l.strip() and l[0] != '#']
 for f in F: f[5] = re.sub(rf'^{re.escape(f[1])}[은는] ', '', f[5])   # 생김새 앞에 이름을 또 적으면 뺌("피클은 피클은")
 X = json.load(open(P('media/meal/index.json'), encoding='utf-8')); N = json.load(open(P('media/meal/next.json'), encoding='utf-8'))
 ask = {p['id']: p for s in N['sheets'] for p in s['pieces']}; have = set(X) | set(ask); dup = [f[0] for f in F if f[0] in have]; assert AG or RE or not dup, dup
@@ -110,8 +110,9 @@ def tail(L):
     w = [f[1] for f in L if '글자만' in f[5]]; no_ = '설명이나 음식 이름 등의 글자도 없어. ' if not w else f"{'·'.join(w)}에 말한 글자 말고는 글자가 없어. "
     if not d: return t + no_ + '위에서 똑바로 내려다본 실제 사진처럼.'
     return t + no_ + ('실제 사진처럼.' if len(d) == len(L) else f"{J('·'.join(d), '은', '는')} 앞에서 보고, 나머지는 위에서 똑바로 내려다본 실제 사진처럼.")
-o = [f'016 오늘 뭐먹? — 급식 음식 {len(F)}가지, {len(F) // 4}장, 제미나이·챗GPT용 ({day})', '오늘에서 가까운 날의 급식 메뉴부터 놓았습니다. 위에서부터 그리시고, 못 그린 장은 다음 묶음에 다시 넣어 드립니다.', '① 번호마다 맨 위 카드의 글만 붙여 한꺼번에 그립니다.', '② 이상하게 나온 것만 그 아래 카드로 다시 그립니다. "① 그림 복사"를 눌러 제미나이나 챗GPT에 붙이고, 같은 단추를 다시 눌러("② 글 복사") 글을 붙이면 됩니다.', '받을 때는 그림 위의 내려받기 단추로 받아 주세요.', '사진은 다른 분들이 찍은 요리 사진이라 참고로만 씁니다.', '']
-if BI: o = [f'016 오늘 뭐먹? — 급식 음식 {len(F)}가지, {len(F) // 4}장, 빙용 ({day})', '번호마다 복사해서 빙에 붙이면 됩니다. 한 장에 음식이 네 가지씩 들어 있습니다.', '규칙적으로 나오거나 이상한 것이 섞여도 그대로 받아 올려 주세요. 걸러서 제미나이 글로 다시 드립니다.', '']
+sheet_count = (len(F) + 3) // 4
+o = [f'016 오늘 뭐먹? — 급식 음식 {len(F)}가지, {sheet_count}장, 제미나이·챗GPT용 ({day})', '오늘에서 가까운 날의 급식 메뉴부터 놓았습니다. 위에서부터 그리시고, 못 그린 장은 다음 묶음에 다시 넣어 드립니다.', '① 번호마다 맨 위 카드의 글만 붙여 한꺼번에 그립니다.', '② 이상하게 나온 것만 그 아래 카드로 다시 그립니다. "① 그림 복사"를 눌러 제미나이나 챗GPT에 붙이고, 같은 단추를 다시 눌러("② 글 복사") 글을 붙이면 됩니다.', '받을 때는 그림 위의 내려받기 단추로 받아 주세요.', '사진은 다른 분들이 찍은 요리 사진이라 참고로만 씁니다.', '']
+if BI: o = [f'016 오늘 뭐먹? — 급식 음식 {len(F)}가지, {sheet_count}장, 빙용 ({day})', '번호마다 복사해서 빙에 붙이면 됩니다. 한 장에 음식이 네 가지씩 들어 있습니다. 마지막에 빈 칸이 있으면 그대로 비워 둡니다.', '규칙적으로 나오거나 이상한 것이 섞여도 그대로 받아 올려 주세요. 걸러서 제미나이 글로 다시 드립니다.', '']
 BAN = re.compile('(?<!맛)살(?=[ ,을은이])|살데|뼈|찢|토막|껍질|속살|손가락|가득|나란|가지런|수북|길게')   # 빙이 막거나 가지런해지는 말
 def bing(L):   # 빙 글은 500자 안 — 2026-12-26: 1200자짜리 두 장이 막혔고, 같은 것을 줄이니 한 번에 나옴
     K = ['snack' if ' 한 개.' in f[5] else 'side' if f[1].endswith('초밥') else MY(f) for f in L]; dr = all(k == 'drink' for k in K); s = [f[1] for f in L if f[2] == 'soup']; one = [f[1] for f in L if ' 한 개' in f[5] and (f[2] == 'snack' or ' 한 개.' in f[5])]
@@ -125,7 +126,14 @@ def bing(L):   # 빙 글은 500자 안 — 2026-12-26: 1200자짜리 두 장이 
     x = '\n'.join(o); assert len(x) <= 560, (len(x), x); assert not BAN.search(x), (BAN.findall(x), x); return x
 def block(L, k):
     o = []; q = [f[1] for f in L]; shape = lambda f: f[6] if len(f) > 6 and f[6] else SH[MY(f)]; com = max({shape(f) for f in L}, key=lambda s: sum(shape(f) == s for f in L)); many = sum(shape(f) == com for f in L) > 1
-    o += [f"━━━━━━━━ {k} · {'·'.join(dict.fromkeys(KO[f[2]] for f in L))} · {'옛 그림 바꾸기' if any(f[0] in X for f in L) else '없는 음식'}", '■ ' + ' · '.join(q) + ' (네 칸)', '▼', f"정사각형 그림 한 장을 4등분하여 {J(', '.join(q), '을', '를')} 그려 줘. 왼쪽 위, 오른쪽 위, 왼쪽 아래, 오른쪽 아래 차례야. 칸을 나누는 선은 그리지 말고, 음식끼리 닿지 않게. 음식마다 제 칸 한가운데에 다 들어와 있고, 둘레에 흰 바탕이 넉넉히 남아 있어. " + ' '.join(f"{J(f[1], '은', '는')} {f[5]}" + form(f, k, i) + ('' if many and shape(f) == com else f' {RO(shape(f))} 그려 줘.') for i, f in enumerate(L)) + ('' if not many else f" {'모두' if all(shape(f) == com for f in L) else '따로 말하지 않은 것은'} {RO(com)} 그려 줘.") + nat(L) + bowl(L) + tail(L), '▲', '']
+    positions = ['왼쪽 위', '오른쪽 위', '왼쪽 아래', '오른쪽 아래']
+    cells = {1: '한', 2: '두', 3: '세', 4: '네'}[len(L)]
+    if len(L) == 4:
+        layout = f"정사각형 그림 한 장을 4등분하여 {J(', '.join(q), '을', '를')} 그려 줘. 왼쪽 위, 오른쪽 위, 왼쪽 아래, 오른쪽 아래 차례야."
+    else:
+        assignments = ' '.join(f"{positions[i]}에 {J(f[1], '을', '를')} 그려 줘." for i, f in enumerate(L))
+        layout = f"정사각형 그림 한 장을 4등분해. {assignments} 나머지 칸은 아무것도 그리지 말고 흰 바탕으로 비워 둬."
+    o += [f"━━━━━━━━ {k} · {'·'.join(dict.fromkeys(KO[f[2]] for f in L))} · {'옛 그림 바꾸기' if any(f[0] in X for f in L) else '없는 음식'}", '■ ' + ' · '.join(q) + f' ({cells} 칸)', '▼', layout + " 칸을 나누는 선은 그리지 말고, 음식끼리 닿지 않게. 음식마다 제 칸 한가운데에 다 들어와 있고, 둘레에 흰 바탕이 넉넉히 남아 있어. " + ' '.join(f"{J(f[1], '은', '는')} {f[5]}" + form(f, k, i) + ('' if many and shape(f) == com else f' {RO(shape(f))} 그려 줘.') for i, f in enumerate(L)) + ('' if not many else f" {'모두' if all(shape(f) == com for f in L) else '따로 말하지 않은 것은'} {RO(com)} 그려 줘.") + nat(L) + bowl(L) + tail(L), '▲', '']
     if BI: o[-3] = bing(L); print(k, len(o[-3]), end=' ')
     for i, f in enumerate([] if BI else L):
         r = '' if f[3] == '-' else f[3] if f[3].startswith('http') else C[f[3].rsplit(':', 1)[0]][int(f[3].rsplit(':', 1)[1])]; s = 'https://search.naver.com/search.naver?where=image&query=' + U.quote(f[1])
@@ -142,6 +150,6 @@ for n in range(0, len(F), 4):
     L = F[n:n + 4]; k = no + n // 4; o += block(L, k)
     N['sheets'].append({'n': k, 'cells': '2x2', 'kind': 'side', 'note': name, **({'by': '빙'} if BI else {}), 'pieces': [{'id': f[0], 'name': f[1], 'kind': f[2], 'rule': f[4], **ED[f[0]], **({'again': 1} if f[0] in X else {}), **({'txt': [f[3], f[5]] + f[6:]} if BI else {})} for f in L]})
 GONE and drop(GONE); open(P('media/prompts', name), 'w', encoding='utf-8').write('\n'.join(o)); N['last'] = max(x['n'] for x in N['sheets']); json.dump(N, open(P('media/meal/next.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-c = P('media/prompts/copy.html'); t = open(c, encoding='utf-8').read(); k = 'const FILES=[\n'; assert t.count(k) == 1; last = no + len(F) // 4 - 1
+c = P('media/prompts/copy.html'); t = open(c, encoding='utf-8').read(); k = 'const FILES=[\n'; assert t.count(k) == 1; last = no + sheet_count - 1
 who = '빙' if BI else '제미나이'
-open(c, 'w', encoding='utf-8').write(t.replace(k, k + f" ['{name}','016 — 오늘 뭐먹?, 급식 음식 {len(F)}가지, {no}~{last}번 {len(F) // 4}장({who}, {day})'],\n")); print(f'{name}: {no}~{last}번, {len(F)}가지\nhttps://shim-sung-hyun.github.io/charum-meal/media/prompts/copy.html?f={name}')
+open(c, 'w', encoding='utf-8').write(t.replace(k, k + f" ['{name}','016 — 오늘 뭐먹?, 급식 음식 {len(F)}가지, {no}~{last}번 {sheet_count}장({who}, {day})'],\n")); print(f'{name}: {no}~{last}번, {len(F)}가지, {sheet_count}장\nhttps://shim-sung-hyun.github.io/charum-meal/media/prompts/copy.html?f={name}')

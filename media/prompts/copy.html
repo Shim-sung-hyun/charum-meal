@@ -62,6 +62,10 @@
 <script>
 /* 새 프롬프트 글을 만들면 여기 맨 위에 한 줄(파일 이름, 보이는 이름) */
 const FILES=[
+ ['PROMPTS-016-food-150.txt','016 — 오늘 뭐먹?, 기존 공유 그림 5차, 미등록 음식 포함 68가지, 2449~2465번 17장(제미나이, 2026-12-31)'],
+ ['PROMPTS-016-food-149.txt','016 — 오늘 뭐먹?, 기존 공유 그림 4차, 96가지, 2425~2448번 24장(제미나이, 2026-12-31)'],
+ ['PROMPTS-016-food-148.txt','016 — 오늘 뭐먹?, 기존 공유 그림 3차, 96가지, 2401~2424번 24장(제미나이, 2026-12-31)'],
+ ['PROMPTS-016-food-147.txt','016 — 오늘 뭐먹?, 기존 공유 그림 2차, 96가지, 2377~2400번 24장(제미나이, 2026-12-31)'],
  ['PROMPTS-016-food-146.txt','016 — 오늘 뭐먹?, 기존 공유 그림 1차, 이름 연결 많은 96종, 2353~2376번 24장(제미나이, 2026-12-31)'],
  ['PROMPTS-016-food-145.txt','016 — 오늘 뭐먹?, 급식 음식 24가지, 2347~2352번 6장(제미나이, 2026-12-30)'],
  ['PROMPTS-016-food-144.txt','016 — 오늘 뭐먹?, 급식 음식 12가지, 2344~2346번 3장(제미나이, 2026-12-30)'],
@@ -219,7 +223,7 @@ async function load(){
   while(i<L.length){ const s=L[i];
     if(s.startsWith('━')){ const h=document.createElement('h2'); h.textContent=head=sec=s.replace(/^━+\s*/,''); main.appendChild(h); title=''; sub=[]; i++; }
     else if(s.startsWith('■')){ title=s.replace(/^■\s*/,''); sub=[]; i++; }
-    else if(open(s)){ let j=i+1; const body=[]; while(j<L.length&&!close(L[j])){ body.push(L[j]); j++; } const x=card(f,title||head||'(이름 없음)',title?sub.join(' '):'',body.join('\n').trim()), no=(sec.match(/^(\d+) ·/)||[])[1]; if(no&&/\(네 칸\)\s*$/.test(title)) sheets.push(Object.assign(x,{n:no})); title=''; head=''; sub=[]; i=j+1; }
+    else if(open(s)){ let j=i+1; const body=[]; while(j<L.length&&!close(L[j])){ body.push(L[j]); j++; } const x=card(f,title||head||'(이름 없음)',title?sub.join(' '):'',body.join('\n').trim()), no=(sec.match(/^(\d+) ·/)||[])[1]; if(no&&/\((?:네|세|두|한) 칸\)\s*$/.test(title)) sheets.push(Object.assign(x,{n:no})); title=''; head=''; sub=[]; i=j+1; }
     else { if(s.trim()){ if(title) sub.push(s.trim()); else note(s); } i++; }
   }
   many(); tally();
@@ -237,7 +241,7 @@ function many(){
   ag.onclick=()=>{ sheets.forEach(x=>{ store.del(x.key); x.paint(); }); tally(); paint(); };   /* 복사만 하고 못 그렸을 때 처음부터 다시(2026-12-27 선생님) */
   s.onchange=()=>{ store.set('prompt-many3',s.value); paint(); };
   b.onclick=async()=>{ const q=next(), n=q.length; if(!n) return;
-    const t=n<2?`아래 글로 정사각형(1:1) 그림을 한 장만 만들어 줘.\n- 모델은 Nano Banana 2.1.\n- 글을 줄이거나 바꾸지 말고 적힌 그대로 써 줘.\n- 글에 나오는 네 음식이 그림 한 장에 네 칸으로 들어가.\n\n${q[0].body}`:`아래에 그림 글이 ${n}개 있어. 글 하나마다 정사각형(1:1) 그림을 한 장씩, 모두 ${n}장을 따로따로 만들어 줘.\n- 모델은 Nano Banana 2.1, 글마다 한 장만.\n- 글을 줄이거나 바꾸지 말고 적힌 그대로 써 줘.\n- 서로 다른 글을 한 그림에 합치지 마. 글 하나에 나오는 네 음식만 그림 한 장에 네 칸으로 들어가.\n- 중간에 묻지 말고 차례대로 ${n}장을 모두 만들어 줘.\n\n`+q.map((x,i)=>`[${i+1}번째 그림]\n${x.body}`).join('\n\n');
+    const t=n<2?`아래 글로 정사각형(1:1) 그림을 한 장만 만들어 줘.\n- 모델은 Nano Banana 2.1.\n- 글을 줄이거나 바꾸지 말고 적힌 그대로 써 줘.\n- 그림 안의 음식 수와 자리는 글에 적힌 그대로야. 빈 칸은 흰 바탕으로 남겨 둬.\n\n${q[0].body}`:`아래에 그림 글이 ${n}개 있어. 글 하나마다 정사각형(1:1) 그림을 한 장씩, 모두 ${n}장을 따로따로 만들어 줘.\n- 모델은 Nano Banana 2.1, 글마다 한 장만.\n- 글을 줄이거나 바꾸지 말고 적힌 그대로 써 줘.\n- 서로 다른 글을 한 그림에 합치지 마. 음식 수와 자리는 각 글에 적힌 그대로, 빈 칸은 흰 바탕으로 남겨 둬.\n- 중간에 묻지 말고 차례대로 ${n}장을 모두 만들어 줘.\n\n`+q.map((x,i)=>`[${i+1}번째 그림]\n${x.body}`).join('\n\n');
     if(!await copyText(t)){ b.textContent='복사 안 됨'; return; }
     q.forEach(x=>{ store.set(x.key,String(Date.now())); x.paint(); }); tally(); const was=q.map(x=>x.n).join(' · '); paint(); b.textContent='복사함 ✓'; sm.textContent=was+'번을 복사했습니다'; setTimeout(paint,2500); };
   sheets.forEach(x=>x.after=paint);   /* 아래에서 하나씩 복사해도 번호가 따라감 */
