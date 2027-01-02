@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>그림 하나에 이어진 음식 이름</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#f4f3ee;color:#22282a;font:16px/1.6 "Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+  main{max-width:1080px;margin:0 auto;padding:28px 20px 130px}
+  h1{font-size:24px;margin:0 0 4px}
+  p{margin:0 0 14px;color:#4d5658}
+  button{font:inherit;color:inherit;cursor:pointer}
+  button:focus-visible,input:focus-visible{outline:3px solid #1f5f8b;outline-offset:2px}
+  .top{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin:0 0 8px}
+  .top button{border:0;background:none;padding:6px 0;color:#4d5658;border-bottom:3px solid transparent}
+  .top button[aria-pressed=true]{color:#22282a;font-weight:700;border-color:#22282a}
+  input{font:inherit;border:1px solid #b9b5a8;border-radius:5px;background:#fff;padding:8px 11px;flex:1 1 210px;min-width:0;max-width:320px;margin-left:auto}
+  section{display:grid;grid-template-columns:190px 1fr;gap:4px 26px;padding:20px 0;border-top:1px solid #d3cfc3}
+  section>div:first-child{align-self:start}
+  section img{display:block;width:190px;height:150px;object-fit:contain}
+  h2{font-size:19px;line-height:1.35;margin:6px 0 0}
+  .ok{border:0;background:none;padding:6px 0;color:#1d5c50;text-decoration:underline;text-underline-offset:.25em}
+  h3{font-size:15px;margin:0 0 4px;color:#4d5658;font-weight:700}
+  .g+.g{margin-top:12px}
+  .g3 h3{color:#9a3412}
+  ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 16px}
+  li button{border:0;background:none;padding:4px 0;text-align:left;border-bottom:1px solid #cfcabc;line-height:1.4}
+  .g1 li button,.g0 li button{color:#4d5658}
+  li button[aria-pressed=true]{color:#a5281a;font-weight:700;border-bottom:2px solid #a5281a}
+  li button[aria-pressed=true]::before{content:"✕ "}
+  .mo{border:0;background:none;padding:6px 0;color:#4d5658;text-decoration:underline;text-underline-offset:.25em}
+  section.done{display:block;padding:10px 0}section.done>div:first-child{display:flex;align-items:baseline;gap:14px}section.done img,section.done>div+div{display:none}section.done h2{font-size:16px;font-weight:500;color:#6a7173;margin:0}
+  #more{display:block;margin:10px auto;border:1px solid #22404f;border-radius:6px;background:none;padding:10px 26px}
+  #more[hidden]{display:none}
+  footer{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid #cfccc2;padding:12px 20px}
+  footer div{max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+  #say{flex:1;min-width:170px}
+  #copy{border:0;border-radius:6px;background:#22404f;color:#fff;font-weight:700;padding:11px 20px}
+  #copy:disabled{background:#8d979b;cursor:default}
+  textarea{width:100%;height:90px;font:14px/1.5 monospace}
+  @media (max-width:620px){section{grid-template-columns:104px 1fr;gap:4px 16px}section img{width:104px;height:88px}h2{font-size:17px}input{max-width:none}}
+</style>
+</head>
+<body>
+<main>
+<h1>그림 하나에 이어진 음식 이름</h1>
+<p>그림마다 그 그림으로 나오는 급식표 이름을 모았습니다. <b>그림과 맞지 않는 이름을 눌러</b> 주세요. 다시 누르면 취소됩니다. 친환경차조밥, 칼슘차조밥처럼 비슷한 이름이 여럿이면 하나만 누르셔도 됩니다.<br>다 고르신 뒤 아래 단추로 복사해서 Claude에게 붙여 주세요. 한 번에 다 보지 않으셔도 됩니다. 고른 것은 이 기기에 남습니다.</p>
+<p>글자만 보고 컴퓨터가 나눈 것이라, '재료가 다름'에도 맞는 이름이 섞여 있습니다.</p>
+<div class="top" id="show"></div>
+<div id="list"></div>
+<button id="more" hidden>더 보기</button>
+</main>
+<footer><div><span id="say" role="status">불러오는 중입니다.</span><button id="copy" disabled>고른 이름 복사</button></div></footer>
+<script id="mealPic">
+/* 차름 공통 모듈: 급식 그림 주소(mealPic) — 원본은 common/mealPic.js. 앱 안의 <script id="mealPic">는 tools/sync-modules.py가 복사해 넣은 것이라 손으로 고치지 않는다.
+   쓰는 곳: 016/today-meal.html, 016/meal-plan.html, tools/meal-line.html, tools/meal-count.html, tools/meal-link.html
+   그림은 R2(img.charum.org)에서, 목록(json)은 GitHub에서 받음(2026-12-29). R2에서 못 받으면 그 그림만 GitHub의 예비(media/spare/)로 바꿈.
+   MealPic.set(ver)      판 번호표(media/meal/ver.json) — 이름은 같고 내용이 바뀐 그림에만 번호가 있음. 그림은 기기에 30일 남으므로 번호가 달라야 새 그림이 보임
+   MealPic.url(이름, 번호)  'food/kimchi.webp' → 주소. 번호는 색칠 도안처럼 따로 매긴 것이 있을 때만
+   MealPic.make(이름, 번호)  그림 하나(못 받으면 저절로 바뀜)
+   MealPic.miss(그림, 할 일)  어디에서도 못 받았을 때 할 일(음식 이름 글씨로 바꾸기). GitHub에는 앞뒤 한 달 급식에 자주 나온 음식만 있으므로(2026-12-29, tools/meal-spare.py) R2가 안 되면 여기로 올 수 있음
+   MealPic.ready(그림)   다 읽힐 때까지 기다림(출력 앞에). R2가 안 되면 GitHub 것까지 기다리고, 둘 다 안 되면 miss를 하고 실패 */
+const MealPic = (() => {
+  const R2 = 'https://img.charum.org/meal/', GH = 'https://shim-sung-hyun.github.io/charum-meal/media/spare/', WAIT = 8000;
+  let V = {}, good = false, bad = 0;      /* 한 장도 못 받고 두 번 막히면(학교에서 주소를 막은 때) 그 뒤로는 곧바로 GitHub */
+  const url = (f, n) => { const v = [n, V[f]].filter(Boolean).join('-'); return (!good && bad > 1 ? GH : R2) + f + (v ? '?v=' + v : ''); };
+  const at = i => i.getAttribute('src') || '', ours = i => at(i).indexOf(R2) === 0;
+  const back = i => {      /* 다음 자리로. 더 없으면 false */
+    const alt = i.getAttribute('data-alt'), s = at(i); if (alt) { i.removeAttribute('data-alt'); i.src = alt; return true; }
+    if (!ours(i)) return false; bad++; i.src = GH + s.slice(R2.length); return true;
+  };
+  const todo = new WeakMap(), dead = new WeakSet(), seen = new WeakSet();
+  const lost = i => { if (dead.has(i)) return; dead.add(i); const f = todo.get(i); if (f) f(i); };
+  const miss = (i, f) => { todo.set(i, f); if (dead.has(i)) f(i); return i; };
+  const onErr = e => { const i = e.target; if (seen.has(e) || !i || i.tagName !== 'IMG') return; seen.add(e); if (i.complete && !back(i) && (at(i).indexOf(R2) === 0 || at(i).indexOf(GH) === 0)) lost(i); };      /* complete가 아니면 이미 다음 자리에서 받는 중 */
+  const watch = i => { i.addEventListener('error', onErr); i.addEventListener('load', () => { if (ours(i)) good = true; }); if (i.loading !== 'lazy') setTimeout(() => { if (!good && !i.complete && ours(i)) back(i); }, WAIT); return i; };
+  const make = (f, n) => { const i = watch(new Image()); i.alt = ''; i.src = url(f, n); return i; };
+  const ready = i => { const s = at(i); return i.decode().catch(e => { if (at(i) !== s || !dead.has(i) && back(i)) return ready(i); lost(i); throw e; }); };
+  const TR = ['tray', 'tray4', 'bowl', 'plate', 'dish'];      /* 식판·그릇은 CSS 바탕으로도 씀: var(--mp-이름) */
+  const trays = () => { const T = document.querySelectorAll('[data-mealtray]'); if (!T.length) return; T.forEach(watch); TR.forEach(n => { const i = make('tray/' + n + '.webp'), put = () => document.documentElement.style.setProperty('--mp-' + n, 'url("' + i.src + '")'); i.addEventListener('load', put); }); };
+  /* 화면에 놓인 그림(복사해 놓은 것까지) 가운데 못 받은 것 */
+  document.addEventListener('error', onErr, true);
+  const set = v => { V = v || {}; trays(); document.querySelectorAll('img').forEach(i => { if (!ours(i)) return; const f = i.getAttribute('src').slice(R2.length); if (V[f]) i.src = url(f); }); };
+  return { set, url, make, watch, miss, ready };
+})();
+</script>
+<script>
+(async () => {
+  const $ = q => document.querySelector(q), el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.textContent = h; return e; };
+  const KEY = 'charum.meal.link', read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } }, S = Object.assign({ bad: {}, ok: {} }, read()), save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+  const get = f => fetch(f, { cache: 'no-cache' }).then(r => { if (!r.ok) throw Error(r.status); return r.json(); });
+  let D; try { const [d, v] = await Promise.all([get('../media/meal/link.json'), get('../media/meal/ver.json').catch(() => ({}))]); D = d; MealPic.set(v); } catch (e) { $('#say').textContent = '목록을 불러오지 못했습니다. 인터넷을 확인하고 새로 고침 해 주세요.'; return; }
+  const T = [['재료가 다름', o => o.c[3]], ['이름이 많이 다름', o => o.c[2]], ['모두', () => 1], ['고른 것', o => (S.bad[o.i] || []).length]], HEAD = ['같은 이름이 들어 있음', '비슷한 이름', '이름이 많이 다름', '재료가 다름'];
+  let tab = 0, word = '', L = [], n = 0;
+  const say = () => { const c = Object.values(S.bad).reduce((s, x) => s + x.length, 0); $('#say').textContent = c ? `맞지 않는 이름 ${c}개를 골랐습니다.` : '맞지 않는 이름을 눌러 주세요.'; $('#copy').disabled = !c; document.querySelectorAll('#show button').forEach((b, i) => { b.setAttribute('aria-pressed', i === tab); b.textContent = T[i][0] + ' ' + D.filter(T[i][1]).length; }); };
+  function names(o, j, all) {
+    const g = el('div', 'g g' + j), u = el('ul'), A = o.l[j].map(x => x.split('\t')), M = all ? A : A.slice(0, j > 1 ? 40 : 8); g.append(el('h3', '', `${HEAD[j]} ${o.c[j]}`), u);
+    M.forEach(([x]) => { const li = el('li'), b = el('button', '', x), on = () => (S.bad[o.i] || []).includes(x); b.type = 'button'; b.setAttribute('aria-pressed', on()); b.onclick = () => { const B = S.bad[o.i] || []; S.bad[o.i] = on() ? B.filter(y => y !== x) : [...B, x]; if (!S.bad[o.i].length) delete S.bad[o.i]; b.setAttribute('aria-pressed', on()); save(); say(); }; li.append(b); u.append(li); });
+    if (A.length > M.length) { const b = el('button', 'mo', `${A.length - M.length}개 더 보기`); b.type = 'button'; b.onclick = () => g.replaceWith(names(o, j, true)); g.append(b); } else if (o.c[j] > A.length) g.append(el('p', '', `많이 나온 ${A.length}개만 보입니다.`));
+    return g;
+  }
+  function row(o) {
+    const s = el('section', S.ok[o.i] ? 'done' : ''), a = el('div'), b = el('div'), k = el('button', 'ok'), i = MealPic.make(o.f); i.alt = ''; i.loading = 'lazy'; k.type = 'button';
+    const t = () => { s.classList.toggle('done', !!S.ok[o.i]); k.textContent = S.ok[o.i] ? '다시 펼치기' : '다 봤음'; }; k.onclick = () => { if (S.ok[o.i]) delete S.ok[o.i]; else S.ok[o.i] = 1; save(); t(); }; t();
+    a.append(i, el('h2', '', o.n), k); [3, 2, 1, 0].forEach(j => o.c[j] && b.append(names(o, j, !!word || tab === 3))); s.append(a, b); return s;
+  }
+  const add = () => { $('#list').append(...L.slice(n, n + 30).map(row)); n += 30; $('#more').hidden = n >= L.length; };
+  function draw() {
+    const w = word.replace(/\s/g, ''); L = D.filter(T[tab][1]).filter(o => !w || o.n.replace(/\s/g, '').includes(w) || o.l.some(x => x.some(y => y.replace(/\s/g, '').includes(w)))); if (tab === 1) L.sort((x, y) => y.t[1] - x.t[1]); n = 0; $('#list').textContent = '';
+    if (!L.length) $('#list').append(el('p', '', word ? '찾는 이름이 없습니다.' : '아직 고른 이름이 없습니다.')); add(); say();
+  }
+  T.forEach((t, i) => { const b = el('button'); b.type = 'button'; b.onclick = () => { tab = i; draw(); scrollTo(0, 0); }; $('#show').append(b); });
+  const q = el('input'); let d = 0; q.type = 'search'; q.placeholder = '음식 이름 찾기'; q.setAttribute('aria-label', '음식 이름 찾기'); q.oninput = () => { clearTimeout(d); d = setTimeout(() => { word = q.value.trim(); if (word) tab = 2; draw(); }, 250); }; $('#show').append(q);
+  $('#more').onclick = add;
+  $('#copy').onclick = async () => {
+    const N = Object.fromEntries(D.map(o => [o.i, o.n])), t = '그림과 맞지 않는 이름을 골랐습니다. 이어진 것을 고쳐 주세요.\n' + Object.entries(S.bad).map(([k, x]) => `${N[k] || ''}(${k}): ${x.join(', ')}`).join('\n'); let ok = false; try { await navigator.clipboard.writeText(t); ok = true; } catch (e) {}
+    if (!ok) { let a = $('textarea'); if (!a) { a = el('textarea'); $('footer div').append(a); } a.value = t; a.select(); try { ok = document.execCommand('copy'); } catch (e) {} } $('#say').textContent = ok ? '복사했습니다. Claude에게 붙여 주세요.' : '복사하지 못했습니다. 아래 글을 직접 복사해 주세요.';
+  };
+  draw();
+})();
+</script>
+</body>
+</html>

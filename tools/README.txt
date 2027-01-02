@@ -22,6 +22,7 @@
   meal-shot.js     016 앱 화면 시험(2026-12-27): 급식 다섯 끼를 차려 식판·영양사용·복사 화면을 띄우고 오류와 없는 파일을 셈. 끼니.json으로 새 음식을 차려 볼 수 있음
   meal-prompt.py   음식 목록 글 → 제미나이 프롬프트 글 + copy.html + 받을 그림 next.json을 한꺼번에(--list id…: 안 받은 음식의 글을 그대로 다시 꺼내 새 묶음에 넣기, --day 번호…: 안 받은 장을 한 글로 엮음)
   tools/meal-line.html             색칠 도안 고르기 — 색칠 당번이 그린 것을 보고 다시 그리기·안 쓰기를 눌러 복사 → Claude가 tools/meal-line.py --mark
+  tools/meal-link.html             그림 하나에 이어진 음식 이름(2027-01-02) — 재료가 다른 것부터 보고 맞지 않는 이름을 눌러 복사 → Claude가 match.json을 고침. 목록은 node tools/meal-link.js(media/meal/link.json), 연결을 고친 뒤 다시 돌림
   tools/meal-count.html            하나일까, 서넛일까 — 간식·과일·간식 같은 반찬 93가지를 하나·서넛·기존 그림에서 골라 복사(one=·few=·keep=) → Claude가 media/meal/count.json "pick"에 적고 meal_part.py --set 이름=img:1(하나)·img:3(서넛)·as(기존)로 앱에 넣음
 
   sync-modules.py  공통 모듈 넣기(원본은 옆에 받아 둔 web_app/common, mealTable·mealPic만 여기 common/)
